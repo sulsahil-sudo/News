@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T17:28:15.360522+00:00",
-  "count": 183,
+  "updated": "2026-12-30T22:54:26.336333+00:00",
+  "count": 192,
   "articles": [
     {
       "id": "3c0a658f87c1e7bda49ea5508c3efbf8",
@@ -10,7 +10,7 @@
       "source": "World Health Organization (WHO)",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360371+00:00"
+      "collected": "2026-12-30T22:54:26.335926+00:00"
     },
     {
       "id": "c34a5a5d19bcd9590bee3246fe7685b5",
@@ -20,7 +20,7 @@
       "source": "Crunchyroll",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360357+00:00"
+      "collected": "2026-12-30T22:54:26.335916+00:00"
     },
     {
       "id": "8422bdd724c12b98e2a895d368ca1edf",
@@ -30,47 +30,7 @@
       "source": "Nintendo",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360344+00:00"
-    },
-    {
-      "id": "6e5d91f200b6fd89cc1c4ea22f2ee3a3",
-      "title": "Vos places pour l'exposition immersive HAPPY AIR WORLD à gagner - TF1+",
-      "title_ar": "Vos places pour l'exposition immersive HAPPY AIR WORLD à gagner - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xnYk5Fd0h3QnU1aHVqYkJBT05uY0U1N1JXNWVpLTR0RkhHb0UwdDI1QUdCUlgxSGpaZVc2UkU1QTVyV19aZng2RUtjSWx1NnJDQzBzeU5wNjlxWldyLXdFU0R4bU5QOWxGMVdVWWI4NFF2dUowLU54VGtxbXdraU5DMVpsR09wbkFtNXVPZFRjbmZMdUp6NVV2U1R0TjNBWl92ZVBKeWd1ckhsVy1iZ1BmdHNoNDBoZ2dJaXNfUi1pcl9TcDZXWFV1SGFsM3JoYWs5aV8tT3lDWEVVWDFzaA?oc=5",
-      "source": "TF1+",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360328+00:00"
-    },
-    {
-      "id": "2985a9c3f3e08e92a232fc074ab2cbfa",
-      "title": "Chronique album : World News - In Purgatory - Sound Of Violence",
-      "title_ar": "Chronique album : World News - In Purgatory - Sound Of Violence",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGZTUlVDZFRfRmNXRldENGlvenhScU93OGo1b1RXUDJlZUxIUzVFdHlEbkNiVUcwcEc5WUI4eDktUlF3ZHZjSElJOGZ4ZnByRUJfWVhSVTNKNTA4UTdsYU5HRF9VdXQ4SklGdHJzWG5GVGlFLTJkYkxEUDNwRkRfdnV5dmRCSUU?oc=5",
-      "source": "Sound Of Violence",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360313+00:00"
-    },
-    {
-      "id": "89372300f4402ed1f85cc5a2205a3cf6",
-      "title": "Israël tue le chef militaire du Hezbollah - NHKニュース",
-      "title_ar": "Israël tue le chef militaire du Hezbollah - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUW5mcmoyU3VkYVpPXzRVT1loRUpwdzJyMlBtUjROZDRhZ2dJREkzN2pFSHhFNXdzOTJVcURzSGc2cG9CeEhJb0poZDcyYU9CcUw5LVo0RlpaM1QwUldVdENCRXZQWXM?oc=5",
-      "source": "NHKニュース",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360301+00:00"
-    },
-    {
-      "id": "5106fb744015ec38fe5d8ef24c90fa61",
-      "title": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international | ONU Info - UN News",
-      "title_ar": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international | ONU Info - UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByd2NWU2xpMlFHMC1yS09ISzJLdUdBZ2xCU29nQzJjRHNGbENvaXRxTWJ6eVg3VEIzQ1BYLWhmQXdSTkJLaUlUU0Z5WjE5eWhQS1RzcHVmMA?oc=5",
-      "source": "UN News",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360285+00:00"
+      "collected": "2026-12-30T22:54:26.335905+00:00"
     },
     {
       "id": "6ae6bf8fe570fc4a6c19a8e8d0c62209",
@@ -80,27 +40,47 @@
       "source": "NHKニュース",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:15.360255+00:00"
+      "collected": "2026-12-30T22:54:26.335891+00:00"
     },
     {
-      "id": "1a7cb63345055005531d0e81fec788be",
-      "title": "Russia fires missiles on Kiev hours before New Year truce - Hürriyet Daily News",
-      "title_ar": "Russia fires missiles on Kiev hours before New Year truce - Hürriyet Daily News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFQwQ0Z0ZWg2Q3hEanJNdWwwdkM1VkxfU1hBV2Jtek1EWXdxdWhOUW83NWlrUl9JY2gwMUFHakhWZzZiTkZjMlN6T2xfcTV4MmxuWFprZDRDamNyQUFERFhKc0hLVlI0TUNYN1QxT1N0akdPVWtJcDRVWFc0STREYVlnanEzWU5SQ3RkRVdQeVRWQlkzc1VRTDZwdTlYVU0?oc=5",
-      "source": "Hürriyet Daily News",
+      "id": "2985a9c3f3e08e92a232fc074ab2cbfa",
+      "title": "Chronique album : World News - In Purgatory - Sound Of Violence",
+      "title_ar": "Chronique album : World News - In Purgatory - Sound Of Violence",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGZTUlVDZFRfRmNXRldENGlvenhScU93OGo1b1RXUDJlZUxIUzVFdHlEbkNiVUcwcEc5WUI4eDktUlF3ZHZjSElJOGZ4ZnByRUJfWVhSVTNKNTA4UTdsYU5HRF9VdXQ4SklGdHJzWG5GVGlFLTJkYkxEUDNwRkRfdnV5dmRCSUU?oc=5",
+      "source": "Sound Of Violence",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928912+00:00"
+      "collected": "2026-12-30T22:54:26.335880+00:00"
     },
     {
-      "id": "2d70429735d431b486bdb92a41b4994b",
-      "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
-      "title_ar": "In 2026, covering the forces driving world news - The Christian Science Monitor",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
-      "source": "The Christian Science Monitor",
-      "category": "علوم",
+      "id": "89372300f4402ed1f85cc5a2205a3cf6",
+      "title": "Israël tue le chef militaire du Hezbollah - NHKニュース",
+      "title_ar": "Israël tue le chef militaire du Hezbollah - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUW5mcmoyU3VkYVpPXzRVT1loRUpwdzJyMlBtUjROZDRhZ2dJREkzN2pFSHhFNXdzOTJVcURzSGc2cG9CeEhJb0poZDcyYU9CcUw5LVo0RlpaM1QwUldVdENCRXZQWXM?oc=5",
+      "source": "NHKニュース",
+      "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928897+00:00"
+      "collected": "2026-12-30T22:54:26.335870+00:00"
+    },
+    {
+      "id": "6e5d91f200b6fd89cc1c4ea22f2ee3a3",
+      "title": "Vos places pour l'exposition immersive HAPPY AIR WORLD à gagner - TF1+",
+      "title_ar": "Vos places pour l'exposition immersive HAPPY AIR WORLD à gagner - TF1+",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xnYk5Fd0h3QnU1aHVqYkJBT05uY0U1N1JXNWVpLTR0RkhHb0UwdDI1QUdCUlgxSGpaZVc2UkU1QTVyV19aZng2RUtjSWx1NnJDQzBzeU5wNjlxWldyLXdFU0R4bU5QOWxGMVdVWWI4NFF2dUowLU54VGtxbXdraU5DMVpsR09wbkFtNXVPZFRjbmZMdUp6NVV2U1R0TjNBWl92ZVBKeWd1ckhsVy1iZ1BmdHNoNDBoZ2dJaXNfUi1pcl9TcDZXWFV1SGFsM3JoYWs5aV8tT3lDWEVVWDFzaA?oc=5",
+      "source": "TF1+",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:26.335854+00:00"
+    },
+    {
+      "id": "5106fb744015ec38fe5d8ef24c90fa61",
+      "title": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international | ONU Info - UN News",
+      "title_ar": "Frappes américaines sur Cuba : Guterres dénonce une violation du droit international | ONU Info - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByd2NWU2xpMlFHMC1yS09ISzJLdUdBZ2xCU29nQzJjRHNGbENvaXRxTWJ6eVg3VEIzQ1BYLWhmQXdSTkJLaUlUU0Z5WjE5eWhQS1RzcHVmMA?oc=5",
+      "source": "UN News",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:26.335826+00:00"
     },
     {
       "id": "14ff03aa4e79c6da8a5ed3a45b2e3ca9",
@@ -110,37 +90,37 @@
       "source": "UN News",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928884+00:00"
+      "collected": "2026-12-30T22:54:25.818835+00:00"
     },
     {
-      "id": "08450d57b5847cbe0dd9b161e7593aed",
-      "title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news - KSAT",
-      "title_ar": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVhpUzRmVGJncF9jNjZwbVdTV1Fac3VxZVZiTVN6OUxfLXhVeHNic1Z5RGVCT1Frb3RlZGUzZWV3T1pyRTYyamhvNTVBVXBZaDFvT1VtTnRfSzRnb19fSURMdzJPMkNPOFEyRkhRR1dXclIxbVhJOURFd21ac2lNanlNUE1DR0JSX1BqeGpaSjRkR2Z5UVY3WG45YmZVdmR1YmF1YTVMU3RGY1p2b2F3Yk4yd1E5eDZMdG1SVG1ZRUlWY0RaZmtKUw?oc=5",
-      "source": "KSAT",
+      "id": "fd94c90acf9f01658b96e8acbcf9b873",
+      "title": "Magnitude-6.0 earthquake strikes deep beneath the Argentine Andes - upi",
+      "title_ar": "Magnitude-6.0 earthquake strikes deep beneath the Argentine Andes - upi",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ21Ycm03RGJEbWZwZGprb2x4bk9SWTY1bHNwTTJtS2U3OTJ6a3o4R0ZUT29XUUp2dGR1WllHTFFTR3A0emN6bGRaM1g2WkIzQldSTE5tWVhmSENIVWQ0N1BrSXJOMWl2eHRIdWpBOGNyYkRPQzhscWZ2ZWNIbmdwMVJFdFYxMFJhZXJFSVNoRHRueEFIdXdF0gGcAUFVX3lxTE84dkh4ajd0VEpRaVJKaTZyVmF1UEl0VTFVNlNVT3BuamMyVFI0b3JZRlViWldlM20zSGEzZjgwVDJlU1J5WTN4Nmxza2RhRHc2TmxBZzJwZEZybVo4c1IxT2tuZ19vdW1qZHFwdE5EZkg1UDRSTm03VkxsVVBnXzFiUzN6RUJHdTU2bnBpM2RLVmMtZ0ZMVVZUa2tlOA?oc=5",
+      "source": "upi",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928862+00:00"
+      "collected": "2026-12-30T22:54:25.818820+00:00"
     },
     {
-      "id": "5385f7db2f784a0fda758726f317d648",
-      "title": "Boy, 11, becomes Mongolia's top Buddhist leader - Sky News",
-      "title_ar": "Boy, 11, becomes Mongolia's top Buddhist leader - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnIxMGI3ZWlOd2wtUWUxcHJ2X3VYYkZ1ZEhraEJ3QWRrQ2cyNU9talhDczZzZUlpUTNBeUozVU9ieEU4U2thby0zRndfaVRWXzZicWtJemtqMmVXaWEwNmJYQ25ZeUlBN2JEQ1hxQWxNRFZQZDRBWGxiRVBzTlZyeWRlVGY4N1U?oc=5",
+      "id": "35540d0d1304b82e798f77c492f8a9a5",
+      "title": "UAE Orders Trial Of flydubai Co-Pilot Who Attacked Smit Machchhar - NDTV",
+      "title_ar": "UAE Orders Trial Of flydubai Co-Pilot Who Attacked Smit Machchhar - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUV9oQUp0Qy1yZ0toWDBxVEIyajNBeWN0dTVRWDUxOG5FVlFBQ0N4QzFuNWc4M2YwSW1tNUZnSHFGMUxjNW9XeUxndGRMYWw5U3dvSHFXcy0yamJud3J2Q1hXR3hDb1poMmNSb2ZxLXJzTUhIUHZSS2E0RXNnUXowU0syeGM5dEZYcnpKRml2Qk5La2xSdG9YYWdkT3p1b01nNWtjLUc1T3VjdjZPY3Y5dlpCVHNnSGV5ZXhIdmFLcVRacnBqNjRKcC1PbzBweVptbGo5YtIB3AFBVV95cUxNYWVrejZvb1gtRmpoLTZ1eVBkS3JUWnlTM1dmNnVfU1Ftb3NQal9IalFqRVpMSnhpVFNkLVRmTkZ6RmxVS1JRd2FVQXRLNUpWcmJxY1JyWXRMS1FMdHJmcG80Vi1uUDItVVZzUmNINDZwWm0xMzRxdHd2SnJRTnJLYUdnekNCYklDQjR4WDF5bGdWMmFEYXFVUzRuWXJWVVl6alZiMmNnd1VUTzB6SzZQTHJ0SmtidzY0WWxWTHNCaVFZTGNwcE8wY1Y3bGp1YXFpak1sYnVMbE53Z1hG?oc=5",
+      "source": "NDTV",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:25.818810+00:00"
+    },
+    {
+      "id": "e4d014f33f6c4201819f7560ac53a134",
+      "title": "What do we know about Google's Christmas AI hack? - Sky News",
+      "title_ar": "What do we know about Google's Christmas AI hack? - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTNIZ2dKdk8xekotVl9fX0NydExVT3MxNlBFTE5uME1LYkpQa1dpTzBiOVljTXIwNEJTdTFsS3RrUXIxZnVhZHdVUC11YWhxNDJyZEVYak9pWXZzTUZFY1NUVU1tNWNoWk5JNDNfVHhYS3ZkUVk3dmpleWdiZ3VLSU1kSXUwaTBXekZV?oc=5",
       "source": "Sky News",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928847+00:00"
-    },
-    {
-      "id": "be55675a05ffcfbb0dcd5353b992becf",
-      "title": "Evacuations ordered as potent storm pummels California - Channel 3000",
-      "title_ar": "Evacuations ordered as potent storm pummels California - Channel 3000",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNjVJRHdYWjRqM011SUpFeVdHN3d4RzZ4aWtLLWVRaUs0djJLeWIteTNvRDNZMmN1QVVnYUhBbDg0bUVub245UnpxSG1uckJKcGkyclVGY1N0VUFsc3lsODBTbXVocGZSdzZkWG1lNHVSR1FORkRLelVrd2JWUjBJNjFMMm1QU1h1Ny1xVjh3Tm9YVERDaVFiNUV3VFBCZ0NzemVta281dzRaTkk1RUduRU16NE1vSExJRkZTRUlqQ1phOWlEZHRZQVNYcTF5ZzNsY0ZxLWsxUmNFa1dUb1ltTUZ3dktmWFQ3U0lLREZjNUtTOXc?oc=5",
-      "source": "Channel 3000",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928835+00:00"
+      "collected": "2026-12-30T22:54:25.818800+00:00"
     },
     {
       "id": "dd12b4740b8d02b6fd1db09e4c630380",
@@ -150,27 +130,37 @@
       "source": "Reuters",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928821+00:00"
+      "collected": "2026-12-30T22:54:25.818791+00:00"
     },
     {
-      "id": "609ee98890a8f11208a34cbdc1dcaf71",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
-      "title_ar": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
+      "id": "0ad739c813ff88769c05674ff88ec532",
+      "title": "US and Cuban diplomats spar at United Nations over airstrikes - AP News",
+      "title_ar": "US and Cuban diplomats spar at United Nations over airstrikes - AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+      "source": "AP News",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:25.818780+00:00"
+    },
+    {
+      "id": "d4d82f900a02fd2ede15130cb0faf6ad",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened - The Guardian",
+      "title_ar": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnRqZ3ZZMGxXYnVWM0lSeVpRdFhaMVZER3RIYUR6R2lHYjQtQnBUd2t6cTFOUXFwTy1ZSmpMMmh4VVQxS29uRjZzSzVDempaMVBkNTBPM3NRWjJwb3N4NVlWN29oWUowbzV1bXh5dEpCd213dWNFQ3F0RFktX3RYMjZTbm92SThyZmVLdUFDbHg1dTBiNGVsSVVRUkFyRnJHVndVRDdxQ2plU3YzYXIxLQ?oc=5",
+      "source": "The Guardian",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:25.818769+00:00"
+    },
+    {
+      "id": "c48258c75f1043a7a9c859cfa23bb113",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty - BBC",
+      "title_ar": "California reels from another winter storm as New Year's parade faces uncertainty - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
       "source": "BBC",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.928785+00:00"
-    },
-    {
-      "id": "6384e80cf530b8b556f7fa28169cfc59",
-      "title": "اليابان تدعم قواعد إنتاج البلاستيك معاد التدوير - NHKニュース",
-      "title_ar": "اليابان تدعم قواعد إنتاج البلاستيك معاد التدوير - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TUFU3bkxEbVFla3dwMUFDSGRHalFudC1KWnBjR3VJcTFuOTNhWERDWjU3NEVOcjBybkNvNG9yS1R2SXNiUFdRVkJnNGdsR3VXajl5VmxqN3FWclpFWDF4NUxJMXliZDQ?oc=5",
-      "source": "NHKニュース",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525908+00:00"
+      "collected": "2026-12-30T22:54:25.818734+00:00"
     },
     {
       "id": "bd997d20e2f25f0244573c80bc6f1eef",
@@ -180,17 +170,17 @@
       "source": "LBCI Lebanon",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525894+00:00"
+      "collected": "2026-12-30T22:54:25.232884+00:00"
     },
     {
-      "id": "ea708910f4e5998da940fca23145495c",
-      "title": "من الصين إلى أوروبا.. كيف علق العالم على ضرب كوبا؟ - سكاي نيوز عربية",
-      "title_ar": "من الصين إلى أوروبا.. كيف علق العالم على ضرب كوبا؟ - سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPLU5kN1I5bW8tR3AzYlpDWmZHczZVVW1XTEI1UV9aT29jV3duTEx3MERUQ1hFMUp1cERSbFZNSGZNcm92cldLbVBHODFSUURCVlRTbVNqel9XWkFjQjNKX2FGZFRyb3RWaTRwZzRNWWtlVWFwY0tuaU91NEF5QXVWV0NNS3pldzYtRldpTzZYOWhqLXRUUml0VWV0UU9uNk41azVvRUhOX1FMTko0UGU2YVFBUmtNbWNoZ2RwM1BPb2JhOWlzXzYxYkN3M1hXam1VX1NDN1ZyZk1GemRZZTlaaGM4T3A3SkxzWjRVdUU2eVZxcm4yMUNKbzA2aEcxNFFQS3o2S1JPRDlSd1VkSnVOdk5uWVVma2NQZWJRMlhhbkc0Nmc4QnNpX3hFYnBFNXhIWENvUnl30gG7AkFVX3lxTE9qbXVCVUNvaGZPU3ZJV1h5SVJSb0RNaS1lOWdRcV9OWllxU0VvMTlTek43ZURiUU9nVkp3elBveXktVVM0LUpRTksyNWpfQmU2WDVkanc0d0wyWldLWERYTVVRTUpzYzZzUGVYdFhXMkNWRm1UTGdKUC1UYThSYU5ncERNSEF3RERCczhaSWV3R1pnNWdEaE1BNEF0MGpLdVduT0pwWk9CR3pHVHJlRzk5bkltc1FLVnRnUC1TVFp0YXZaNWZENnJrdWxGMUh4Z0Z4N3JnY3JxRHo2akppVUNBM1dNS1lEdkd1ajA4UmpaZ3EwN3p5RVd1c1o0Zk1NblhHM1N3VjdSa2xzQ3hxcHVFbWhrY0ZWUW44bUM3RHdwbWZUWWtpM3JScWhFR0lLcWZfNFFPa2t6SE5MYw?oc=5",
-      "source": "سكاي نيوز عربية",
+      "id": "6384e80cf530b8b556f7fa28169cfc59",
+      "title": "اليابان تدعم قواعد إنتاج البلاستيك معاد التدوير - NHKニュース",
+      "title_ar": "اليابان تدعم قواعد إنتاج البلاستيك معاد التدوير - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TUFU3bkxEbVFla3dwMUFDSGRHalFudC1KWnBjR3VJcTFuOTNhWERDWjU3NEVOcjBybkNvNG9yS1R2SXNiUFdRVkJnNGdsR3VXajl5VmxqN3FWclpFWDF4NUxJMXliZDQ?oc=5",
+      "source": "NHKニュース",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525880+00:00"
+      "collected": "2026-12-30T22:54:25.232873+00:00"
     },
     {
       "id": "df8c0589c56e73aa23e6a7e1eaf81c8e",
@@ -200,27 +190,7 @@
       "source": "الصباح نيوز",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525864+00:00"
-    },
-    {
-      "id": "8645584cf1899db9cb2ad461a29de745",
-      "title": "فينيسيوس: “حلمي الأكبر ليس الفوز بكأس العالم” - أفريكا نيوز",
-      "title_ar": "فينيسيوس: “حلمي الأكبر ليس الفوز بكأس العالم” - أفريكا نيوز",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPZTMwUzZkcF9NZ0V4c1lndVhrenVneEZENXl0TVoyNXBWYWdKeHdyd2I5c1puWGlvUXoycTZLa0ZYbjFXa3hLbmplN0tlZUpyd0ZiSGlMWVBvcDM4dnJnV3REXzFDbU1LZXFValVOSF9jQy1UWE8tcjFkYU1oa2NfQlpBQS1jX2tKSjV6clJrTGVtaW5EYWQ2eTV6UzU3emZaMUJkNUR4Zmc2c01ULUFVVW5sMDZHdk1sQ0Q2RXFlYnRrY0hqaExBWGJCNW1EaWt6WlUyc2NjYkQtMVA1NTMyX1I4bnRCU2FNYWd2T01LYVItX1pVTEs4cG1saWFNOVN6U2NWemVzd1ZBYVpROW1aeWZRUzlTLWdSckhiREJ4YmtzemE4Z3B6anM3WDJIZ0ZvSzBIYktMYU4yNkk?oc=5",
-      "source": "أفريكا نيوز",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525853+00:00"
-    },
-    {
-      "id": "94636c85455126d987fa28aed4e81ea4",
-      "title": "زيلينسكي: روسيا استخدمت صواريخ باليستية كورية شمالية في هجومها على أوكرانيا - صوت بيروت إنترناشونال",
-      "title_ar": "زيلينسكي: روسيا استخدمت صواريخ باليستية كورية شمالية في هجومها على أوكرانيا - صوت بيروت إنترناشونال",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQNUtkdmRTVWxHcjNaYWIxWFJDRmFOb2xEOUUzTERTT1RCejU2MEJEOWRxOW9qTjNOVG9iUzRSdEJkaW03bERINWNPNlpuTzdOS1FpTm4tLWNnUmV5M0pVZEJVdGpER0g4WEh2cWFwSFhrZmtybEs2ejNDZHRpRlZaVWV4em00YmhnLW1fMUk3YUJxSFFxVjRLZHJDeVpoRlFPTng0b3hBS2ZGWTNkbzZWSXk5V3NFQWktcWlQdWI5RmdVSzd2M21jdURtcEhhYzc0MWhqa0hLdGJsNVRxMU8wenhRWWhoeTlqWkNlZFRDVDJ2ZUxaay1jMjItaWJzODR6Q3VEMUk4Y0hvMGk1ZHRRVmx2QXpwV2U2Szdja3k3SjNrZV9NaFhONlhwSThlMlVKb0M1YXVJUWMzMElLRkF6MVVXRXRxZ2k3c2lpSml4d3hUVEQyc0E?oc=5",
-      "source": "صوت بيروت إنترناشونال",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525838+00:00"
+      "collected": "2026-12-30T22:54:25.232862+00:00"
     },
     {
       "id": "f997de3695dcbc4a10bd10e6c66dfaa4",
@@ -230,7 +200,27 @@
       "source": "سكاي نيوز عربية",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525817+00:00"
+      "collected": "2026-12-30T22:54:25.232853+00:00"
+    },
+    {
+      "id": "8645584cf1899db9cb2ad461a29de745",
+      "title": "فينيسيوس: “حلمي الأكبر ليس الفوز بكأس العالم” - أفريكا نيوز",
+      "title_ar": "فينيسيوس: “حلمي الأكبر ليس الفوز بكأس العالم” - أفريكا نيوز",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPZTMwUzZkcF9NZ0V4c1lndVhrenVneEZENXl0TVoyNXBWYWdKeHdyd2I5c1puWGlvUXoycTZLa0ZYbjFXa3hLbmplN0tlZUpyd0ZiSGlMWVBvcDM4dnJnV3REXzFDbU1LZXFValVOSF9jQy1UWE8tcjFkYU1oa2NfQlpBQS1jX2tKSjV6clJrTGVtaW5EYWQ2eTV6UzU3emZaMUJkNUR4Zmc2c01ULUFVVW5sMDZHdk1sQ0Q2RXFlYnRrY0hqaExBWGJCNW1EaWt6WlUyc2NjYkQtMVA1NTMyX1I4bnRCU2FNYWd2T01LYVItX1pVTEs4cG1saWFNOVN6U2NWemVzd1ZBYVpROW1aeWZRUzlTLWdSckhiREJ4YmtzemE4Z3B6anM3WDJIZ0ZvSzBIYktMYU4yNkk?oc=5",
+      "source": "أفريكا نيوز",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:25.232842+00:00"
+    },
+    {
+      "id": "60e7f7a9a2270df36dc5c6cff927004a",
+      "title": "تراجع أسهم وول ستريت مع تزايد الضبابية المحيطة بالذكاء الاصطناعي - صوت بيروت إنترناشونال",
+      "title_ar": "تراجع أسهم وول ستريت مع تزايد الضبابية المحيطة بالذكاء الاصطناعي - صوت بيروت إنترناشونال",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQeFlxLUZ0d19lMzNGX2g3ZG51UU5vQlZGVWdmSkdCQTRjRC1tYm1KUE5aUzJoLWJkcXdqNWZvLUFZdElfYUMydG0yNldYY0xkT3RhWi1jOXAtZTBkTWMzbmlzb0RYeXI1WWowVmEwVTRhVFAtc3B3cW4wY2lIUlpzRjl1TjN1MHdpbkRKWUp3R2tfaFgyV2tjV3VuUzJxUW05UnpMRXprdzBReTROdExaTW5uS2hzRVAxOFJBZzh5Sm5aMlpWWjVNVUNhX1pqVE9kc0MwU25MRDY5UVpBLWk4dWhKLW5WVnB3TWhoa0YtVVhSaENpcmJQRkhIb3BhLVRNZzlweWVOUVRNR3JYOFJmcE5NTE5SbkJfVWtVS25jQVRLRmxZTGtqeUJJTnRXMlN6S1JCcEozYzRhSVlhck5mcW9Bc2Z3SnctQmk3MjVEeERVejhtcHpQbQ?oc=5",
+      "source": "صوت بيروت إنترناشونال",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:25.232827+00:00"
     },
     {
       "id": "1b61670630cc4e6ca0924a971d73d17d",
@@ -240,47 +230,37 @@
       "source": "NHKニュース",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.525775+00:00"
+      "collected": "2026-12-30T22:54:25.232814+00:00"
     },
     {
-      "id": "8038e92d7eea5b4312502362487ac4d6",
-      "title": "Sciences Po et Columbia lancent le double Master in Ecological Transition and Climate Risks - Sciences Po",
-      "title_ar": "Sciences Po et Columbia lancent le double Master in Ecological Transition and Climate Risks - Sciences Po",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZTJJbnprWDZCZUFJbHVuMllvUWJ6YmE0elYweEk3MThSUUtKRThRZWNOa3Ayd0pqVnMxNGZVakRWRWNRTWY0MUlPQVJhTkZ0ZU1NWm1peGJ2bDNLRFZGaWpZNlo5WmZMVWZQYi1TVFBsQmR3c0xKR3I3ZGRfdC0ydzVsLWFTcnJ1LTNzT2ZXaERMVldPYlgwWGEtZS1xNy1ReXhWc01JUTA5QURwVjNWM2gtWHpGUHRvUm1hSU9VdVVPazBEZzhGeTFhRURZeExjMjA2S0xWcktVUUl2bzVYcTdaMjNiWExs?oc=5",
-      "source": "Sciences Po",
-      "category": "علوم",
+      "id": "051340f7337b07db35a157ffda6ffc4a",
+      "title": "هل ينقذ أغنى رجل في العالم مانشستر يونايتد؟ - سكاي نيوز عربية",
+      "title_ar": "هل ينقذ أغنى رجل في العالم مانشستر يونايتد؟ - سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOdGI3RDl6ckpNYzNyU0dhMW1EdHlwX2x0cjJydDhOdHFyaVlhOTNfS0Z2OERFYUo5SUtGaDlwYmVCWFNJRDNYd2U5NzluZTRrOVZOS0JFaXRMUGx5Y3ZNeDdWSTNfekFDX2Nna0JYWlN1Mk5IRXkyYXZkdENTRzdDTEx2akRBclZXTjEyZUg0dVlqQllpSThuSGhkUGFwZ2lWc0puOExweHc0MXdmUGJpQW5CRXM5YTJrVVg1LW1wWjdrUGFlMnVManp6UDNtUFVucndoel9SODNiS1JZVzRZa0tVRGxCTW5WRkczdkJqX2FGNFo3cGE1eW1lN1d1cUZzTV93TnpTZEdDX1FFV0hoS0NTYXhBcnRfYmYxR01OQmFRTkJpVllGR2E5Rkg5ZHpHTFkxU0ZGdllUeWxUSHFtRndDeGdPSzN6a1NOUGhtcFV1RVBTcnfSAdsCQVVfeXFMUHFYOGM0TEhsSGtENnJQY0tMcXJwcEhGbkFpcG9wRURJY1JkeTE1S3dHZzlTM0xtU1NBOFk5cGxHU0Y3Q2ZScm03Q2lPOWtIamVKNEFwT0FlQmFfQ3FPTW91WWNoelpHdXBrTW5yTUxaRk1fRUtMQTVrUkpFMXhxcVNsMjJKdTZfTTV1aDVJR1dEY3YxR0Utc3ZJVng3OTNiLTIwR05oTGxJWlNVVVRHeDNmVmpfcGRJVDRWTnljUmU4WjFobjdwUFFrZjFkUTdLNVdGQmN1T3JhczYwaU10bVFTU0pteGVRQXBKSzlCMzFRTmRFRUlPVjhUbi0wazY2OTRNeGczNmc2YkdEOTBNVmRVazBQOHlldGNGVWl3SW1RSUJLUm9ydVpkbXBCWWpVS0VDZ0M2Z2hyRVUtTzJNMVB1Z2hLSEVuamhFT0F3bnNmX1ZTekx6WTRmRDg?oc=5",
+      "source": "سكاي نيوز عربية",
+      "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040116+00:00"
+      "collected": "2026-12-30T22:54:25.232786+00:00"
     },
     {
-      "id": "9560214a8ebbeda5a266fa74ab875973",
-      "title": "Climate tech : les technologies face au changement climatique - Bpifrance",
-      "title_ar": "Climate tech : les technologies face au changement climatique - Bpifrance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVlabnVLcndwSDZWQWR0TTFkRXoxeDFWREZwSjVITTJ3a1laMGtxWjdBUk1oWnpwSlZLSXgtRnE1R1pNTHV3UXpQSjJMdjROTjBNNHJOdFJ0TUpqQklrV2kwNWhvUVgxdEpVaGZJU29jQmFuT1FtbVFpNFZOV0k0dmp6d1gtbU1kT2NTdUF5ZUFoLWEzSVRnVUlrRlVLNnhnRHVvUg?oc=5",
-      "source": "Bpifrance",
-      "category": "طبيعة",
+      "id": "c72d1c0a2f5fff52cf5749685dd26b2a",
+      "title": "France Inter. . “Il faudrait arriver à faire son deuil du climat du passé”\n\nÀ l’heure du bilan des catastrophes climatiques de cet été, Jean-Marc Jancovici, président du Shift Project, déplore un état de “déni” face au dérèglement climatique, notamment des classes politique et économique.\n\nPour en savoir plus, écoutez Le Grand entretien par Florence Paracuellos et Benjamin Duhamel ➡️ https://l.franceinter.fr/dQr - Facebook",
+      "title_ar": "France Inter. . “Il faudrait arriver à faire son deuil du climat du passé”\n\nÀ l’heure du bilan des catastrophes climatiques de cet été, Jean-Marc Jancovici, président du Shift Project, déplore un état de “déni” face au dérèglement climatique, notamment des classes politique et économique.\n\nPour en savoir plus, écoutez Le Grand entretien par Florence Paracuellos et Benjamin Duhamel ➡️ https://l.franceinter.fr/dQr - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3FOcnRkc0YtaDlBZklBUFhWM3dFWVBVbkxHcmNVbkVxdkgxbXpkS1Z5dGJTdlZvQzVCNGJzenJwVm9LUjZ5NGpuM0JrZ0JROC1YZzNYanRLaG82WDJfTUtXcm9tbHZoWThfM29ra1J5N3lGTmFsaGRxbTlnMFRlOGFqaXVJUXJIay13UVV0ODFXcUxCMHRIR3luR2QtaDJhbWJyQlpzR0daZnFxVHEtakluVTItemJzTGNCNkVkS25VVTlkMmNZ?oc=5",
+      "source": "Facebook",
+      "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040106+00:00"
+      "collected": "2026-12-30T22:54:24.773721+00:00"
     },
     {
-      "id": "094f7cb186091e8287fd829715954c28",
-      "title": "Climate Sense du 30 septembre au 1er octobre à Paris La Défense - Paris La Défense",
-      "title_ar": "Climate Sense du 30 septembre au 1er octobre à Paris La Défense - Paris La Défense",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkM3cwUXhBSWxCYXlBQ2MyNEx3THpuek9BRWVyLW1QYXRUanVoTzZfcjV3VHlGUkJubmZQNF9oZUk5LXZiNVVwLU9sbTBFeHNkYkNpM2tPeDUycWl6dFZZU1E2bGNLV0ZwbFRyamJ5SmVrN0lHMnFMSw?oc=5",
-      "source": "Paris La Défense",
-      "category": "طبيعة",
+      "id": "91c8399ae0bbf9e7c9c9cfaea934f9cb",
+      "title": "« Un continuum de sécurité parfait entre la Ville et les services de l’État » : le maire de Libourne fait le constat d’un climat « plus apaisé » dans la commune - Sud Ouest",
+      "title_ar": "« Un continuum de sécurité parfait entre la Ville et les services de l’État » : le maire de Libourne fait le constat d’un climat « plus apaisé » dans la commune - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOemRpT3RPWWxCZkdXa0NHbTc2U2hxQnJmUXNZY09sUGdrbHhZODlKa3Q5eHJHcHZzNHdVYmtEVThGYjdKdV9xY3pIek5WOXBnYjdUZWJtRllmWTYwRGNla0UzdUlfNTNEdThTekhFekJ2dkRqNGczMUdtRmFocmdiZHMwWFJ3M2paMXR1V0t3UVd5UlZSb2Z3VzI2SVVsZFpnTFJqdjRtZzdfQWtsZXdJZHF1V0lJM1dLa1B3anhZN0toRTAzY2tNaGRZdGNuRkV4WEtEZGo4cC1MRHFJYVlxRGpTRG1DMFZILXdid1FQckVvUkVrNmJmU212VHJwcGR6ZzUyNENtTl92NDJBUFA5aXNTZXF3R01DX0pUNGFZYi1iYTJFWU1VMjhleDM?oc=5",
+      "source": "Sud Ouest",
+      "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040094+00:00"
-    },
-    {
-      "id": "3146adc2580ccb6029e238242421299c",
-      "title": "Adélaïde Charlier (Youth for Climate): \"Le système économique actuel est presque devenu une religion\" - Trends-Tendances",
-      "title_ar": "Adélaïde Charlier (Youth for Climate): \"Le système économique actuel est presque devenu une religion\" - Trends-Tendances",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzJjc2lKSUVLazl4SzR0bXJTS19NQUdOWWNmOTIxUDZIVE0wZ00zeTl1R19BRGVkM19yTTU3TXM1QUxMTll1Vjhwdjg5RHF1MzFaVWxwSnpwVTFfVEFkQzJ2LS1wRmRSSHVmeG9aeUo4WndObGF1MGpzT1dad19iT000NE1yQ2ZaX1ZjdzhrbDlHZWhKblhfLXN5blVHOEVxakZHQXYwNENjLUJxT01tNm1WMEFORHNtT0pmTC05Q0ItcTJxU19WRGZoQWFkTEJVaW5hVzFyZTBzRHVoaGJxekRYRFJXc2s?oc=5",
-      "source": "Trends-Tendances",
-      "category": "طبيعة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040079+00:00"
+      "collected": "2026-12-30T22:54:24.773692+00:00"
     },
     {
       "id": "70d828d626af308a575e8e2af11ec913",
@@ -290,7 +270,27 @@
       "source": "The Conversation",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040060+00:00"
+      "collected": "2026-12-30T22:54:24.773655+00:00"
+    },
+    {
+      "id": "3146adc2580ccb6029e238242421299c",
+      "title": "Adélaïde Charlier (Youth for Climate): \"Le système économique actuel est presque devenu une religion\" - Trends-Tendances",
+      "title_ar": "Adélaïde Charlier (Youth for Climate): \"Le système économique actuel est presque devenu une religion\" - Trends-Tendances",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzJjc2lKSUVLazl4SzR0bXJTS19NQUdOWWNmOTIxUDZIVE0wZ00zeTl1R19BRGVkM19yTTU3TXM1QUxMTll1Vjhwdjg5RHF1MzFaVWxwSnpwVTFfVEFkQzJ2LS1wRmRSSHVmeG9aeUo4WndObGF1MGpzT1dad19iT000NE1yQ2ZaX1ZjdzhrbDlHZWhKblhfLXN5blVHOEVxakZHQXYwNENjLUJxT01tNm1WMEFORHNtT0pmTC05Q0ItcTJxU19WRGZoQWFkTEJVaW5hVzFyZTBzRHVoaGJxekRYRFJXc2s?oc=5",
+      "source": "Trends-Tendances",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.773639+00:00"
+    },
+    {
+      "id": "b2b0dc4271bd7f2e2946911f7c84c812",
+      "title": "Vague de chaleur extrême en Argentine - Head Topics",
+      "title_ar": "Vague de chaleur extrême en Argentine - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnJFdFVKX2RaVkNTVXFxZXI0dG5XVFZ0MmNPdmpBSDA2SjYwWHJGclRvbUNJQUl6dVM3Z2Y2YjAwcWRVOXd4dDgwSmJzelF2WlFSR3A2Q2cyeFhjU29LclpSY240T1d2X0ZtSko4MmR4VFZPTTNBZ1Y3dDVRVlpwWXlnRQ?oc=5",
+      "source": "Head Topics",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.773625+00:00"
     },
     {
       "id": "72939d6f375d494c0e005c7e99358b0d",
@@ -300,7 +300,7 @@
       "source": "Science et vie",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040040+00:00"
+      "collected": "2026-12-30T22:54:24.773614+00:00"
     },
     {
       "id": "102a51168a950f5f4d88ad4b3bccc6bc",
@@ -310,7 +310,7 @@
       "source": "L'Humanité",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.040019+00:00"
+      "collected": "2026-12-30T22:54:24.773598+00:00"
     },
     {
       "id": "dce909b517d9564cf5ea1e311a6cd4ae",
@@ -320,7 +320,87 @@
       "source": "ESA",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:14.039982+00:00"
+      "collected": "2026-12-30T22:54:24.773565+00:00"
+    },
+    {
+      "id": "207b76018e4ed447364d835e408729bf",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds - Phys.org",
+      "title_ar": "Climate warming reshapes soil organic carbon composition, global study finds - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3o3ejRIVVdaOUdOQlo2Ri1QMjhlT3Vscm5Ia3lCZDU2QTUxRGtSWkZnU3lwek1PMi1qZzlmUjVYVUg2YmVidEVwaUlkOHQ0MHktZ3FwYTlKT2hqRTQtczZfekxKSWZoZU1nUXdkSm1tY2RJVEhaSlVZYzg1Y2NPcQ?oc=5",
+      "source": "Phys.org",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150654+00:00"
+    },
+    {
+      "id": "b0042b22f083455b11d1ab6b015c51df",
+      "title": "Three key actions needed in an era of increasing hurricane risks - Yale Climate Connections",
+      "title_ar": "Three key actions needed in an era of increasing hurricane risks - Yale Climate Connections",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWk0eGhHUW5sM3daRlFCMHRrMGp6a01Nc2hmbmg5dzFXUFdfMGhsdXY2VWl5c0xXY3NtTUVJYmg2QkZIZlZDdXF4N2hzQXExQkYxY2FPS0tuc2FZcnFubkhQM3BzNWttSmRvSE9lSW5RNEdFYzJZQ1FvTkh3RWJXalU5b3BuRW1vZzQtaXVQTFJYZFdJUnJNUkVqNTZEWWd0Nzl6TC1jblhtTmhz?oc=5",
+      "source": "Yale Climate Connections",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150646+00:00"
+    },
+    {
+      "id": "dce3d34344d0be572ce93ca073e53077",
+      "title": "Oregon’s Climate Action Commission offers recommendations ahead of coming legislative session - Oregon Public Broadcasting - OPB",
+      "title_ar": "Oregon’s Climate Action Commission offers recommendations ahead of coming legislative session - Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNm41VW1ha2FaSG1zbktLR29UdFZ1T3NtZWtCd3JWejNaSkJsOU1RQ25HaWkweVNXZmxKaFp4b2RSd1BNR0xqOEd6ZklBMGJDZ0VvTmc3Q3d6WkFfSHZRcDdfeExNWk9tLTE1aGNtWnJiZzl6ZHZxZ2dIaDNTei1vLUtWaWhxY2kzNjVSb3Z2eEEwQQ?oc=5",
+      "source": "Oregon Public Broadcasting - OPB",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150636+00:00"
+    },
+    {
+      "id": "ad3aafa3a568216c6b27ba81f0f3fbca",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report - Al Jazeera",
+      "title_ar": "Climate change linked to 19 of 24 extreme weather events in 2026: Report - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkZUdnAxNEU4VTdGVkxJcnhYdlVHMmt3OFdFRGNkS1J5c183YWV1V3J0cVVzYUczVkRfZTVVbjVLWUxZRVBGZThDb2tiWERqU2JMbm4zclRwSkhXVXB0TC1QdkVoYVBrXzJkYTV5OUdiaE1Ya0hINlRUSGlGLUg0UHFFTG1EZS1NYlJHZVFkeTJMNkp6SXlYMkppejd4WWgzOFRwQmdmdFFRWm5IRU11OFF6Y9IBuAFBVV95cUxNaUFEbVdzd2dfb25wdWZZYTRHNUJlYnV6NHJ3WG5IYkZkNmstc0Mwd2pXTFRPcjJST2dfaEs5ZzhoZERJbDdGWWl6RG1Ld0dVU3UwLXNoRDJoaWhqeHZPRVVzRWVjd1B1ZEhZWnVUZE9wZUFQMW52Ulg5aDVMRHMtUGpTd2FuYXhaRUdrdVpVS1lKZTd2bVhqWjBjSzZJbmoyTVVvc0RpekFzemhUN2pNZmhkNjhTc2Jf?oc=5",
+      "source": "Al Jazeera",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150620+00:00"
+    },
+    {
+      "id": "1b187f0b51d632a5670b350695499d2d",
+      "title": "Climate emergency: Damage exceeds $136 billion - Vatican News",
+      "title_ar": "Climate emergency: Damage exceeds $136 billion - Vatican News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHg2OWhZdDNnS0FrazZBRExxcUhoNmFsRnNCbkhpWWFISVNtTTJIM0JzRXFIcnRSOG16UGVJdnctWmhLMXpwWkRZLVBWb2RTU2Rpd3p6RjRVMnc5dzBueWhKa2I2WXBhRDlyWi10ZU1neFFJcFhReGNlWjZJR1c0elpEVUROVEk3UnB3WHlNcURvN2hNb3hBMVFRaVo0bHlPdU1pSXhEMWJaNk1DbnYzQw?oc=5",
+      "source": "Vatican News",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150610+00:00"
+    },
+    {
+      "id": "af42732a1a5c8bd9f4ee72a831564533",
+      "title": "Could Juneau be a climate refuge? - KTOO",
+      "title_ar": "Could Juneau be a climate refuge? - KTOO",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56VFN4bm9LcTF4RzRlTk9DVXo0S3haUnFQdWJZemNBdXNianpLQWJrQkE2LWJxR2s5d1V2MThkYmp5ZUQ2MHdHbEFsT2FrcjRFazdGWi1KRGtVNzMwU1JITXdORW95TTVoU1RlT0VqQ0N4M2s?oc=5",
+      "source": "KTOO",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150600+00:00"
+    },
+    {
+      "id": "921ba41a14b31d89a84a18b83100912a",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying - WIRED",
+      "title_ar": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying - WIRED",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtWbE53X2NTUDYxWklqakE0b2hWS0lzeVJ2eDF6V2xvaGFqSnR0ODlwdXBISWhmMHRVYWdITzJRZmRleUpkUjM4Qy1UdnFfSFFuVFI5TDlIaThWQ2gyLVBxclBWenpEU0RqV0xKbzJUQ1BtenExeDdHUVRVVVA2eUs4VEJpTFdsajFjclpVaEo4eTVraGJINEtR?oc=5",
+      "source": "WIRED",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150590+00:00"
+    },
+    {
+      "id": "f9ca0d9b2e62f0167554040c16d5f0d1",
+      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate - The New York Times",
+      "title_ar": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTldsdW1QUXlXZUpnbUh3RHlCbDFwQlhlNGczbHNtLU1uT2N1ZlFrajBFaWlHU1RXQk82RVdyV2JoUlBHY040LVpzYUpjQkk5RExObzZyWjNxRHNKR3Zhb2FUSUpwSzJXUDl3M2FmOTZpRk4yRnZURjhJbEd5a0tqbUNEYw?oc=5",
+      "source": "The New York Times",
+      "category": "طبيعة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:24.150557+00:00"
     },
     {
       "id": "8153cdce7f6989595ff536f61d6b2db1",
@@ -330,7 +410,7 @@
       "source": "riotur.rio",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.095048+00:00"
+      "collected": "2026-12-30T22:54:23.488876+00:00"
     },
     {
       "id": "7e54324dd6ef18ddca8fb8dc3cdd2ea8",
@@ -340,7 +420,7 @@
       "source": "قناة الغد",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.095035+00:00"
+      "collected": "2026-12-30T22:54:23.488866+00:00"
     },
     {
       "id": "d6201934314bb19ee20c9159f69a042c",
@@ -350,7 +430,7 @@
       "source": "AFP.com",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.095024+00:00"
+      "collected": "2026-12-30T22:54:23.488857+00:00"
     },
     {
       "id": "1066993591e4572db13c35b1b64b077a",
@@ -360,7 +440,7 @@
       "source": "Food and Agriculture Organization",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.095010+00:00"
+      "collected": "2026-12-30T22:54:23.488845+00:00"
     },
     {
       "id": "a9ee877254e36be8186070d841c86a5a",
@@ -370,17 +450,7 @@
       "source": "العربية",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.094992+00:00"
-    },
-    {
-      "id": "58ffe78ab5c805b3081b035a8bbdc258",
-      "title": "من حقوق البث إلى مخاطر المناخ .. 8 أرقام رسمت ملامح اقتصاد الرياضة في 2026 - الاقتصادية",
-      "title_ar": "من حقوق البث إلى مخاطر المناخ .. 8 أرقام رسمت ملامح اقتصاد الرياضة في 2026 - الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNYXlSbjhfYmFCWktTLXJ3ZHFhUVM3SGRQbXZhME9kbnE4XzR5RlNxUEhFdFVkekxjUmtrZUhaMTlCd0wyZUVVaHNmWXFJS2FpU2VIRXlpUVpQdXhYX0FaR21fRm9YT1VhRUpIaHRKSkZRbGpBNGRjd3M1WmEzV3VUTWI1MUF3SVl0LXBUN09LcldQbXZNNmRtT0g3Nl93Sll6Q19uUTZDSGdGblFoMTBoZzR0ckZfM2lPUlItbFU3bEFabUNjbVgwVW9oM2RXWU1sQjh5ODBNeTFFQUQ3NlkyWXNuWlRibWhHSUpvdHVTMEhyU2NILUNQeWZQZjlUUG9udXRueU9oSGlUV2FGbGhnWGRtaEFGMG04ZXRNMVBfZ09zM2xKbmJwOWFtekQ2ZjhLdkVNUTdRVlRYWkRlTmZUOW55SkVkLXpRR29QVEhfUTZyc2wyVXlpaXZHRlowUmtmM0FzNUJJNzFTUXRLcFVkRGxPaEdNcEpvUzBTMFJtRnlUZDRDLWNxSXlHQjNkNjVQQ3VEanlDSE1XdmlZelcyZjNRcGp4NlhIZ2dVUXNHd2dpVDdQS1BkWjlDbi1rMG9jN3lxak9OMHRGRDVwQll5VkRFdDI3T1NTRHFUeUlob3VJWTJnLWtMWDNKTXZIbm9ucS1GVkEzZ3ZycEVtTkJYWXltbnVaYk8wZkF3WDJRUTFyZ2dfSTItcWd2V2Z5dElDNVJZOWJmeFBuMU84S2dJbTNLOFNETnlNQTJndWZB?oc=5",
-      "source": "الاقتصادية",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.094972+00:00"
+      "collected": "2026-12-30T22:54:23.488832+00:00"
     },
     {
       "id": "35ac632182c8ccfca0dda1b1fd2059c1",
@@ -390,7 +460,17 @@
       "source": "الشرق بلومبرغ",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.094957+00:00"
+      "collected": "2026-12-30T22:54:23.488817+00:00"
+    },
+    {
+      "id": "58ffe78ab5c805b3081b035a8bbdc258",
+      "title": "من حقوق البث إلى مخاطر المناخ .. 8 أرقام رسمت ملامح اقتصاد الرياضة في 2026 - الاقتصادية",
+      "title_ar": "من حقوق البث إلى مخاطر المناخ .. 8 أرقام رسمت ملامح اقتصاد الرياضة في 2026 - الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNYXlSbjhfYmFCWktTLXJ3ZHFhUVM3SGRQbXZhME9kbnE4XzR5RlNxUEhFdFVkekxjUmtrZUhaMTlCd0wyZUVVaHNmWXFJS2FpU2VIRXlpUVpQdXhYX0FaR21fRm9YT1VhRUpIaHRKSkZRbGpBNGRjd3M1WmEzV3VUTWI1MUF3SVl0LXBUN09LcldQbXZNNmRtT0g3Nl93Sll6Q19uUTZDSGdGblFoMTBoZzR0ckZfM2lPUlItbFU3bEFabUNjbVgwVW9oM2RXWU1sQjh5ODBNeTFFQUQ3NlkyWXNuWlRibWhHSUpvdHVTMEhyU2NILUNQeWZQZjlUUG9udXRueU9oSGlUV2FGbGhnWGRtaEFGMG04ZXRNMVBfZ09zM2xKbmJwOWFtekQ2ZjhLdkVNUTdRVlRYWkRlTmZUOW55SkVkLXpRR29QVEhfUTZyc2wyVXlpaXZHRlowUmtmM0FzNUJJNzFTUXRLcFVkRGxPaEdNcEpvUzBTMFJtRnlUZDRDLWNxSXlHQjNkNjVQQ3VEanlDSE1XdmlZelcyZjNRcGp4NlhIZ2dVUXNHd2dpVDdQS1BkWjlDbi1rMG9jN3lxak9OMHRGRDVwQll5VkRFdDI3T1NTRHFUeUlob3VJWTJnLWtMWDNKTXZIbm9ucS1GVkEzZ3ZycEVtTkJYWXltbnVaYk8wZkF3WDJRUTFyZ2dfSTItcWd2V2Z5dElDNVJZOWJmeFBuMU84S2dJbTNLOFNETnlNQTJndWZB?oc=5",
+      "source": "الاقتصادية",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:23.488802+00:00"
     },
     {
       "id": "f321f02e7b3758fead88b1bcd750169d",
@@ -400,17 +480,17 @@
       "source": "الجزيرة نت",
       "category": "طبيعة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:13.094924+00:00"
+      "collected": "2026-12-30T22:54:23.488775+00:00"
     },
     {
-      "id": "765ccef6115a3ce104cd066fc45eb911",
-      "title": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers » - Le Monde.fr",
-      "title_ar": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers » - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZjIzR3FaVjdBU0M2Wm1QZ1hLb21LZnd4dVlUM2Q3VDJfRDByZ2NzY0FBTW41VVlMcEh4TU1LYjVzSlEtaXhiSU13NktZUXdkZl9hRDZkSkNxR3M0dm5SaU9KRVZNMlpVNTd3QUFuZVRVNWR3NTZqMXc0N181TmZiUE5mLUZTSGYxUkFwRU1CVTc2U2hKUk5SZDVia0tjck5xSzdYTUcxbTBsNzJNaE1DMk9zSk9hNnMtdFJIT09HWF9qNTljUHY1MXRLWkRqQ29FVWYwRnBfaTBzN041OHFKa0VQdnE2VjZRa3ZKbHhPLU1lNE1lemdRZnh3RVdjSDJGVGVIc0drUE03eEc4UUtlemhyQW03dzBLYVBEdzF1UUVDanJvOG5iWFRQZHlOOFBRSHNBVm9NTUVobTh6?oc=5",
-      "source": "Le Monde.fr",
-      "category": "عام",
+      "id": "30bb46797a004e043e609804c0c9374b",
+      "title": "2026 - One Health Summit : pour une meilleure santé du vivant et de la planète - France Diplomatie",
+      "title_ar": "2026 - One Health Summit : pour une meilleure santé du vivant et de la planète - France Diplomatie",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVXNQTU1oaEl5RkdSZ29pU2F1NmZXcU1Ic0ZRZFRWSXRWNmVsbDlCc0dGLVdmR01HVVhwbDZCTzk1RnBzMElWREh0ckZzd0JiQmRXQXl4bDJUeXdzTEYtSnh4dkZkaVI3dUF4NW1VMVloQURXRUE1QUk1R1ZFeGdxd1ZLaG1mNm9IaVBnaGVpdkQ4RGo5U1dBZ1NUcWtueXpjZTdfekQ3SXIxa0FvcmVES21uU0ZkV0sza0R1RWRSYXNpZl8tM01ULUVCejVYanZYb1ZaajEwNmE2S29yYmZDUFlpa09xbUZaTHl3MFV5V0dwWmNGT3hqSVVBQmlucnJONDFaMklzZ3owbVN6TUlSay0zaExzcFh2QXZkRlhsWDdLNmxFaFNmNjdmcjZQMEJJRmV0WWhOYlRoYVJaWGEyQ3daem5WZHlFcUFYa3lJcGNrSFN6R280ZXVfWEEyMDJubGJJM196SjdqMDMzdjh5OHcxSjVxOVVoOS1VRU5XNTBLQ0xmc0w1ckJYQzgtNl9CTjN3R3ZENHZHeTA?oc=5",
+      "source": "France Diplomatie",
+      "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541968+00:00"
+      "collected": "2026-12-30T22:54:22.957173+00:00"
     },
     {
       "id": "7dd34ffcd2a25f92d9ef75b105f8c795",
@@ -420,7 +500,7 @@
       "source": "Université de Montpellier",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541946+00:00"
+      "collected": "2026-12-30T22:54:22.957160+00:00"
     },
     {
       "id": "df3a15ec7963a071f26c5c3a4676763f",
@@ -430,7 +510,17 @@
       "source": "Brief IA",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541924+00:00"
+      "collected": "2026-12-30T22:54:22.957142+00:00"
+    },
+    {
+      "id": "765ccef6115a3ce104cd066fc45eb911",
+      "title": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers » - Le Monde.fr",
+      "title_ar": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers » - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZjIzR3FaVjdBU0M2Wm1QZ1hLb21LZnd4dVlUM2Q3VDJfRDByZ2NzY0FBTW41VVlMcEh4TU1LYjVzSlEtaXhiSU13NktZUXdkZl9hRDZkSkNxR3M0dm5SaU9KRVZNMlpVNTd3QUFuZVRVNWR3NTZqMXc0N181TmZiUE5mLUZTSGYxUkFwRU1CVTc2U2hKUk5SZDVia0tjck5xSzdYTUcxbTBsNzJNaE1DMk9zSk9hNnMtdFJIT09HWF9qNTljUHY1MXRLWkRqQ29FVWYwRnBfaTBzN041OHFKa0VQdnE2VjZRa3ZKbHhPLU1lNE1lemdRZnh3RVdjSDJGVGVIc0drUE03eEc4UUtlemhyQW03dzBLYVBEdzF1UUVDanJvOG5iWFRQZHlOOFBRSHNBVm9NTUVobTh6?oc=5",
+      "source": "Le Monde.fr",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:22.957131+00:00"
     },
     {
       "id": "7f73638ef3359abb0c905a44d31dd7fa",
@@ -440,7 +530,7 @@
       "source": "Touteleurope.eu",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541910+00:00"
+      "collected": "2026-12-30T22:54:22.957113+00:00"
     },
     {
       "id": "b897340ae2aae943d24b28f7a97b5eb9",
@@ -450,7 +540,7 @@
       "source": "Pourquoi Docteur",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541892+00:00"
+      "collected": "2026-12-30T22:54:22.957098+00:00"
     },
     {
       "id": "5dd15fe0b9b1fdc5f3dbc6bc0c26881f",
@@ -460,17 +550,27 @@
       "source": "remio",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541868+00:00"
+      "collected": "2026-12-30T22:54:22.957079+00:00"
     },
     {
       "id": "bfe58b29598ffc2fd268a4c7ff35dc27",
-      "title": "Transcript : BrightSpring Health Services, Inc. Presents at BofA Securities 2026 Virtual Home Care Conference, Dec-08-2026 01 - Zonebourse",
-      "title_ar": "Transcript : BrightSpring Health Services, Inc. Presents at BofA Securities 2026 Virtual Home Care Conference, Dec-08-2026 01 - Zonebourse",
+      "title": "Transcript : BrightSpring Health Services, Inc. Presents at BofA Securities 2026 Virtual Home Care Conference, Dec-08-2026 01:20 PM - Zonebourse",
+      "title_ar": "Transcript : BrightSpring Health Services, Inc. Presents at BofA Securities 2026 Virtual Home Care Conference, Dec-08-2026 01:20 PM - Zonebourse",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdkx3aXVIUG1nbEl4YUZJZ3RLaGoxZnlZcnhmd1NjQkllZkpOTGhJcUFhZzhWUnY5bzQ4dEh3b1hTaGtsZ0d1QWIybTM3cDFOSy1CZmxnSldSc1o1YjIwajlLcjQxNGhFbjEzODFCVDZJMHkzOVN0WThQTTlZelBIeDcwaGQxU0h4VXVWOHpfZHRueXRiMlRaUXF4VFRzQmppVmVpTndOVmNHbG5tV3MwaHRQMFdwS0J1XzhqZVBZSWx0anJZcmkweVV5YnpEMXNobnlHa05HVU82c2g5Nmw5MF9jSGxzaHJjVGNhNGRJb2gtbjdHaUVXWm56WG1POFhhRUIzejZNa0QzS0JOelJtc04xNG4zYVAtc0FFQQ?oc=5",
       "source": "Zonebourse",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.541842+00:00"
+      "collected": "2026-12-30T22:54:22.957052+00:00"
+    },
+    {
+      "id": "2505396dce1b41fa48f17c976ff2a490",
+      "title": "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH - CNN",
+      "title_ar": "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH - CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vUTY3VkJSOTZiOF9QQ3pHYW5JbjRIWjctaUU0NzFoUENIaTVPYUw2anRrSGJEdFBSSkIwSE1xSmlnelJ5d1JiVVcyaG4ybjJaZlZVRkw0Zk9mVzZqdkQwR2d6QThLZkpLZGhiRVQtLWVHbElxYnpz?oc=5",
+      "source": "CNN",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:22.438698+00:00"
     },
     {
       "id": "89c833f99b696ffe0c65aaec226308ac",
@@ -480,67 +580,47 @@
       "source": "Politico",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092979+00:00"
+      "collected": "2026-12-30T22:54:22.438683+00:00"
     },
     {
-      "id": "4c09f06165c2cbd9ad6dc3f423847bcb",
-      "title": "Medicare for All faces an uncertain 2028 fate among Democrats - Axios",
-      "title_ar": "Medicare for All faces an uncertain 2028 fate among Democrats - Axios",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGdDVEdpTnVDS0c3QmhjbVBKTzVldG9HMGhEVVI3M2lBSjZPdFl2UUk4TDNSR2RJa2R0LUZtVU9KdHZ5N1ZERzZFYmdYVnJ0YzRLcEhxbllEMHVTenZrRnJxUF9ILXJ5MWNxMm9ZWUgtZXU2UWlwaW1taUJMVGc4QkFMS1I1T29nVWVqLWZR?oc=5",
-      "source": "Axios",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092967+00:00"
-    },
-    {
-      "id": "3f6cb5786eaf2c61311463e3919a48b9",
-      "title": "The Best Longevity Advice of 2026 - The New York Times",
-      "title_ar": "The Best Longevity Advice of 2026 - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KbjY0U2UwdDV2S05OU2hVeWlfVWtraFNnMW0wVWlxWkZ2bmdReHFiakFRYW9zczAxSHVSQUROdVhkMG16d2VodnFmbDNDTVVGRW12M3hBSkhsUWQyR3dicncybGJRN1dwZVFFcXdMRjFzcUFtbTRNdWZxYw?oc=5",
-      "source": "The New York Times",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092955+00:00"
-    },
-    {
-      "id": "023f396ad92793e1db28e73bf8f8430f",
-      "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026 - The Guardian",
-      "title_ar": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tX25ZUEhUM04xekZGM0FqanpLRms4YlBKTDNBNW4zMHRpTFczV3BxUDRaQmZnWW9EcnVtbnJVcEpRSEkwQUlocGRnYlp0N3d0LXBqaHZYUWZkcXloY1NuNFhiQnpGd3JsX3RnWWxqcGNIWGhmaXJzRQ?oc=5",
-      "source": "The Guardian",
+      "id": "216203594fb3595cadbbabe000a66b28",
+      "title": "Jefferson Health, Independence Blue Cross reach new agreement, averting possible coverage disruptions - 6abc Philadelphia",
+      "title_ar": "Jefferson Health, Independence Blue Cross reach new agreement, averting possible coverage disruptions - 6abc Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON2NYcFlOMEdRT29tbm5jbXJKQmFjcUE2clUxWlZjNEZUZlRQdlcwSlRsMHowZU5GRjJGZHJUWndKT04tckZMQ3NlQXdzeHFFQ0QyREpBNTNzSUxMZk1ZS1ZFMm9iOG9KYXFMOTVOajR6TGNoWGVmbC1HZDRfU0VUeDhJZllRLUx4M1k5OUdOeWF4RnA3VkZmd295V1VlclNNZFZoU09oRUMwaklQTHZBVHZtalA1NDhkR1NuOFVQU3piSUJHeHpCRVk1c9IB0AFBVV95cUxPTTRGLXZxeFRQdXluNEVZS0xfQTNacnkzb1MtalRRSExkS25CWFBWcUdSTVpFeXFSeWNjX00wbHpDbHNRdXFyVUFPM21DdkF5eUNZUVdheXM4WF9ZZnQ3Y2tUN0JGNFl0WjhlWmxCWHg4b2VmemZJUUNKOFJxOElRNXFlYXB3YjdfenI2TXNxRGxremIwbmZWelBnTlVvRTlLcTNaT0FEcGFXckFseUZ2dlFiaEZaS28teWFhYlRqQ2hZQk5COWp4UHNDbHhmZElz?oc=5",
+      "source": "6abc Philadelphia",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092943+00:00"
+      "collected": "2026-12-30T22:54:22.438656+00:00"
     },
     {
-      "id": "17d81072e3db8f2df7cc94af28d4e6f6",
-      "title": "This 3-Step Formula Will Simplify Healthy Eating and Exercise This Year - TODAY.com",
-      "title_ar": "This 3-Step Formula Will Simplify Healthy Eating and Exercise This Year - TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2VjYy1ibVF6NlRzX2N5M0V2S0k5S3dKa0JpbkJmeEY0b0VTUXFVOTVMQzdhTHBmdlhTR24wSEo5TU5pRTgtMzMzRE5sRXU0eW9IRHA0NGNRSjlWa2x3ZkxTOWpNUGZJVnVVNVQwVlFhWHNUc2lZRjdGaXhjWkFXdkM1d0tmQndVMlV3SWh1Wi1aSTY4N0VzaVZwQ0dCNERQNURCMThLUW5FcEpFQ0E?oc=5",
-      "source": "TODAY.com",
+      "id": "c851b8840e34277df426cca6ce44185d",
+      "title": "San Antonio is the ‘Amputation Capital’ of the nation, Metro Health says - KSAT",
+      "title_ar": "San Antonio is the ‘Amputation Capital’ of the nation, Metro Health says - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHJoVHVlY0xuU2VYWnpOdkxIWkZFbWdKaVN6Y3pDNWZ2ZkVfbFdpSWpKdWV1ay1OUDlSOEZEallfUC1MdzNwV2F0ME1QZks5emthZ1JnVmR2VncxOHBtb3FVZURkTUtyczFDbmd0Z244aHNtV2hYbUVEdU90dGFRa2tDbXl1LTZKa2hNd05sdHM1WWp5MTZNTGZhUTBkOUhpMkJMUkFNLUVCUW55cXp5UmJibw?oc=5",
+      "source": "KSAT",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092924+00:00"
+      "collected": "2026-12-30T22:54:22.438645+00:00"
     },
     {
-      "id": "12fb544b92b5c108307d016a21d35da7",
-      "title": "Better Memory In Recent Generations Offers Hope For Brain Health - Forbes",
-      "title_ar": "Better Memory In Recent Generations Offers Hope For Brain Health - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTdTeXJ6SnRRREhmeFVsWnVVVVdad0o4T0NNNWtNUVZzZEdiQnhQYkR6S2Z2Wm12UjFyNDFNNkpjTEFVcTUza2hQOFlUaDZzNXJMcDZvc3gyZjRjQk1TeWZOb0hMLUdQaDNSYzhDdzF0WnBoWjMyaHRERVVBZGVub0NyYlhMTVN5ZUFCSy12OFBrSzdEdklfcjhrNDdfeC00aFlsQTd4SEpJT2htZzU2TDI3Vk1SV0dCM0U4d0ZSUQ?oc=5",
-      "source": "Forbes",
+      "id": "3bba09271b9118c3091107fe2cfdb2a5",
+      "title": "Atlanta Falcons running back Bijan Robinson provides health update after missing Week 16 - NFL.com",
+      "title_ar": "Atlanta Falcons running back Bijan Robinson provides health update after missing Week 16 - NFL.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGx0R2NDLVZUSFl3YnZiUTJMaEZhek1rTXhyVGJzWWtVbnd3Qy1aajR3dDdSMWNPQU1Vd1NVU0FvdkR3eE04UmtmS3VpZmM3djRyU0UtYXpySWI4eGg1eUtZcWgweEh2cDRHcGVJMGpMbnlvOVl2U0VlWWNJa3lPOGlCWVBuSFZRU2tHQTltSQ?oc=5",
+      "source": "NFL.com",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092912+00:00"
+      "collected": "2026-12-30T22:54:22.438631+00:00"
     },
     {
-      "id": "55ce3d3f6869b6a82ff8bfa31e4b764b",
-      "title": "Opinion | New guidelines on cardiovascular health are out. Here are 5 big changes. - The Washington Post",
-      "title_ar": "Opinion | New guidelines on cardiovascular health are out. Here are 5 big changes. - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS24wUDQ2bG9jSmdYMjdsRzFnbU5MZU5fNnAzelI5Uk8tLXQ3ZVBHMlZmc0NqcDNKQzl6REtaS0kwZUFWSW1KZ29YUGpCOHFKVlFEd3NGeFpwVFZ6ZllPTzVOWFQzbDNWclFqZjAyUlRPREp4SkpYU1JYQkpjZkFUYmhpY25CS1duaEhpd0NGODNheWNqd0xqZTczczYzTHROOGlzNW16aUxJRjdQT3N1M09zVVdhZw?oc=5",
-      "source": "The Washington Post",
+      "id": "e07cfce72970e3b28e9b7c7999f85f5e",
+      "title": "Still imprisoned in Japan despite overturned conviction, Indiana man facing growing concerns about his health - CBS News",
+      "title_ar": "Still imprisoned in Japan despite overturned conviction, Indiana man facing growing concerns about his health - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlNtWE9Jano3QWFFcGpiaTI4VF85RFZuaGE5MHM4ZHpyajgxZDJPNlhUTm5YcTdfVzJ0UG50SVZleElPeWs5Nnh4MWhCUjFVLTZuZjVncXdzU0paOEVpakdocFk1bWRwVXZ0eUNWLVQ4RWFLMmJKYUpSZldSUjJUdW9SV0RPdmtlY1RsdE1HWGkzdU96Q3FzNUpkX2R2enBrc2lVdHEwQQ?oc=5",
+      "source": "CBS News",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092898+00:00"
+      "collected": "2026-12-30T22:54:22.438621+00:00"
     },
     {
       "id": "3855042be5162bde4e41ebdecfe5b6a1",
@@ -550,47 +630,27 @@
       "source": "The Hill",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:12.092874+00:00"
+      "collected": "2026-12-30T22:54:22.438610+00:00"
     },
     {
-      "id": "9291b9ad9a9cebbcbbbbf88658ca4f66",
-      "title": "هجوم ARTEX على Orlando Health: سجلات Epic لا تزال متوقفة - OrcaRouter",
-      "title_ar": "هجوم ARTEX على Orlando Health: سجلات Epic لا تزال متوقفة - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEgxUDJnYVFFMkpCRW5oaVdGd3c1aU1rLXV3YzNfTXhrWU5RZXI3dmI3VFBza053SFZFT0w4RDJaU2lJMkNyZDlBdFpycGdzZ3ZzSW9obFNXQWQtTUF0em9XNzZoRVNHV3R4QmhVTlhibXNqNUFaeWJYWHdhVWtVMXh0Ym5NZ0ExNDFxc292aGY2ZEpZT3ZNVTNSSDVJMDJrV0VRX3FENA?oc=5",
-      "source": "OrcaRouter",
+      "id": "1f5bf98ee1d19167235281cd956189d9",
+      "title": "6 ‘healthy’ habits you can let go of in 2027 - The Washington Post",
+      "title_ar": "6 ‘healthy’ habits you can let go of in 2027 - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbktlbUNNcDF0S2l6ZnRJVndzRmhwUTNaU1ZCQ2xqdnNJUlR0RVozZDJQa01GUnc1Z2I2QXctakFDLWRJa1Z4Y0hLV3NXNEpmYzVmTmc3OGJqTUJuejdGc2l5QWg1SHZ3VGo2NEJqRWFGRWlTY0RGQm5QWFU4TkhUcFowZWF4UEpWV2tCNmZaNHp5QQ?oc=5",
+      "source": "The Washington Post",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614909+00:00"
+      "collected": "2026-12-30T22:54:22.438585+00:00"
     },
     {
-      "id": "694505f838d23b71259e0e994a62de3f",
-      "title": "من الإفراط في تناول الألياف إلى مواقف محرجة بالحفلات الموسيقية.. كيف أصبح البراز قضية نقاش ساخنة في 2026؟ - CNN Arabic",
-      "title_ar": "من الإفراط في تناول الألياف إلى مواقف محرجة بالحفلات الموسيقية.. كيف أصبح البراز قضية نقاش ساخنة في 2026؟ - CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2hjWHRZa09VX3VoWXZRNS1QOVIyZkEzWEc2UTZKUUtmYWp6NlhnN2JlaHJIWTcyYWNiazAzT3RMdDNnS1N0UDRNMVRROUFLZjVMbERCY0RxcHgtWUU4bWRRN0U2X1h4RklVUmpBM0ltTEFaNFBTczlTQkc2ekJ0TDE2TU81SUVtbHRvZkVXZUhZZlIwd3g1QWdR?oc=5",
-      "source": "CNN Arabic",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614894+00:00"
-    },
-    {
-      "id": "eb52a3f121568bffaaa1a1f7fdc6a073",
-      "title": "وافي هيلث السعودية تحصل على تمويل جديد لدعم خططها التوسعية - Wamda",
-      "title_ar": "وافي هيلث السعودية تحصل على تمويل جديد لدعم خططها التوسعية - Wamda",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3IwVHBCVUp6UEpwT0trRDFaQ0U0clkxLUdMM0ZGMTJnNW53YTBVQUpUR0w1V2pfbFRmRFJXbzl1UExreWVvajV5VUt2RndsUUZlNmRPcDIyaTN1ZkxOcXFTQTM1VUgzYkJyZnh4MHdnSjc5MlhXblA1VUpXcmJGdi1mWEwyTDRDSEVJTm1YMzR6MnNUWWZtaTlxd0ZwNmt4ZlZHWFhVR0lzZ0xldEZ4SjZ0Vk04dw?oc=5",
-      "source": "Wamda",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614877+00:00"
-    },
-    {
-      "id": "644e99ce4c8d48101fde1b756adf8eb6",
-      "title": "Saudi German Health Announces BOD Member's Resignation - صحيفة مال",
-      "title_ar": "Saudi German Health Announces BOD Member's Resignation - صحيفة مال",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmlfREhJNGdpaFljdnZKX05EeEl6TUw4RDQ2VkRKUDBDZlJCQ0d0WC1Mam1OQUxXS3k2LVFTc05jc0JURTYzZUdCVDdDTGIwUnhTcl9tSzZqVU54SnZBNzY0czB2bWY3MGtsWnVXQXVYQkVLSi1kdjVuTTJkaWF5MlBiSHhTelRGMElvdzFFeUVIQQ?oc=5",
-      "source": "صحيفة مال",
+      "id": "0e1ef57421229d6bd873e8e928945c04",
+      "title": "8 اتجاهات فى الصحة روجت لها وسائل التواصل 2026.. بعضعها غير مثبت ومثير للجدل - اليوم السابع",
+      "title_ar": "8 اتجاهات فى الصحة روجت لها وسائل التواصل 2026.. بعضعها غير مثبت ومثير للجدل - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQR3VEVmh4aVc1Xy1qSjZPZHRlbGpvb0ZTVlhZeGE0bldkWDZGUVJKQ3FZN2x3Qzh5VjlKSXlINkN1UFdYRFU1aXBsQUE3emxfeklQV0ZnMVY2Rk9yWTVSRWZHTTBJRGNCbG9KTXhCNHBwNGkxTGwwX1RieldMeFVaSnowSnVkVklSMDNOOVN4NnFmNlhDSmR3dkFoTEhDWDFfVzFkVGRFbWc1WUtjYlFtWlQwczE2OUlpRE5VN294TExvUzZSQ1ItOTRaNWpNMEpDVFFWYUNWQVdhaWNBWjdUMEdJQ2VidlBENWRxZGNVeWc2ZTFXVTlRSlJrOGNRMlRnWlRYa2ZpM1JoN09NOHk3ME5nWUlvZ1V0cF9hTzg3RkE1VjVoWkRtZHBQMkdoVGtES1gtNXNDV2t4b3haWUlPSWVUYmJkUmFpMGN6T09yZm5KYkNKLTJUZDFLMzlNVnZsazNUVmVxOTRsX3U4MnJlTXpWQnJPQWwtTjdCVXBrMnlBaWhOMWhLMnc3M3EyaHJNNWgxZU9YdDlid0JRYTlSd01FalZSUdIBoANBVV95cUxPWUNlWnAycURQSUd2QjVHOVRnc2dOd2dkLTVMMkFfT2dmcFBWM3ZBS1hBQnhtZ01rT2Nmb0I3VGN1VTVDWVdBR0tFSTlSNWVoT3RUMjRnNmRVTWRBNlZUME9raVlUdmdPRjJRdFEwRmYzbDFIN2Zac2JRM3UweXBnU091aWM4QXFzTXRtYTRBZU4tMS1IcTViMEx3WEdNeDRJM2szWTFBM1MzSnJ0RTdMdmY1OXlSTXU2X0cySFhSb0JxcUtCVEcxdDZSbV84VEd1VE5UWWxaWFppUXlOQTh1QVppdUpwa2pHVFplYy1haDlNb05RMTNpbkVvT3BFemx3M2pyVlFwYUZIOFNkVHQ1Ty00X3FxNXliVXU4WVd4dWxKN25SdnZHc0VuQTl0MWR5bkJBN25CcERSTkxnYVUtUDlRaldzVUVLNjdYUDh3UmdHbm1UUUxSdVlENkZVWmx0UjlGTnpnT2stdThKc0g1SDA1LS12LTJscTJ2VjF2b29oelhsQ1MtaThRTEl3amttTGRNU3M0c2tJMk5WY1Z5dQ?oc=5",
+      "source": "اليوم السابع",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614862+00:00"
+      "collected": "2026-12-30T22:54:21.727771+00:00"
     },
     {
       "id": "611056b771a0e6fca9eb6240517b9eaf",
@@ -600,7 +660,37 @@
       "source": "الجزيرة نت",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614846+00:00"
+      "collected": "2026-12-30T22:54:21.727758+00:00"
+    },
+    {
+      "id": "9291b9ad9a9cebbcbbbbf88658ca4f66",
+      "title": "هجوم ARTEX على Orlando Health: سجلات Epic لا تزال متوقفة - OrcaRouter",
+      "title_ar": "هجوم ARTEX على Orlando Health: سجلات Epic لا تزال متوقفة - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEgxUDJnYVFFMkpCRW5oaVdGd3c1aU1rLXV3YzNfTXhrWU5RZXI3dmI3VFBza053SFZFT0w4RDJaU2lJMkNyZDlBdFpycGdzZ3ZzSW9obFNXQWQtTUF0em9XNzZoRVNHV3R4QmhVTlhibXNqNUFaeWJYWHdhVWtVMXh0Ym5NZ0ExNDFxc292aGY2ZEpZT3ZNVTNSSDVJMDJrV0VRX3FENA?oc=5",
+      "source": "OrcaRouter",
+      "category": "صحة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.727747+00:00"
+    },
+    {
+      "id": "eb52a3f121568bffaaa1a1f7fdc6a073",
+      "title": "وافي هيلث السعودية تحصل على تمويل جديد لدعم خططها التوسعية - Wamda",
+      "title_ar": "وافي هيلث السعودية تحصل على تمويل جديد لدعم خططها التوسعية - Wamda",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3IwVHBCVUp6UEpwT0trRDFaQ0U0clkxLUdMM0ZGMTJnNW53YTBVQUpUR0w1V2pfbFRmRFJXbzl1UExreWVvajV5VUt2RndsUUZlNmRPcDIyaTN1ZkxOcXFTQTM1VUgzYkJyZnh4MHdnSjc5MlhXblA1VUpXcmJGdi1mWEwyTDRDSEVJTm1YMzR6MnNUWWZtaTlxd0ZwNmt4ZlZHWFhVR0lzZ0xldEZ4SjZ0Vk04dw?oc=5",
+      "source": "Wamda",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.727736+00:00"
+    },
+    {
+      "id": "644e99ce4c8d48101fde1b756adf8eb6",
+      "title": "Saudi German Health Announces BOD Member's Resignation - صحيفة مال",
+      "title_ar": "Saudi German Health Announces BOD Member's Resignation - صحيفة مال",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmlfREhJNGdpaFljdnZKX05EeEl6TUw4RDQ2VkRKUDBDZlJCQ0d0WC1Mam1OQUxXS3k2LVFTc05jc0JURTYzZUdCVDdDTGIwUnhTcl9tSzZqVU54SnZBNzY0czB2bWY3MGtsWnVXQXVYQkVLSi1kdjVuTTJkaWF5MlBiSHhTelRGMElvdzFFeUVIQQ?oc=5",
+      "source": "صحيفة مال",
+      "category": "صحة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.727724+00:00"
     },
     {
       "id": "62a41b362821763e2e5a597c5985d3a1",
@@ -610,7 +700,7 @@
       "source": "وكالة الأنباء السعودية",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614829+00:00"
+      "collected": "2026-12-30T22:54:21.727711+00:00"
     },
     {
       "id": "c793f70caa7b3358d4006d4e275fa11f",
@@ -620,7 +710,7 @@
       "source": "Premier League",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614791+00:00"
+      "collected": "2026-12-30T22:54:21.727691+00:00"
     },
     {
       "id": "c61d660f75604e0dd9c88d8ea0ac879b",
@@ -630,47 +720,17 @@
       "source": "World Health Organization (WHO)",
       "category": "صحة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.614750+00:00"
+      "collected": "2026-12-30T22:54:21.727655+00:00"
     },
     {
-      "id": "3a8a9269287a1bbd13e87241b1ca916b",
-      "title": "Étape 8 : Besançon - Course dames - TF1+",
-      "title_ar": "Étape 8 : Besançon - Course dames - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTdBbzIxa01sdlM0SHlUNlBWRDZhZ25xLUxzSlZYSE56TW5ZUzFBRVBtUEs4M3FFTU9fcEhNbjh5dC1OMTVYd3ozY0taSGVwVmZSRWIzLVZESzBvSWZ1ZTNFTE0yci0tYXFveFJ0RkVPaXVRVUJfcXB0aGNNTndxdWp2aHpKREg5SnU5cmRwQnp3UzRKcFVDSTlzVzBPb2VsRGc?oc=5",
-      "source": "TF1+",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188543+00:00"
-    },
-    {
-      "id": "e1c21e45ec4dcbb0ad14dd3c52958572",
-      "title": "La France, 2e plus grand pays de sport au monde en 2026… selon la science - Le Figaro",
-      "title_ar": "La France, 2e plus grand pays de sport au monde en 2026… selon la science - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTRkR3h4dWFJRXF1S3F6M3djTi1nWGJwWVZ0ZkI0OTFZVWxnWEFNZlRYZHk2NTBRMVBQVmhrVnlBOWFfNnVDUGVZWUxQNEdGOTY1NlVRWDFBOG45eWc1RnV4SWtmcC1pXzFZOHE1Y2JlQ0NrcDNRRzdjc1hPa1ZQbXJHdUtqTFNYYjNiendLYjZpQjVTSGtQLVh4SkpvaXRvSWRRRTRzWVo0d0FyYWVhNXlFdEpDU2RQSEF2MlNYRTZGZUE?oc=5",
-      "source": "Le Figaro",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188530+00:00"
-    },
-    {
-      "id": "616e369dcebab1fa5f60872c6513b76e",
-      "title": "La Chine part à la conquête des sports d'hiver - Franceinfo",
-      "title_ar": "La Chine part à la conquête des sports d'hiver - Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmtTenkxdURPTnU0VHR0M3ZMZmEyZGFZTlowNnpOZTJqTVRVV1YwYjctUDQyOXF3NTdNb19uOEJpRnZaSGYzSXEyQ25JZGw3TGM3ZUYtZUs5N3Z5d3UwX2piaFRJSGtzOEExOHBZaXpUVGtXWUY0TkxyUHZ1aFJMeXFrVmF4U2FielFyc3hHajg5N3YwTzJBVnV5VkpyQQ?oc=5",
-      "source": "Franceinfo",
+      "id": "ff929a47e9b7408191f13ab4098e77d9",
+      "title": "La France est le deuxième plus grand pays de sport en 2026 selon un classement bien précis - RMC Sport",
+      "title_ar": "La France est le deuxième plus grand pays de sport en 2026 selon un classement bien précis - RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYldERm5BaUtJRXVjblVyWlNvYld3cWl0YTJhTU55UUhZZzBPZUkteDNBTnJKcU92OWtHZUFiTWpqamVvRmpwb0ZwV0dNWmltQXNYcXdrZEdiZ0Z2TEJ5UndxaUNZekxzRFFBaHZWMGdoZWtmM05MY3Q0NnNVOEE3TnFhcy14SUhsY2FhUEU2QVViRHFCeDBlR2RwUFJwSzBOdFJjUVAtdFI3T1BsZ1JfREE3ZW14SWx5YW9peE9Qd0FIVTNkT0s3VTFQVFl6aGtDazktMjVSWUhjNHIyOEVYdEVBSFVhc2c?oc=5",
+      "source": "RMC Sport",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188517+00:00"
-    },
-    {
-      "id": "10618aace872c5728d7a9dd732fb012e",
-      "title": "Mulhouse. Sport et sensibilisation pour les jeunes à l’approche du Nouvel An - L'Alsace",
-      "title_ar": "Mulhouse. Sport et sensibilisation pour les jeunes à l’approche du Nouvel An - L'Alsace",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYks2Q1RYeHlHb1pfMzZVaWRJcXJTbkdHNXAwT2ZFTDROVzlCSUpHVVp0UzVOdVRjUUJ6WlJYalo1RHZtNkJrWXlPX0ZTclk4bWZrX2RaMjFfRHZZMVpzNFZmWER1WG1BNUk2ZnkyZExIM2ZrMFdOd1EyQnBWQjFfX21sTlZBT3V1T0lqYjR4YlQweWx3dV9OSXdRRTZ6ZUhvNVpKTHdETFhEUG9YeW9J?oc=5",
-      "source": "L'Alsace",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188503+00:00"
+      "collected": "2026-12-30T22:54:21.078932+00:00"
     },
     {
       "id": "dc84395a1c68ab4a79c3f4c2ecdc26fd",
@@ -680,17 +740,47 @@
       "source": "Sud Ouest",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188487+00:00"
+      "collected": "2026-12-30T22:54:21.078920+00:00"
     },
     {
-      "id": "ae8b12dd4bee5b4059553c18dcb5b227",
-      "title": "Allevard. Les inscriptions à l’école municipale de sports sont ouvertes ! - Le Dauphiné Libéré",
-      "title_ar": "Allevard. Les inscriptions à l’école municipale de sports sont ouvertes ! - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0V0aWFxRVZtOEY2T0t1MXdUajltTXZmREFEZlIwT0sxZWVsazE1dHhMV0tvc3BGcXZyRUVlaU1wSzJjejNwTEhta2xNRFMtZ0JFVTJqdmQ5MlppX29zZWFnN2x0Um5ka05XazliS0JqbkVDSGFKWDFyM3JkNXBzZnBQY21XR2lCWTZPN2tMNkR6OHBZRk1ObW1RbExMekxtQS0zSW9tRUpoVndCR0pVZE9VVW0zdw?oc=5",
-      "source": "Le Dauphiné Libéré",
+      "id": "e1c21e45ec4dcbb0ad14dd3c52958572",
+      "title": "La France, 2e plus grand pays de sport au monde en 2026… selon la science - Le Figaro",
+      "title_ar": "La France, 2e plus grand pays de sport au monde en 2026… selon la science - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTRkR3h4dWFJRXF1S3F6M3djTi1nWGJwWVZ0ZkI0OTFZVWxnWEFNZlRYZHk2NTBRMVBQVmhrVnlBOWFfNnVDUGVZWUxQNEdGOTY1NlVRWDFBOG45eWc1RnV4SWtmcC1pXzFZOHE1Y2JlQ0NrcDNRRzdjc1hPa1ZQbXJHdUtqTFNYYjNiendLYjZpQjVTSGtQLVh4SkpvaXRvSWRRRTRzWVo0d0FyYWVhNXlFdEpDU2RQSEF2MlNYRTZGZUE?oc=5",
+      "source": "Le Figaro",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.078904+00:00"
+    },
+    {
+      "id": "1e9651ff0ede2779c05fcfaeaface8bd",
+      "title": "Teddy Riner fait une chute \"spectaculaire\" dans le classement des personnalités préférées des Français, selon le directeur général de l'Ifop - franceinfo",
+      "title_ar": "Teddy Riner fait une chute \"spectaculaire\" dans le classement des personnalités préférées des Français, selon le directeur général de l'Ifop - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMVhlWEg3VzVFMThJNGpnOHZXeXh1akJZdWhvNlZ0NVh3dTF6OXVxS29aTzRRTGFHSjllZV91Y0d1ZHN5VmxycFdkcTlGbGxZak1NMUlHMVd0RC0xQmRIemd1UFBIQVplQWF6cG5OcGJyVHNMVmtCUzJpR1prUm50UGVRYlFZMWZuemJuTGxVNU9XcGJfZkdrWmd4cjJoRnRwQVFsU3lrNUxFZmlyb1ZwTmYwOC11elJsV0FLTlpuNC1QM1hJdWNoYzZxcFNXYkJRZHZUT1hnS1ZEOVRVTXAtMUNEcHIyZ0YyQWFRN3ZwaFNhdWFTQ216cFhnZzV5NUZ2cUl6NmJqYU5KTGstZTUtYWxmSmxWX2hFSjMwMkNNb0xUcG9MMzhZ?oc=5",
+      "source": "franceinfo",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.078891+00:00"
+    },
+    {
+      "id": "fcd3795866fcd99d5b534069d7390811",
+      "title": "EuroLeague : Quatre à la suite pour Paris, battu par Belgrade - Sports - Orange",
+      "title_ar": "EuroLeague : Quatre à la suite pour Paris, battu par Belgrade - Sports - Orange",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2tEbnduaVhrZkVmbFZwZ2hGaU9ZNjB5Mmhmd3U0dmMyQzExWXppMTZYWmtvai1QYy0yUkdBNGoyZkhuOXNtZkdCMjhpekFpVjJGbzR3S1k5Ymw1U0NNTWREekJlR0o1bThrU2I5T2NlU1hlT1R5UTQtb0paN1NfR1V3clpJMGswZkZhdWhwUlhwa0Zyb3lyV3B5SnlrYUNsUVJUWURySVJ3UHRKX2V5YTZVU28yVkpPbDMwaExlck10bHJnZzc3cUFtWQ?oc=5",
+      "source": "Sports - Orange",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188467+00:00"
+      "collected": "2026-12-30T22:54:21.078875+00:00"
+    },
+    {
+      "id": "cb50a67c0fa1705334dc0e2a4fb5f76d",
+      "title": "Ils ont couru pour le fun et la solidarité pour la 52e Corrida de la Saint-Sylvestre à Clermont-Ferrand - La Montagne",
+      "title_ar": "Ils ont couru pour le fun et la solidarité pour la 52e Corrida de la Saint-Sylvestre à Clermont-Ferrand - La Montagne",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaHNxSVVOUVVvUkRZVG1NVGw4V0F3ZmdOM0g3TWdIVzdjR256U2VOSE9TU1ZENVlGMUFuUHloQW5QN3hpSEVSejkxMDFZUk90elJ4UnBtQTZBT2dad2hUejhIbExEMDY3SVkzSXBGTkhocnBhb2JDZEExc0Nhc2RPenRUcWZNTEgtZy03Ty1ZRWNqT2lNMWRqYXl2UzUzM1V0ZWxmVnEyaHdFZkp2LXZsX3daSWFkZEpjdHNQc3VUVE5mTVBxVWEzTExtQ3ltak84RzlyZlpuU015d25penZaVHpvR21LajRfVnNKeUpoTkFsNTJJSmhQdHc2MDA4Zw?oc=5",
+      "source": "La Montagne",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:21.078863+00:00"
     },
     {
       "id": "c3e4de5ada7120b4ec8874e246192908",
@@ -700,7 +790,7 @@
       "source": "Sports - Orange",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188448+00:00"
+      "collected": "2026-12-30T22:54:21.078848+00:00"
     },
     {
       "id": "d2e2fa549230ee3c6e0877607c8705ca",
@@ -710,47 +800,7 @@
       "source": "L'Équipe",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:11.188421+00:00"
-    },
-    {
-      "id": "29f4a09f4c99fef563bf8335b45341fb",
-      "title": "Cardinals fire General Manager Monti Ossenfort - NBC Sports",
-      "title_ar": "Cardinals fire General Manager Monti Ossenfort - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFVFTUxQeTRpLWVLTFBBUEJJYVE2VG5XbGtTY0Rub3dqcHNBTUhFWmJaT3hZODNvNjk3cGJYQ0tPWF8yRVZGMFBOcDl1NUVzZXlVMl9mVU4tcERnalk2WjdURGQzdVBZelhNd2pvQV9nV3p0VXg0TGxYNzBWbTIzSGxuLXMyRExxcEpRT25Ra2RfM1VBZ2FTT3B3Z3IxNnZMbGZ4bTgwUC0tNTky?oc=5",
-      "source": "NBC Sports",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598523+00:00"
-    },
-    {
-      "id": "acc3708361e9535f83835891ffedd01f",
-      "title": "Are The Giants Actually Interested In Signing Aaron Rodgers? - FOX Sports",
-      "title_ar": "Are The Giants Actually Interested In Signing Aaron Rodgers? - FOX Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDdyRmdwcVdpM2NYM2g4Yjg0RzhNQlhEUVhKRFBYdW1VMjBBOGVLOXNJOFdMTHlRQlhBZ0F5NXJlREFtOWVUN1NLNWViSy1weE5WWlNmdXVtcF9UOEJkd2hhX1BfLVV3RGhfajdjdHdBeHB5cnUxdHZPbWM4ZklpLTQ0bTh5R29na3JTYV930gGOAUFVX3lxTE5BWm5OUUw4cUt1dFlldzE3VFRsZ3ZSQ0dtZXp3MDVrUnVoakdmU0l0ZlNkZkVQYVBhSWpJNzBTMEw2bVNHOUxOMDF0dVFGaDNLRjRGY2FxaV9GQVhuZ3ljWFVRRF9qcWFJbF9oenVsMjFVZUlyXzBWVk54ZG9BeEFKdFJWeWxYS2U3d0I3cWc?oc=5",
-      "source": "FOX Sports",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598513+00:00"
-    },
-    {
-      "id": "8ebaaddcc84fa4c29895a329c52199de",
-      "title": "Florida, Nebraska chase milestone wins in ReliaQuest Bowl - CBS Sports",
-      "title_ar": "Florida, Nebraska chase milestone wins in ReliaQuest Bowl - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1Z3YmlWMEh5WG1hVno2a3JkZTUwamRBX1lfTnZyZEdVaXdQSFZQSmdMQzBGcUVkT0V1N1lIcG13cmctcHpLbnVYZjM4b2JFd2gwd0tiSWQ0RDRtOFhQSXV5WnJ2RlhxbTF2MzRiYi1rdGR0c215QVE5UGFtQW1CS0ZRX3pZOVVKdkdpQ1NSWUtENVc0RFJ5WTN0NGZ0bW5CVE9TREZtVWM?oc=5",
-      "source": "CBS Sports",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598501+00:00"
-    },
-    {
-      "id": "65f0d24a7f953dfa04633c82ab8dd1e4",
-      "title": "Giants reportedly considered adding Aaron Rodgers but a signing doesn't appear likely - Yahoo Sports",
-      "title_ar": "Giants reportedly considered adding Aaron Rodgers but a signing doesn't appear likely - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVHpObVdKelAzQVIzRkJtQUlfb3lhRkxXak1BclROTE5IWS14VndxUEp4ekllVldUUGdsSFVRZ2ZXcy1RZlBUTnAzbk9JTkViUmRtZ011X2NvLWM1ME0wTXdDUDFMV1c1X2JVV1UtQU9ZQnBPUUxkZ0dLWnJYdXpGbFc0WEtKV0JtdGU5VzZ4aUswbjhVeHdBaE5TUU1DU3dGNTlSSWxCUl9TWGZNdXo0R0E5RmlzUkw1d2x0cVdYWWxlTC1SUl9BdGN2dGFXOFQ0cGw0UlA0OXVkVUl0bFpMbHRfY1Y?oc=5",
-      "source": "Yahoo Sports",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598491+00:00"
+      "collected": "2026-12-30T22:54:21.078820+00:00"
     },
     {
       "id": "1f8a5d5ae1b652bd1fa9966de3b63fb2",
@@ -760,27 +810,57 @@
       "source": "The New York Times",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598479+00:00"
+      "collected": "2026-12-30T22:54:20.540372+00:00"
     },
     {
-      "id": "45d9c8896d6412b314522488868b41a0",
-      "title": "Stein Ready for Kentucky Football to Adapt with Protect College Sports Act - On3",
-      "title_ar": "Stein Ready for Kentucky Football to Adapt with Protect College Sports Act - On3",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzhMc05hR3JsSDN2NHZBT3ZNZnFvYm1DcFNvdFBEaW5BN01xNEJWcTRiLS0zTmtKM09sQzF3MFU4cm9TeWE2dG9xMHJRUndDT3BtWC1TdzhHUk92a3ByUkNLUE9pRlFfYjlzM2hSbk5acW5ndUxzajh0dWpQdkNTOWU1cnpJMGNacktuQVFJYm05N2d1MlI5RDZzSW42Uk00amJRTER1NU1JdHJsMS1lYTF5Yk5Jdw?oc=5",
-      "source": "On3",
+      "id": "f73c8cf4b04ae264d1cef00363126a9e",
+      "title": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders - CBS Sports",
+      "title_ar": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders - CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWVhMWhHNlkzNmxiVy04U19uMXB5c0MzSkJWN3l3TTlDTklyNWVfS0Y3V25weVBRZ1VJVnhkaXV5TG9jeko2N05DUjhSc25VbGhhTFIzVVVfOFdSRDBUUGFheWJ3WmhZWUk1ZTNxbDkxZDBaNGJMOGJDM0VOaEgtQldMb0J5ZG9BTHh3?oc=5",
+      "source": "CBS Sports",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598467+00:00"
+      "collected": "2026-12-30T22:54:20.540363+00:00"
     },
     {
-      "id": "d1bc95f031408525fd36d8ee376fd81d",
-      "title": "When will Donald Trump sign Protect College Sports Act? President opts for White House ceremony over CFP - CBS Sports",
-      "title_ar": "When will Donald Trump sign Protect College Sports Act? President opts for White House ceremony over CFP - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1ljenlNWmY2YUYyUEdjWE1na2lUajdwcFhxVy1EckhLcEVUM0F0YWN5Q3NWdlJkUG45TndmVGVlWFRKYnNtZUl2dnVmdHZfOVdzeDB5MTZMelg3U0FGNElJX0hybEpjb0JSUzE2SUJnS2hMS21rN2N4NmpCTjhGU1NiRHFVMXo5VWJHS0pvYkpsVjA4Tkt2ajY4MFZPVDd6WVUxTW5SSW9wdVpHekY3VEd1aw?oc=5",
-      "source": "CBS Sports",
+      "id": "c648bb3081f77e352c9a346b91b2a85b",
+      "title": "NFL suspends Rams backup QB Stetson Bennett two games - NBC Sports",
+      "title_ar": "NFL suspends Rams backup QB Stetson Bennett two games - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2NnTTdRdC1BWWNKcnJKUTFWWHQycDV6RHRza0ZXNGVSWW1vT0taRnFRZWNOa1ExZnZ6UEFOTm1SQkJEZXFYTzRZMUFpcVhaNW5wU2h5ZEVicVd4QUFiaFNfUzNTM2luaGhNem42UGdNMUJsUWZsTEJNNXFscjlENkxyNGFBVW9WXzkyR19BTkFQR0xiQ2hUdzdkRFhnUC05c3NFeEVSLS1ySHZZa2N5VGNoOU4wQQ?oc=5",
+      "source": "NBC Sports",
+      "category": "رياضة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:20.540354+00:00"
+    },
+    {
+      "id": "0f6022d7eb1cdbc473436c00dad90997",
+      "title": "Cardinals make roster moves ahead of Raiders contest - Yahoo Sports",
+      "title_ar": "Cardinals make roster moves ahead of Raiders contest - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFRjUlpBOHlZYjRvb3E0cW51U3RQa1IwdkI5MHJ3SXBHNGEzbEdpdnZuYjRXcmlua1VtcmhJQ2FkdTh4N1R5M1ozX2ctTTlTNXhhR21obEUydzJlRHNPY2JJZ0M0Yk5VZnZLaXZ4VXNMbGtlaTZnLWQ1RWFDV2QzUjdRUHhNazFRT3V3cWMxQ3NpNzQ?oc=5",
+      "source": "Yahoo Sports",
+      "category": "رياضة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:20.540345+00:00"
+    },
+    {
+      "id": "9a1fca81b1c734238386ba58f0dc9fec",
+      "title": "President Donald Trump to sign Protect College Sports Act on January 4 at White House - On3",
+      "title_ar": "President Donald Trump to sign Protect College Sports Act on January 4 at White House - On3",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGdoTUhvRUJ1TDBLSW90cGhaOHo2MXJUOXQxS0VFTjZGQXdOZ08xQTA5c25nZXFZZ2UyTkExQnNYdlBkbjNHcGtUd2dEOWpsb096bVVFdXoxMEhhcldfdjVLV2V3M3ZlX1lyV2FWSi1WQlppbjR5b3JRbzVuMk94eklSUEkxSl9ZMU94M3YzSTFpejZqbFFvQU1CQmVzeVQxM25tTXVFSUNPQQ?oc=5",
+      "source": "On3",
       "category": "سياسة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598454+00:00"
+      "collected": "2026-12-30T22:54:20.540337+00:00"
+    },
+    {
+      "id": "bffb5e27f3f16423ee765ab6130cb158",
+      "title": "President Trump to sign Protect College Sports Act at White House on Jan. 4 - Yahoo Sports",
+      "title_ar": "President Trump to sign Protect College Sports Act at White House on Jan. 4 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdlFUdkFrNlZWTFpoM3lLSjlFeGJZblJCTEVzSzNCLW9fVjlmYlBJbnJEQjNmNnh6RlZFMHd5LV9Kb040ZWVMQjl4X1B4UW9PX2hKUGdHVmIwdHcyUGR5MFJLQVFsRGhENkxuNnJyNjJ0SHctcVZ5VjFOZmVqRzRJNmV2MkZxQnpnR2psMmttN2EzSmd4S3VDMEZlbmlZUzhZOWtlQUd3dGFsU3JmZVFGdVlDeGJIakZfekpBRzkxUHNWbUtJTngzSzZkR01DXzB3TEx0QUtRR2JpR1BXMEEyRng0dkFFeFM2?oc=5",
+      "source": "Yahoo Sports",
+      "category": "سياسة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:20.540330+00:00"
     },
     {
       "id": "b74282ded86b0f10b2accd90ba72f25a",
@@ -790,27 +870,37 @@
       "source": "ESPN",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.598433+00:00"
+      "collected": "2026-12-30T22:54:20.540322+00:00"
     },
     {
-      "id": "c18c778c3c82939f94e955f4cba9f968",
-      "title": "مشاهدة مباراة تشيلسي وإيبسويتش تاون في الدوري الإنجليزي.. الموعد والقنوات الناقلة - صحيفة الخليج",
-      "title_ar": "مشاهدة مباراة تشيلسي وإيبسويتش تاون في الدوري الإنجليزي.. الموعد والقنوات الناقلة - صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxPSTYzZlROYVJkSVQxTzQ1X0xQQVgxUHFOUGVReDVJdGU1T3lHLTcybGZqV2hVdC1MMUt5cnNScklYdE1pR0UyemttWUdTZmpmVVlUc0VrNnZ3RTRNSTEzX19FNEtyczI1aGt1eGdTVjg5TTIySjBya05TWDJSOHZ6U2VRb2VVRUhQaGxORnZQaG95cFFmUUcwNzJxckZyQXdObEdxc3RrX182MVoyenFfZkt6Q1BKa3lwVVJPdGpTTzdyQ1FscHJmNnNhT1NYaFQySllDVndYR0Y5VW9PZ1lhaEZZenJobFNuSEFZUElxNU1MNkNSaDI0SzRNaUtBNXBla3BZTHpReXBVMzRUdHhJbUdlZWc2TWpwUjNnQlRsSG9tR29Wa1RMT3dudElNb0RsQ3I3SUNhX2Y2cGVEcVFsM1c1X291eERhMU9yUU5aSy1SdHVQOGpsd3c4N1VuZ0IzMkQydVo3STJuOW5YeFVmeW8xSEZQQkpOSWw1dXVldk0zalB6TWktZWJ1R20tT2k4c3UzMHRpY0lOVW54S25PQnZuLVlzQUV4cXRqSDF3TVA4bnhQRzRmX3lhWFd6Rjd2bG9HM2tOcENJcVlpODNwZlRjV3JoWmJCWjJMV3l2LVNEZHBqWTZtVk83Y1huakRIV2N6enhJanRqLXpNWmNaLVN1SU9ES0RNWWdrd0wyZThwajI5T0VsS3pOVUtPY2FkR1dBUF9YT0ltQlhkSG1vUkFSZHFZVGdoTVljV2JaYU84VjZQNXk5RkRqSDZWN3h2NXNFSlU5c2l5ZkI3OFNHdk1hajZ2RTI4d1AxaWNhd095NHVGbEVFNlFJbVZnOEFaUE5jRTJZeTZSdVJaeXRfb0VQM01oRnpORUFwcHY3UmhJdkxGSjBzclJDam1sbGxEZVBwRTlaaDR4aUV6U2xMN3N1eWU5d2dwbEYtdFB5QjRyU2hmSFU4UXB4dDdWbGZ4SWhvc3B5ZzhRWkU5ZzM2dWlSb1B2dGlmaVpYWlNOcUZtMlVyY2c?oc=5",
-      "source": "صحيفة الخليج",
+      "id": "213d10ffc6d94537cfadce711185aaec",
+      "title": "The Rose Bowl was once college football's crown jewel. Now it's the last kid picked on the playground - Yahoo Sports",
+      "title_ar": "The Rose Bowl was once college football's crown jewel. Now it's the last kid picked on the playground - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUGktNmVjNVhpVHY0b3IwaXZGc2pyNWhsT3Q2X21XUzNVazBod2Nhamp1UThMNlB5dVNHX3ZrUGtVYjBrRk50bGZZX0V5QjE1WTcySFJVWUNfdWtsTGMtQjdxemt3dlktT2JKeHM2M3IwX2FRMFVZeUZ1RjAzR1BTWllsWXgwSTBaUkJvQkZoYVpEU1d2U2xYZ29tVmtTcnRZQUp2aVQwQkpDMFJXWWU3ZGNJTDRscGRCLV9DUkNRMllHaDR3Sm9vczVtMTlyd2ZSYUJOTk96U0xpaWppcS04MUt6SDhFbUdVOFc2TUJ0VFVLcUwwcGc?oc=5",
+      "source": "Yahoo Sports",
       "category": "رياضة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.080069+00:00"
+      "collected": "2026-12-30T22:54:20.540297+00:00"
     },
     {
-      "id": "a5e09182166f44cdb8a56952674033fd",
-      "title": "مواعيد مباريات اليوم.. أرسنال مع فولهام وليفربول أمام أستون فيلا - اليوم السابع",
-      "title_ar": "مواعيد مباريات اليوم.. أرسنال مع فولهام وليفربول أمام أستون فيلا - اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNTjdKSkFwRXl3TTA3MEtNTlFJOEdJMjMwc2IyYXlXTjVMdWpRWUlSbXE0Zi1ENHloWE9kdzMydFM5N281dVhGcjR1SDJrZkc1NnNBZVpLd29wU25VNjU1WURQSWVDQmpwazBPWVpHamVBdUtsQ3dNVVFlTnhGTHM0cHpZRk96bDNVaXhMUEJyUWl5YmFQVk1kQzVabHdhR1UtY29vOF9MS0dqQXlKUGZvU25BX09Tc3RmQklKM21GRzFKMDNWT1NKdzBFcGw4TEpsTVp3VmRnRmh1YXFfcjNLMVJBRENjVEc3MlZ6YlRMUXlxRWpMazdEaVlRUHpGbUswd2djQjE1dkduM2pUWF9ydmlVaFBFYXhaRC16b2ZMaXBQa2t1cTg2UTJHdDNQN19SdzUzZmIzTFp2NFBWa1ltaTRlSGppSTR5TnRFRDlES0ZMQXhDNHM5VlZabmNkVXZQWVV1MTBaeDdkaXNOeTFJcjQtR3hpSWVmTk1faHFNUHBONjVWTHVtSDR2eWhuSTlGaGdCSjRnemcxZW1BZGF4YVNXMk5jSzZZWFZ0TDFvZThNa0g5MURlcnhtamNTbG1iVmlTUHktNmFOZ2xUQWtWU0pyWkVSRHVwUFRqNThXWmw0TnhVSFBIcVFSVGduVEFfM0xzeUVLRUh6elJkc0psVmJtMGF3bVpXQlJqS3NGdw?oc=5",
+      "id": "64157e8b4d9a58cc0797ef04a82cdf32",
+      "title": "الأهلي يستعد لشهر يناير مزدحم بالتحديات.. 8 مباريات خلال 28 يومًا - اليوم السابع",
+      "title_ar": "الأهلي يستعد لشهر يناير مزدحم بالتحديات.. 8 مباريات خلال 28 يومًا - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNckUxT2pET0R6RXk2ZmZVYklVLWpFRFVKc1A1TFFqejZaTlJXSmtfY01sbFZaUk90OXFLdWFkN3VTdFVzUjF3X1NubU9WeXcyRUl1ZVhGaTRvMUFxWUdQbGMtWnpySng0QkhPcUdkVXZUNnJEdjRUcmY2MlVrUjVMeVJHeTBqdjRMZzJkaXA1WE8wZnZMMnp6YjNnczRscENOa0tZbDVLTTRfcmJKR1ItdnJTRVk4aHM5WWdjS1ZKcWdaSkpiSWpTU1RUUnNDQUlUX3M1Z0tLNHE0d0pqa3pBWktTTmRkeHpvdFBaVlVUTG1lTkNkMlEzLVRJcEIzakl4TWQzYXpUaFBabnVEWkxwVUM3YmQwV2ZRMmhoUFJMMWY5SE9kXzYwVFJ6SnB1VGdRVXJiUjJJWlNxd3BCT0JVWlZXTWlURUp4ampqTHNobFlKVk1zSVJrSHNwZ3ctRlNKVWZkWWNybWVUZ1FtdGphaHhBbDE1ZWNCODJKamROdEZ5TlRzMVViZUlGRkpWUFRkVGt2bTAyQTlzdDJUUEVld3o3bWN4WEJ0VDROQkFwNXdRNGUyc1JleWl4bERtSWZMSzhldlhfWm5Oazk0OUJiTE1kMNIBzgNBVV95cUxPZkRxei1Wb2U3T0xzZVhHRlJ5S25TWDZxQmNuUFctYzExUXZDbEl2RGdDUUFyNTAzck9rZGJtWEZlUEhOZlZuMHdGeHNyeXBicnhuekVsTkNnRF9GM0pISE0zZy1leXRUX3NDbU5KS1p0MkFlSmRXaExaYnI4bHlPa1VQNklrNDhEdjVHODJLMTExaGNpV1h6Vm12YVUwSlB5aEJWbXBwTjd2VFZzRUh0VGtvZ2hiYlA1S3J2aS15ZGNlTXRhcGVHVE9MWE5BWjBWaXhxeWlSR0Ztemt6MV8tSTRteEJ1Z1JaS0hqa2stSnZsT0VNNThVMDc3SVkxUk9xTDloSzFyN0E0OHRTRFlITHRMaTFXdVJEZVdZdDJzNjdteXc4QmY1SVFOeFhhVzA2V1FWZGUyTXVUOUdrWE5xWkxFQTVLeGhzY1JXcVpCOUJsWExtVzJYU2RETDZTM0JOazNhRUNVZEVITl84Q3l3WGJGZG8zOFpBUFVWOVJhMjA3YVNNcW5sbHRhZ2lqSDd3eVRva2sydXpXV1BhZXZZcTdfQmRMRjRqeHZhN3hSU3hCX2dEZ2ZPVmd1SXQ3Y053eU5GTkY0VGVqd2d3enc?oc=5",
       "source": "اليوم السابع",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.080053+00:00"
+      "collected": "2026-12-30T22:54:19.971775+00:00"
+    },
+    {
+      "id": "b48e269a7efc09bd8d3c117a61fa7dff",
+      "title": "كرة سلة - بي إن سبورتس: أوجستي مدربا للحكمة اللبناني رغم عدم رحيله عن مصر - FilGoal",
+      "title_ar": "كرة سلة - بي إن سبورتس: أوجستي مدربا للحكمة اللبناني رغم عدم رحيله عن مصر - FilGoal",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82WmhOeXdJUDkySDY3RFUzZG1JZlpFRUN0NThCMW1SdXQ2a3RXdy1HcnpoOWRJU0Q3R3FEb25GSlNNLW9nUXV4ZkVlckp4a1M10gGwBEFVX3lxTFBFSlZDSTJsTzNScU1abDVfRlI3Y2NYS25EY0ZZdGVlSzNwcFFQRXlBTjdjczRLbkdKcHUyOGItdzcwZlV4bVVQektyX0llWl9yaU5NNXBndzZNd3JMdEhSZ2h3ODJRYnFQYUFyZW1jbVB4c0lYa01KTHQwTlk5MTlTSlgyQUI5dHlvVktwa0R3YzhpV1MwYmtvMllnLUJHc3JaMDN3YzNQeEFqUENwWHJqOWdBbWxWaGVXY051RS1IMUozMk9xR3pEVG5lVm1SWmo3UXdSZEYyUWlRR3FnUEVLMHNEUHVjNFh5bVhyTTJmcjJOQjRJV2dtbWxRRUlyUFBHcTQ2RllsbktFWEpNdUs4aW5HNVhxWVJoSGpJMXM0bmVlWmZUT0t5MUgxNTJ5NEFVNjVnUmRjVW1UNnlRNl9NSzFvY0cwVUFKaHNrN091bmpkdXNERmk3cHQ2TXphT0FwZEJyMnJvYlN5UzZrT2FrbkVUTzVQVklaNVRQLTl0cXdKVmhxOWhTRm40dUw1X05UekR6MFYwMy1SVVMyWXlPbVhMTkR0OTltdnJPYVRrYllaVWw2LTd4cjMwbklKWXliaUptWnJJUHNzeWJLQVFXU1VocFhLaWE5SFdwVjByMzFTVkRwVVRkbS1CWFRhZmtQbVRIcV9BTE1ZbUJrb2tWUmI3RkFBdzNoZG5BLTV1Y0w5dGV3d2UzVWRnOUhSRjZ0bjZzRWJjelJ4OENreTF2?oc=5",
+      "source": "FilGoal",
+      "category": "رياضة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.971762+00:00"
     },
     {
       "id": "2549214c01ebc289ce71fd3115d029e7",
@@ -820,17 +910,7 @@
       "source": "winwin",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.080038+00:00"
-    },
-    {
-      "id": "b1b59cc1b29c8b789f2c00bb37b11fda",
-      "title": "أتليتيكو مدريد يستأنف تدريباته استعداداً لمواجهة رايو فاييكانو - beIN SPORTS",
-      "title_ar": "أتليتيكو مدريد يستأنف تدريباته استعداداً لمواجهة رايو فاييكانو - beIN SPORTS",
-      "url": "https://news.google.com/rss/articles/CBMi0wVBVV95cUxOM1RuWkNJU3plRGFxR2l0X3kydnh3V1lKTU04SE9Uc1FQa21jZ0pLVnZGZ1RLcFJvLWROMVBXdGo3UHpUaC0zV2JMR1dXNGlEOHJqSlpZVnRKMUo5eHVRb0tzUkxaUUlZWWZkaTlDSmJ1MEF4dV9pWklQbkFlNGp0MmdmN1hZMjh5bVdoa0ktaUJESjJGcjh0a3dCRFY2T25HNXV4eXlGbUhRcWNDS2d6WHNlQVF4TE4xdmdqa3kwV0ZsU3NRVkEzeTlmWGtFS1F2WVdXMHM3eGM5aGZTeXFJMGkxSzAzX09taFBEd0ZEYldWZHFvLWxZTGVHVmJ6eTMyM1M0WEtNOWdCSUZWaVAyVGlEbm83cXJZWk85dEVlMnZqWHQzWlM1SnNMRnVYUUNRTFg2WGxCQUI1TkRNbHNXalJYY0xIU3dCMEJnNFctTm1tWUxaVHpFbFYxS05fRktGcFB1dUlacWZqRUxWWE9sOHdUWXlLOFZnUDMtQUV4WV91UXhWeC1XUzRzVEx3dmk3SkY2NzctMC1aNGlSVTJqNlZPeXFyY3lyNE53SlplVlF5Y0RETUFVbUIzU2Z0N1VHcVkxY0swb25RU3Q0WHFfbmRXSkFYYTVydWtXckJPRE43b2JETWdDb2c0bV9rTWY1SXV2S0FlVXVtM2NNRjIxcnJBbENpUUlPVlRaRXk2bUhJUm44RVV2SlJrTWMzSzZUU1d4OFRfb3YxdWxsb2tCNTZJbjY3WEJwMUYxV0JxRFNNRjk4enNhT3F3Q1ZOZUphVWFVS3N4SnpTQ2t1NWNicnF1M0pwaEItTTNMZnJMc21falpoVlhIYkYzRnlIeGdxVmNHU3VJSXpKS1hnZUhlSWZxdDBMZi1keXNjLTljZzVQUEhkZjItSE1KdjBGOXBYRkE5cTVQdjVsRklZcG5xcVNuVDdGS0c3cWRzUVhKcF83TnM?oc=5",
-      "source": "beIN SPORTS",
-      "category": "رياضة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.080023+00:00"
+      "collected": "2026-12-30T22:54:19.971751+00:00"
     },
     {
       "id": "69a7045fefeaa2614e53361eeed3ef3e",
@@ -840,7 +920,17 @@
       "source": "Masrawy",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.080008+00:00"
+      "collected": "2026-12-30T22:54:19.971740+00:00"
+    },
+    {
+      "id": "a5e09182166f44cdb8a56952674033fd",
+      "title": "مواعيد مباريات اليوم.. أرسنال مع فولهام وليفربول أمام أستون فيلا - اليوم السابع",
+      "title_ar": "مواعيد مباريات اليوم.. أرسنال مع فولهام وليفربول أمام أستون فيلا - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNTjdKSkFwRXl3TTA3MEtNTlFJOEdJMjMwc2IyYXlXTjVMdWpRWUlSbXE0Zi1ENHloWE9kdzMydFM5N281dVhGcjR1SDJrZkc1NnNBZVpLd29wU25VNjU1WURQSWVDQmpwazBPWVpHamVBdUtsQ3dNVVFlTnhGTHM0cHpZRk96bDNVaXhMUEJyUWl5YmFQVk1kQzVabHdhR1UtY29vOF9MS0dqQXlKUGZvU25BX09Tc3RmQklKM21GRzFKMDNWT1NKdzBFcGw4TEpsTVp3VmRnRmh1YXFfcjNLMVJBRENjVEc3MlZ6YlRMUXlxRWpMazdEaVlRUHpGbUswd2djQjE1dkduM2pUWF9ydmlVaFBFYXhaRC16b2ZMaXBQa2t1cTg2UTJHdDNQN19SdzUzZmIzTFp2NFBWa1ltaTRlSGppSTR5TnRFRDlES0ZMQXhDNHM5VlZabmNkVXZQWVV1MTBaeDdkaXNOeTFJcjQtR3hpSWVmTk1faHFNUHBONjVWTHVtSDR2eWhuSTlGaGdCSjRnemcxZW1BZGF4YVNXMk5jSzZZWFZ0TDFvZThNa0g5MURlcnhtamNTbG1iVmlTUHktNmFOZ2xUQWtWU0pyWkVSRHVwUFRqNThXWmw0TnhVSFBIcVFSVGduVEFfM0xzeUVLRUh6elJkc0psVmJtMGF3bVpXQlJqS3NGdw?oc=5",
+      "source": "اليوم السابع",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.971726+00:00"
     },
     {
       "id": "36bfd9c70cd9f11879d20cde773898c5",
@@ -850,7 +940,7 @@
       "source": "Kooora",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.079990+00:00"
+      "collected": "2026-12-30T22:54:19.971714+00:00"
     },
     {
       "id": "f82ec47996d4b8559aac5fd0514849f7",
@@ -860,7 +950,7 @@
       "source": "Goal.com",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.079971+00:00"
+      "collected": "2026-12-30T22:54:19.971700+00:00"
     },
     {
       "id": "3800b1f9189448aad7b25ea1e0f5ecf9",
@@ -870,57 +960,7 @@
       "source": "Kooora",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:10.079941+00:00"
-    },
-    {
-      "id": "c019002cff125e8fa3c106eaacacd1e0",
-      "title": "Why Is Micron Technology Stock Falling Monday? - TradingView",
-      "title_ar": "Why Is Micron Technology Stock Falling Monday? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0t6TVViYkFYZ2t5TjdjZjZvd0hDa205TFk0eEkxS2c3UTNSU0RVNi0yZENlRFJiM0ZsZG4tTHpHVEhhTk95QXhiMy1iUlNKMUFqQXNueVdFOGpCdDFPMTZkUFRSeEZNelVmVnpDZi10UTBoNGNaWldrZ2hnSGdYT29DemZxWEx5eEFEQ0FCaEEyMEFqTkQ3RVlvbVJYVnlPZmYteVNB?oc=5",
-      "source": "TradingView",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453518+00:00"
-    },
-    {
-      "id": "cfc8e6b7a9e8e5e4439592f8c5a8a9fa",
-      "title": "Les concepteurs chinois de puces CVA Innovation et XTX Technology s'envolent pour leurs débuts à Hong Kong - Zonebourse Suisse",
-      "title_ar": "Les concepteurs chinois de puces CVA Innovation et XTX Technology s'envolent pour leurs débuts à Hong Kong - Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU0NPcGwyZ2ZrenVOanJ3MnNCSDBmYm9MOEtSSHRXcmc5ejFlVmNQcG9RTkxHbUg4VUpNeVRBZWVuT0JGYjhXMzNnMFBJVDU1MHprM1l5bjNtMGd0OXNsRnIyYl9RdENfSmp1YUVGQXBBR2NwRUdVTE55WHloUHJHbWVGUGFxY0xPNXF3cXpoOWMzc3BnT3dHVkEwZl9qSFZIdjJ4VzlTSU92bElhUlE2QmctWkl6OHNPNTYtQTZSZ1lUMWdDbEVtZy02dTRPaHdGeDNlTzVHbnc3dnhUN29Ib0g2NU5jbzhhQTFsRmdqdlVmUQ?oc=5",
-      "source": "Zonebourse Suisse",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453508+00:00"
-    },
-    {
-      "id": "c473c4f8f2e852be2b66bef61f9f06a5",
-      "title": "Moveinsync Technology Files Draft Red Herring Prospectus - TradingView",
-      "title_ar": "Moveinsync Technology Files Draft Red Herring Prospectus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWttSzlYZDlMdktLbXhXa0JvN2hpVzZWeHBUT1h0Q1JmYTlJd0dJNnFwenFkLWpTSldyNjdvZUNxQ21Za2dsaWVLay1MT21GSWIzMURpXzhIM2gwU09jbGxjZWZOeWlDUjZ4YjJNNHVVUlZ6MmNqZWEtLXA4VHh3V0E3YkYxc0FoWE5JNV9pR2w2SXg2RnZoSE50dlp4Y3hKUm9pcTFVZXh4clhWbUFnb0RDLS1BLVNLWlE?oc=5",
-      "source": "TradingView",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453493+00:00"
-    },
-    {
-      "id": "c77ea0c86780c98b06ccac1efb6c89cd",
-      "title": "Les entreprises chinoises de semi-conducteurs CVA Innovation et XTX Technology plus que doublent lors de leurs débuts à Hong Kong - Zonebourse Suisse",
-      "title_ar": "Les entreprises chinoises de semi-conducteurs CVA Innovation et XTX Technology plus que doublent lors de leurs débuts à Hong Kong - Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGpZbVBDeWNxYm8yWGVnTklQMUdLRWtXNlVxdm5pU2tzZGF0QjVDNHJORTJkQTllY0o1aDZiWFY3c3p5WHc2TGtBdXptZUtWSXM3T0gtTHgxRjlPZHJQcnR2cGhOZklpV2xmRnRLRllsbnlYZ1FLODhWUVduZjh5MFlocDdCZ2ZFeVR0V2JMcDlpMkVuQ2tXZTdnM3NTdW05SGlvaDRUcVFZa1BDay14eHBsTTRsbmt0NGlTVUFzWEowT0JwY3BnenZaaEE4OE9FbDQ4Ni16eFMxTG5VSTNGekVNbUpCVHFsR3FPbFhOZ216QQ?oc=5",
-      "source": "Zonebourse Suisse",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453482+00:00"
-    },
-    {
-      "id": "50256b9d0bee5a74d842bca4a4bc2705",
-      "title": "Après leur déploiement à grande échelle au sommet du Conseil mondial du voyage et du tourisme (WTTC), les lunettes LEION Hey2 remportent le prix du meilleur objet connecté de Hearing Health & Technology Matters (HHTM) - Les Affaires",
-      "title_ar": "Après leur déploiement à grande échelle au sommet du Conseil mondial du voyage et du tourisme (WTTC), les lunettes LEION Hey2 remportent le prix du meilleur objet connecté de Hearing Health & Technology Matters (HHTM) - Les Affaires",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPOGlaejY2b05MOXF1TldtY1JfbG1CWXlSYTFQQ2dySGs5aVZrdk51OXFvQUlJNDNGY2YxTGtJa1JDNjlJSlVleXducHBaeXoxZS1TMlVNOVI3UVV4TFh0TFNlQjhoR29EX0Q0YUNqNHE5M1dBUngxbkhSUi1QT29veWMtQUtIODFwbG1nQWVBTDdjZGdmWVAzTlZyalVyR0pNNmNBZ28xMVNqU3ZDQXBNdDU1M0hmTEdsZkNfYjctY0NKUGdBLUdFQ3NqckNxSlRCYkR4Qzh1UkxFVEt1UXJnZGFHY3M0aGM3V29oeFU5UWVpVG5ORXhkOElKVDhPemZscmVuMzJNSnc2aG5GNlV6b1hNdV9SRzZxQlg1TTZiTE5FZVYzTHF5NDlYSFRPTFhxWkxxcFVzaUNtTEJQTVRPZHU3M2M5ZlRkaEFkeHZ4ajl3MExfcWdUVXFIcU9XdTVnamc0?oc=5",
-      "source": "Les Affaires",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453465+00:00"
+      "collected": "2026-12-30T22:54:19.971661+00:00"
     },
     {
       "id": "188af0104fa85797e1da01195c5d88c2",
@@ -930,17 +970,27 @@
       "source": "TradingView",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453443+00:00"
+      "collected": "2026-12-30T22:54:19.463714+00:00"
     },
     {
-      "id": "34e459f97257fbb511cfb326749fbd66",
-      "title": "FlashForge Technology Creator 5 Pro vs Creality 3D K2 (Combo) vs Snapmaker U1 - Les Imprimantes 3D .fr",
-      "title_ar": "FlashForge Technology Creator 5 Pro vs Creality 3D K2 (Combo) vs Snapmaker U1 - Les Imprimantes 3D .fr",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajJHLXRzY3hBTWRhdWppckFsOWZLdGNDTkxOdjY4aDI4WWlSRmNRS0RMUUVOU203Qm5xMmV0NHFEbXZHSnNzYjF0Tm9SWnZGSEFSbnZuR19wVndSNnR0eENEb2t6V3Vha3BoUGlpOGhLWjUyM2hXV2RRTEFvdWM5YUxRZlNleWdyeDF0YjBsTjI0UQ?oc=5",
-      "source": "Les Imprimantes 3D .fr",
+      "id": "c77ea0c86780c98b06ccac1efb6c89cd",
+      "title": "Les entreprises chinoises de semi-conducteurs CVA Innovation et XTX Technology plus que doublent lors de leurs débuts à Hong Kong - Zonebourse Suisse",
+      "title_ar": "Les entreprises chinoises de semi-conducteurs CVA Innovation et XTX Technology plus que doublent lors de leurs débuts à Hong Kong - Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaGpZbVBDeWNxYm8yWGVnTklQMUdLRWtXNlVxdm5pU2tzZGF0QjVDNHJORTJkQTllY0o1aDZiWFY3c3p5WHc2TGtBdXptZUtWSXM3T0gtTHgxRjlPZHJQcnR2cGhOZklpV2xmRnRLRllsbnlYZ1FLODhWUVduZjh5MFlocDdCZ2ZFeVR0V2JMcDlpMkVuQ2tXZTdnM3NTdW05SGlvaDRUcVFZa1BDay14eHBsTTRsbmt0NGlTVUFzWEowT0JwY3BnenZaaEE4OE9FbDQ4Ni16eFMxTG5VSTNGekVNbUpCVHFsR3FPbFhOZ216QQ?oc=5",
+      "source": "Zonebourse Suisse",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453430+00:00"
+      "collected": "2026-12-30T22:54:19.463705+00:00"
+    },
+    {
+      "id": "28923264372be083cf6842b31c4ba42f",
+      "title": "First Breach names Austin Colby and Samuel Brown to technology leadership roles - TradingView",
+      "title_ar": "First Breach names Austin Colby and Samuel Brown to technology leadership roles - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0xCaW9pV2R5akJBa1NFblhLT1BRUW1YSjNmbHlyckxVeWduQzJCdHM0aHJKYVozNFV3Nl9ubURxYVF4MXJvMWdybUoxNGZDWFNLTGpIcHk5Ymd5X2JmbV9OcVZib1pCSXVaUFg4M2RSMWdGcUx1TVItazRyc0lGVTNTb1NkOVUyYTFVRHJLV19WUDFGLVFCa1VYd1FES3dDWm80WjZyUWtKbllyVThGN1lLeTBjY2VONGdraHh3c3JlYVZKM1FWYmVscENFVktDcEFWMW43Zw?oc=5",
+      "source": "TradingView",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.463692+00:00"
     },
     {
       "id": "00544f3b0ab3fac8f8f8068ab3f850b5",
@@ -950,7 +1000,57 @@
       "source": "Zonebourse Suisse",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.453408+00:00"
+      "collected": "2026-12-30T22:54:19.463683+00:00"
+    },
+    {
+      "id": "34e459f97257fbb511cfb326749fbd66",
+      "title": "FlashForge Technology Creator 5 Pro vs Creality 3D K2 (Combo) vs Snapmaker U1 - Les Imprimantes 3D .fr",
+      "title_ar": "FlashForge Technology Creator 5 Pro vs Creality 3D K2 (Combo) vs Snapmaker U1 - Les Imprimantes 3D .fr",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajJHLXRzY3hBTWRhdWppckFsOWZLdGNDTkxOdjY4aDI4WWlSRmNRS0RMUUVOU203Qm5xMmV0NHFEbXZHSnNzYjF0Tm9SWnZGSEFSbnZuR19wVndSNnR0eENEb2t6V3Vha3BoUGlpOGhLWjUyM2hXV2RRTEFvdWM5YUxRZlNleWdyeDF0YjBsTjI0UQ?oc=5",
+      "source": "Les Imprimantes 3D .fr",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.463660+00:00"
+    },
+    {
+      "id": "b89fe5e336b4e862c98c5be56145e895",
+      "title": "Infor étend encore son réseau de partenaires en Inde avec L&T Technology Services - LTTS",
+      "title_ar": "Infor étend encore son réseau de partenaires en Inde avec L&T Technology Services - LTTS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QVExX2N3VUZFX2FuTEF3RzRoeS1pem9wcnQ2bk1TTTBza3lvY0h4YndyMXlicV9vYjl0X2FKRHRKVkdqOUZqa3BldVlCZ05NWWVfNGd6MFNFZW50RVBJeE5GaFlWRjVGVmtPX2psdHc1dw?oc=5",
+      "source": "LTTS",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.463651+00:00"
+    },
+    {
+      "id": "033c68da73c22f933620276747712260",
+      "title": "Wintime Energy reçoit une proposition d’actionnaire de Yongtai Technology - Zonebourse Suisse",
+      "title_ar": "Wintime Energy reçoit une proposition d’actionnaire de Yongtai Technology - Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTFpJTVlGLVFDYWExU19Pbkg3azRWeFRFQTJoUjFhVWVMYmNEd21SMGl2MVJ1WlBUeXE2SWpUd05ObVhqQlFNN1o4YmxldHBVR1loV3g4QWtna1BQeWFBVkVYRVFWVDdjNVRFenFwME5jUXpUU1hPZmc5bFIydFg3SHBlQjBjcEtKRGJNQnBNWVhKdElvdVhJSkxPd1hjWjh0Mjl3eDFWa210VlFTT0hZSTBqbTJZMHI4RnVMTEFST28ySl9FU2ttMXRIbFlxSVE?oc=5",
+      "source": "Zonebourse Suisse",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.463638+00:00"
+    },
+    {
+      "id": "0576b060d69a50fd6cc5f6ae212db9ee",
+      "title": "Amplify Tokenization Technology Leaders ETF declares annual dividend of $0.23928 - TradingView",
+      "title_ar": "Amplify Tokenization Technology Leaders ETF declares annual dividend of $0.23928 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcGZHeGRJOWlzdG1iMVVkU1dPdjd4OF9SdXZWT1Iwd250TW5pM2gwUkswa1hoWTFYcE9LdjFONTN1bktEeE1pd0EzRENPLU9jblFlY3hUUWV4d0tKVnJkTEZCVWJnWURsaUlod3pXOVhwaERLS2pwNEhYNlE0VUtzbXNKRmwxVlJCXzkzckJhY1diMDBXM2FZRmlDZFlVMmF3d2MzRWNDNW1UT2FoUU9mVFNRWmo4QU9abWRVaHJkemkwZ19ybU5CWE84bi1UVFJXQWI5RjhnWWs?oc=5",
+      "source": "TradingView",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:19.463605+00:00"
+    },
+    {
+      "id": "c57a70bf926e2e13594ddb04802de37c",
+      "title": "Seat Pleasant police use new technology to stop vehicle during chase - WJLA",
+      "title_ar": "Seat Pleasant police use new technology to stop vehicle during chase - WJLA",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNem5VaE11ems4MjdXREItOXVvS2g4VThhWnotaVRzS2tZb2FDQ1RaRWZlaVlXb05aMnlmXzAtVjVsa3BDTE9odDdNNlplem0wS19zQWF3bEVQOHg5Yk5uYUd2Z2kzS2RnNnZzMlpHazBZby1nZ0JRUW9PenptaHNqN0hrX2U1eWFDazlLbEhISkVKQ01tdkZ2WXJJSXlJanc3Y1RUbnBXaGhOQ3JZUzU1QUd6Y3JMNkRxTGRkYmJ0SzgydmR1cHVSYnZ0dnFlSDlHNEV2SmU3THdQdm9zN2Jqb2dQTkI2WkRfRmk2SkRDRGpkMnN4QUxTUDYzMTZiQQ?oc=5",
+      "source": "WJLA",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:18.978264+00:00"
     },
     {
       "id": "19e1f1868fc7208110c66b455a7d4eee",
@@ -960,27 +1060,7 @@
       "source": "Global News",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070973+00:00"
-    },
-    {
-      "id": "497a449903fc50bc267ed791a69c6496",
-      "title": "Peer To Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2027 - The Detroit News",
-      "title_ar": "Peer To Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2027 - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbGU3VHRJS05wTk5NYl9NVlFhUzMwVjFxSk5XamlsRDVQRnpHZ3hsSE9ZYmM4SmxwS3F6UW9hM1YzcUNJVS02TlRZUEtYRkNvWWNtZGRFR2twWHlfR2h6V2QwZXBSS1lydlhyWlU0ZzhDcGtfVEs2SmxQamU3U3dEV1RwV2VQOU5mWUdqdU5CLXExWmtTWUY3WEhrUklBZndGekE3ZUVDcnhIVDJaZFFjdEhEbmU4am1XOXlhRThpUFgxRTV1U3g4aFU1Q2RhakV4cDJDVUFSMC0yWmIzaV9haHNGaGlwQ3B4Rk1fZmtzTEhYbW9HS1NlZmFKRWt6U3ozWHhaM2V1SXZoaVdabTZVLTI1OFZLbnJ1ai1vRGZIMHBVTWQxaWhMZS1kLWVkOE5Ha0Q1QWtScjdYN2s3LWhJNzNKci15bUI4VmFoV0xQZ3M5Zw?oc=5",
-      "source": "The Detroit News",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070962+00:00"
-    },
-    {
-      "id": "f4bf80a56a9164d94e37e4a5df57c7b0",
-      "title": "AI Warnings Trigger a Push to Replace the World’s Cryptography - Bloomberg.com",
-      "title_ar": "AI Warnings Trigger a Push to Replace the World’s Cryptography - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONllxSjhsVi1ReUNTZzUyUWF0SkEyUjl2TkpGbldhN1ZmS3lvLWUwOFlJazE4MkZCOGtjNDktdVQxU1NkNzRqS2piWTNGeDVNXy1tX092NGZVNTh5OG01XzBJemtFcC1sVFprekRsLWRjWk1iemtxRmdzay1uMUZhMlZvLXN3WU9RSEFmd2o4ekZIeGV1d3U2a1hfS0RlSEJDTmNEMVZhd25iZk9qTG56cXdtQQ?oc=5",
-      "source": "Bloomberg.com",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070947+00:00"
+      "collected": "2026-12-30T22:54:18.978256+00:00"
     },
     {
       "id": "a050c7fc5ed4cca5dc05bad1d2e2c173",
@@ -990,7 +1070,17 @@
       "source": "Al Jazeera",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070930+00:00"
+      "collected": "2026-12-30T22:54:18.978246+00:00"
+    },
+    {
+      "id": "da26d6026d2860b86c351a44f6faf93b",
+      "title": "Public safety initiative offers free emergency technology to Detroit community organizations - ClickOnDetroit | WDIV Local 4",
+      "title_ar": "Public safety initiative offers free emergency technology to Detroit community organizations - ClickOnDetroit | WDIV Local 4",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3pRNE9zLXFnOFZraFJHV2U5TUNkQlZ2ZXY4QldsMWJ1QTRHS200Wnk0SmlKV0JzbDdLYjkzX0ZDd1dnMklXMnVoeVJlb0hramFHcVRyUDFncEpiVUtreGZHdHlEdF9vZnlVTjAyOXBxd3c0Sm0xZ1dvQzliSzRaa2JBeXNpX2pCOGdTWWtEV0NLeUFPYVEyVWRBeUNHa3JQdUhpbXpSM19ydEFieTdQOUZLSUlVNTNaVUpPNWN3bVhhRk9OYkhkYUVlSnVRYU9Dc3cwU20xNHYxZnZiamFr?oc=5",
+      "source": "ClickOnDetroit | WDIV Local 4",
+      "category": "تقنية",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:18.978236+00:00"
     },
     {
       "id": "93a4c12827bc0678fc86614ecdbc2fdb",
@@ -1000,7 +1090,7 @@
       "source": "MIT Technology Review",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070917+00:00"
+      "collected": "2026-12-30T22:54:18.978226+00:00"
     },
     {
       "id": "5bac9e611203ea2264fe5452b4198f78",
@@ -1010,7 +1100,7 @@
       "source": "The Hill",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070903+00:00"
+      "collected": "2026-12-30T22:54:18.978215+00:00"
     },
     {
       "id": "6348c9ac85a827b59ea1f52702eaef7c",
@@ -1020,17 +1110,17 @@
       "source": "The Guardian",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070882+00:00"
+      "collected": "2026-12-30T22:54:18.978199+00:00"
     },
     {
-      "id": "6fe7e5eb2f2ff4b6a03e3071e8e0a40c",
-      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
-      "title_ar": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "id": "d5bed6e0ff524ef9ba11afbd92c89939",
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times",
+      "title_ar": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
       "source": "The New York Times",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.070854+00:00"
+      "collected": "2026-12-30T22:54:18.978164+00:00"
     },
     {
       "id": "b31cff66a1754c21e0076fb2b6abadcb",
@@ -1040,7 +1130,7 @@
       "source": "الشرق",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005104+00:00"
+      "collected": "2026-12-30T22:54:18.305805+00:00"
     },
     {
       "id": "325f328deda555559d67d9a616655f31",
@@ -1050,7 +1140,7 @@
       "source": "annahar.com",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005091+00:00"
+      "collected": "2026-12-30T22:54:18.305796+00:00"
     },
     {
       "id": "e5ced4e0e5f152dcd5768719292cb946",
@@ -1060,37 +1150,7 @@
       "source": "سكاي نيوز عربية",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005078+00:00"
-    },
-    {
-      "id": "ea590a3854cbd175a5417660c2a16ef9",
-      "title": "أرعب شركات التكنولوجيا وطاردته الشرطة.. كيف أصبح أشهر هاكر مستشارًا أمنيًا؟ - عكاظ",
-      "title_ar": "أرعب شركات التكنولوجيا وطاردته الشرطة.. كيف أصبح أشهر هاكر مستشارًا أمنيًا؟ - عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50Vmo3d3Bwc0dFTk1md1Bia0h3VkdGTHBCbWtxNi1EajE5Nk9IWWQxUktySUhxeUZ6MnF2VEpDUVg1ODFsX21mWEJhQWxXVkt3eGt1ddIBVEFVX3lxTE1ZeTBYSmZRT25RNzVpYndtSFp3RlNKdEZtV1h6QXhwaHlCR0FDMTF6V0pYOXFhWUZhaC01eFAtZE1hczJwYnhaNlRuSm5pWXQ0bURUSw?oc=5",
-      "source": "عكاظ",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005063+00:00"
-    },
-    {
-      "id": "4459625968e1bb09d6d35a2dff5b7854",
-      "title": "قبل ساعات من 2027.. واتساب يفاجئ مستخدميه - البيان",
-      "title_ar": "قبل ساعات من 2027.. واتساب يفاجئ مستخدميه - البيان",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVEVjdlQ1UGJzcHE3SnFjWmh6RVFHRVhadk9LNG1QeGtfcmRDVUVrTWc2ZUZvNlR4NWktT1JPQTFOMHRNdVZMbGxPR0JrY0pZWXNmQmlVM3J5Y3AxRGs4RDd3SVNBcTBJMmliQw?oc=5",
-      "source": "البيان",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005047+00:00"
-    },
-    {
-      "id": "83d861956625598327d00de67232a192",
-      "title": "عمالقة التكنولوجيا أكبر المستفيدين من قيود مراكز الذكاء الاصطناعي - العربية",
-      "title_ar": "عمالقة التكنولوجيا أكبر المستفيدين من قيود مراكز الذكاء الاصطناعي - العربية",
-      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxQTUp4eXNWUHQ1Z3E3TVJWbnVZU2hqd0p5eC1FQzRKWnZzTHduU2ZLQXVQQ1BPVTQ1UkFrZEZXZWhYX2FzVi1KaHNLZjZNOVRzMnpwcXE2VHpKdFdPcTBOdVlONG1nbVlySDRDSjJPU0JQdHRHUXF3SU5oMVc0SzRONW9KWHlkdF9GWkQwaW5QaFN0eG81TG00eDBzalJHc01hbDVXTno0YVRESHEwcVdUZDJ6ZEhZSXZIZUhtb3RVQnR2QXVsUDNhYUZPSDZTVzJNeWxJbWdTU1RwTE5VRUt3TlZLWFJEbTNBcGVpNDdTei1ia0tfcVFQSXJkN2FPRFlEV2RjUEd6czd5R1FNc0I1ZGFrUmNVWkktZ2xGZnplNlVTU1hrS1BVY2l3WTVFeXNncGxRZHVSZmdYRjdOZU5fQVAydUlsY2FmZ0dtTnE5cml2aUJYcGtZQ0xvYm1nYWViRGNJRXBfdTZVQm1wYUU2dFFzUjdQOUNNVTBpb0FuT3RYX3dvOE13eHFuaUg0cUN2bFIxa3Q0c21yX2NCR2lXWXJMR2NhTVJVTTVyM1lWZnkzRGp1OEIwUUlhUW5Zc2xxejAyTUtJQVk0djdQUzdEQVJYdmEtLWt6aldhN2pqRW9IT1ZHTnhPRGlJdFR2TWU4X0tCN1kwaE1URHBxWnNnRWc3OVhuanhrdWJVdVdZTFJ3YlIyLUxQcFE5dkZqVXNkVWtvV2MwVTNXaG4zVVVsWTRuM0RTSWxPcGxvbkxIUlB6aTBrUkF6N0EtTlVmZkZCdjFrX2NQTzlYZkNKTVdJMzJBcm1TRGFpS3M5TV94LWg5aGJDZjZ5clJmU2o3MWR2UmxVWE44UXdUZXVOckMtdktQNS1zOGpo0gGeBUFVX3lxTFBDZ2t2NG5HbTdENHpNcFpJeTV5MGEzdjBqaGY2a0cwRXNITjRVOVhmR2E2NXBwazBtV1JSSmJIMy1zT0hGaVRrdm9zSF8waUZjYTZlQ0tuTXlwQ09ha203Ynk4MHFiUXlVZzI5T2ZOb05aOHpWQXU1UXNkTWwtM1JBdWFFamp1c3RpTjFJNFpiaFpxQWtMOUxUV3E2UDA2ejU3d01hbU9iTjN4YTQyQzV5RldZVTUzMWNvd0FJM3RlQnk4MFhCd1Zzb1p4d3ZPem9jV1lVZnBpeUNtSF9aWEM5aXV5X0ZqTDlqX1p3NVlmY3A1LWdIeFBuVm16aTZHYndvbmJBaDc2RFJNZHp4OVhKNUxJSFhhN1ozRmsyRkpwZ1ZNRHlBLXBpVjAxcEc0V2dtQWt6dFpFQWp4ZThtZ3h3NW90VU4ycUd2MEdRVERYbUhtOFRyTXhOQmhNblVGckFpV0w3dVFLb1AwSzl3MFEtVy1NZ1FQcmkybjh1Yndzb29pZU0za1gyZlRkbjRuVXlxMHJoM2RZajYxRWxWd2xvUEptbHVrU091eUZmd190YVo0djNmTUpjNXJBMzFWaEExejN2X2NBQXdqdEpkOENmS3BDRkRXdG1NcDhONFh5X242RUc5YXVpVnh1NEZQYW1raHlzMzAzVEFDOWpWOF93TG5Jel83ZmxuT1d6Mml3QXh6Vl9kcTJqQmlBTktzTGJhdWplU3hBZm50MVV1ekFhZ01lSy0xMnRPNmdGN21LZXVqRjhVNGR1ODdMS01hNWxKNVQ5NWhrSUN6T3VUblZKaW1IZXhMdlBsVG9hWENlMmtQUDhGLVFqTUlILTl5R2MtZERoMmJYcmVtSzZSdTh1cXNXWWxYT1NMUzF3QlE?oc=5",
-      "source": "العربية",
-      "category": "تقنية",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005033+00:00"
+      "collected": "2026-12-30T22:54:18.305785+00:00"
     },
     {
       "id": "6dab2aa6c045ec34f26efee860b7e5a5",
@@ -1100,7 +1160,27 @@
       "source": "الجزيرة نت",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.005014+00:00"
+      "collected": "2026-12-30T22:54:18.305773+00:00"
+    },
+    {
+      "id": "ea590a3854cbd175a5417660c2a16ef9",
+      "title": "أرعب شركات التكنولوجيا وطاردته الشرطة.. كيف أصبح أشهر هاكر مستشارًا أمنيًا؟ - عكاظ",
+      "title_ar": "أرعب شركات التكنولوجيا وطاردته الشرطة.. كيف أصبح أشهر هاكر مستشارًا أمنيًا؟ - عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50Vmo3d3Bwc0dFTk1md1Bia0h3VkdGTHBCbWtxNi1EajE5Nk9IWWQxUktySUhxeUZ6MnF2VEpDUVg1ODFsX21mWEJhQWxXVkt3eGt1ddIBVEFVX3lxTE1ZeTBYSmZRT25RNzVpYndtSFp3RlNKdEZtV1h6QXhwaHlCR0FDMTF6V0pYOXFhWUZhaC01eFAtZE1hczJwYnhaNlRuSm5pWXQ0bURUSw?oc=5",
+      "source": "عكاظ",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:18.305763+00:00"
+    },
+    {
+      "id": "ddb752e65cc9c46009b87f0d53aaea60",
+      "title": "1.2 تريليون دولار إنفاق متوقع لعمالقة التكنولوجيا على البنية التحتية في 2027 - العربية",
+      "title_ar": "1.2 تريليون دولار إنفاق متوقع لعمالقة التكنولوجيا على البنية التحتية في 2027 - العربية",
+      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxOR1FvbVcwbHFGMldJZW9ZSXFrb0ZUcml4T1Fia01RR1JGS3g0azJHLVhhc2VGdHJlRjV6d0lOUjNobzF6ZVM3Ym42TC1WWjdxUXdodUIyR29yakEyWExQVGJmbG83QUhJdWloQnYzM0xERWRfQmZTYWdmdTZrSUNwLXBtNUZCZ28xZnpkQ3ZxOFdYVTVHRGJKR0pSNkJMQ2RQMTdKellGamFLNmxLUnJMWVhleXIybjlBSW5mMjFvX2hVRlFvMzlQVUpMbDY2dklzUVZwMVpiM1FlUmRXckl0OW1fX0xxYjVGTzQya3puNTF2d3BmTzRGVzVHS3ZZRFltN2kwNy1kQ19PWTlrMENXOEI4V2JPVFh2cERHbkxsZWZsbThDZE1hYXJNRzllMnA4aDRrVi1xeDdOT3FIN2RwRkh2bWhmRUhCTUVXWTF5azI5YTVxSlNyemtUWkxONmYtZm5nS1VfOFh5anB0UDZuQ0w3T1c3UmJIUGpoRWZIWHk0UUczM29ZUFZfMlNHR3dSQU1wVl9rMmpBYWJzNjFmd21EUUZxS212VlV5aXpacVFnTk8zSHRrREN6VlU5b2pZQi1KUjhCOWtWRERlYzNQa3AzUzJkb1FmWUp3MDRsVmhFNFRkYjVDRi1CMm8xcEhXaWtqY3VmM2thSEpSY1lnY0lKcHA0TUJNLWNheFFMODlrSlRWV3FKTE5NN1J1NWxPckQtZEY2RzV3ai1fUkxJeklFSy1JUTk5VWkzeGRKR3plaF9NdFJCSlFqWdIB0ARBVV95cUxQbzNoeGxyenVKZWdSV3dVSkVLME84NjhZelZWRUd0bHNrclJfUVlCbHljRk9fNkZ4QUhITTJXcjFZMWFDMlY2bVF6Tnk2OUlVYW5XcVF1akl5T29iNGswbzhRVVptNUdieFo5YUZ2SnJHZlBFb19lOXZab1h5VjlnMGhFSXVnOVQ3R3RsOG9KLWhoaUdtanhwYWhBZ19xYk5lR2JJblpPZTJ4VElldUhueWllamRYWlp0VVR1R3RjQ1lZOXNlSUN4dEQwamNMdUFhU0tfc1IyallUVHN4QWJlY0pSbWxURWpCSDdaSU5kUTF6OEZzR3FQaHlxTTI5QU4wTEs5UERRT3FpVHFDczNJMlBzVndKNHFYTHlVTUFXU3g5MElXTlBwSFZQNFc0UWNhNVQtVDVIdHZURnI3LTlRVDhUd2xUV0JKdzhTZ0Q4d1RQdHltaHctVjJkWEJwOTdRQmhSZV9RTlg3bFROcV91ZkRaODN3TThOUlR4VzBEYzVfalVDZ3kzNFZEamYxdHZITVY4VmZxUWZ3WWZabDlOS1YzSFdwYkthSU5oNnlLMG9YLUdMdGQtRUx2aFZncGNuZGNoUm1vbnhwdzRjek1GZ1FPNjI4OEc3OElqS2lub2FWTUhBOVRSaDVmajZfVjJDVWdpdEczLUF1T0dxem0xekRHLUFkbDJhMHcxTm5EeXZYRjktTC1nbHJKRUVzSWZZNkNCcXUzdVBXZV92TmNmd2FjYVRSQ2R6STFWajM1QUJHdERlT2x1QWVOQl9BSVNF?oc=5",
+      "source": "العربية",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:18.305751+00:00"
     },
     {
       "id": "4fbf7b46d2c0050297d5b36b6c01b272",
@@ -1110,7 +1190,47 @@
       "source": "CNN Arabic",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:09.004979+00:00"
+      "collected": "2026-12-30T22:54:18.305737+00:00"
+    },
+    {
+      "id": "d502ee6f13d01cf7cda4a97008d1bce5",
+      "title": "محضر الفيدرالي يضغط على الأسهم الأميركية ومخاوف التكنولوجيا تتصاعد - الشرق بلومبرغ",
+      "title_ar": "محضر الفيدرالي يضغط على الأسهم الأميركية ومخاوف التكنولوجيا تتصاعد - الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZWFOYnY1SDRKQ1A0aTJKNTRyX3RLVWppa1pzWktiNF9aQmRWcHI4NGNWNkR6TGROZFlzMUlBTklrRHZHX091eFFoWHlwVlpRRHpRSFd0UUFoZk5aLWlzSDg3azJWdzdhejJKOTB1dHI4eHBBengwMDd2aXRQaFRuQUVMY1FfREotNEZCcnVxNXU3eVBxYW1IeEFCemJwQkhuN0JLYkp3M3QtS3pzTkktRVo3V3Roeko0eS1hQkpyZ2psX1pvODlNRTNkUjZFc3U0b3gtQ2ZFUXRFempuWGJ1M0ZBeEJQaEZ4blVSdTdZOVZ5YXF2MnJJWE5NMFktNTlXM1l1S0VvT2U5UGd2OW5MSVg2NHpzeXctbWplZ2hBWm82SFBiWDRTMHlDNnJlaUR4UUE?oc=5",
+      "source": "الشرق بلومبرغ",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:18.305709+00:00"
+    },
+    {
+      "id": "e9af98a7478c8a0860a72b54ee9225ea",
+      "title": "Les faits marquants de l’année en sciences : 2026 en biomédecine - Atlantico",
+      "title_ar": "Les faits marquants de l’année en sciences : 2026 en biomédecine - Atlantico",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRE5oaldBbjRoZVMxSXpfNUZYeWxYaGc1dVV1cDMzdE5zOW1yY0ZIUFdBQjJEQTBobnVNMldhTV9KalBxMV9EQm5USkxtM1FPeGQ5VlpYUC1VSVJ5Z1Z3R2I1WHRkVjdJOVMxNGU0WjVMYkhXS0dhUjIySzQ4YmMzUDMwSUhwWlhneDU1eHk4NFBqOHV3ZzctMTBxeGlENERlUkFV?oc=5",
+      "source": "Atlantico",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.792986+00:00"
+    },
+    {
+      "id": "7de8105bf6a8d195ab602fe208d59075",
+      "title": "Médicaments créés par IA, deuxième Terre, nouveaux GLP-1 : les dix avancées scientifiques à suivre en 2027 - L'Express",
+      "title_ar": "Médicaments créés par IA, deuxième Terre, nouveaux GLP-1 : les dix avancées scientifiques à suivre en 2027 - L'Express",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMDEtUFZaUlJHd1E2Vm82dnEwbVpVY1RfUWsyTzN2Q09xYVZVQXcwVmlDQURuQTRZM0tadTNQeFlqSkFGVEhzSzRnX0Q4THI3V0h6LUVzZVo1WXhBcC03NWxleUJOYktXUTkxcmF1bGY4RHhBbHludmpSMGVlZXhJcm45U1UyLUlXa09mTzhYRE80aU9jb0lMM2h5NlYydE42Tk5IZl81SnJnU2p0T3BNN0V5UHVqV1V6YVFWZ0puMHJ1cjViWW1sTE90VDBWUGgzbE5FUHBUYk9GTDR5VDU5aHltV0ZlMUwtd3J3YVhiRjVvbVd1dVdB?oc=5",
+      "source": "L'Express",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.792976+00:00"
+    },
+    {
+      "id": "aa9cdfc35dc2a8e5af3daf79e0636540",
+      "title": "Rémi Bardenet, « virtuose de la science des données » distingué par l’Académie des sciences - La Voix du Nord",
+      "title_ar": "Rémi Bardenet, « virtuose de la science des données » distingué par l’Académie des sciences - La Voix du Nord",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2QwSDZtS3V0aWJDRlVMRWpQbXVyMEZjdGNVQS0zUUtmT19wVGZDTWtyZnlhNjBET2UyLW01LVViQ0VTcGxsX2htYnVLT0JHWk00VFpaQzFtVHg2OHVlN0g1UUJLTEk2STZmNy1JdENxRVJFeEtuZXFMV2NHSldzUVl4LWRtT28xa2w2eUFiV0Z6ZHAydllBdHNwa0xqUGw2dDhjWUIzMHI5Y2pOUVBpRjVTVHRpMXJhU2RzYWFWNGFyWnlBTjBDaTVTOXk?oc=5",
+      "source": "La Voix du Nord",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.792962+00:00"
     },
     {
       "id": "06b9d7538cd9513f7ad416cdfd1c83da",
@@ -1120,67 +1240,37 @@
       "source": "Programme TV Ouest-France",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484220+00:00"
+      "collected": "2026-12-30T22:54:17.792950+00:00"
     },
     {
-      "id": "905b6fe068dfcb25d580cd2610d10a35",
-      "title": "VÉRIF' - L'intelligence artificielle a-t-elle révélé une fraude massive dans la recherche scientifique - TF1 Info",
-      "title_ar": "VÉRIF' - L'intelligence artificielle a-t-elle révélé une fraude massive dans la recherche scientifique - TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOd0JUOThlM1FQQUVtRVdwOWRMVTVmUmlaZ3BzbG1TNGtmbzR6SE9BbjAycmFhc29YWkJDaVpLN0hpam4xODlEUGI2ZTd5a1ZEcndCWExiQnp3MlFGSUVyejF4WC15SF9ibkZ5Y2k3blAyaUQ2ZGVFSGdZMEN0Q1hYLWxTcmZYLTdwV2xldDFmX3lOb1gzR3pEemFMa1ZCeTJZQ2QtS0RjLTg0c0c2YXRudEIzQ0UyR1p6dy15TjF4LW9TdVk4S3JRMWdFNGdYNFVfRUtSUWZ2SmtqV1hrSmY1aTE1OUlwc0F3TVlLeERZTl91akdZbGZKblExNHRvVXdHUFE4N3prc3JVSjQ?oc=5",
-      "source": "TF1 Info",
-      "category": "عام",
+      "id": "3a62e642927be955c93e08905e4671d1",
+      "title": "« Ils voulaient prouver qu’ils pouvaient nous massacrer » : comment l'IA révolutionne les sciences - Le Dauphiné Libéré",
+      "title_ar": "« Ils voulaient prouver qu’ils pouvaient nous massacrer » : comment l'IA révolutionne les sciences - Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUEJlWmhNSndOdzRINk1kbjN3aE1aQUJiS2FRbk9wMV9wUVJyYmt3T0txS25oRUwxcGY3WjVfSmRDTG9CVUF0V0IxWW1mUHktUTlwR2VqTmY0ZEVFWXlKSEVQZmtTcHEyYUZGVlNLTUhNRGFncWIzQmduNG9tc1dha2pYU2RrM0FRVFIxd0J0LWVyLUVNOW5JMkN0TFpFdktIRE4wYThRN3JoM2c4VXRFV0s0cVZobk8welBmekZxNjNjX3RZOHRLSEZwdTdsbGp0WVpGc3Z5c0VRMWY0aDNvV0F1S21FeTNC?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484211+00:00"
+      "collected": "2026-12-30T22:54:17.792941+00:00"
     },
     {
-      "id": "cffff63c6e00cd1de86cf45c677d632e",
-      "title": "En 2021, des chercheurs ont élevé des chauves-souris dans de l'air enrichi en hélium : les petits se posaient systématiquement avant leur cible - Science et vie",
-      "title_ar": "En 2021, des chercheurs ont élevé des chauves-souris dans de l'air enrichi en hélium : les petits se posaient systématiquement avant leur cible - Science et vie",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOa0VFc2treDRPaU0zcjI2V25UeGw2c1hFMWVqeGlwME1wRTNEREVnYUhqRm56QlpTdDJGRE80LURZM1VzSUJpSTFQMmRrYTBtbHZBZ21kMmFLMXY3anBvMUJYOUR0emxPUmxjaHkwcTVicWE5TFV5cEJfLTBmcGRmR0dITlVVbzVnUFU3d0JGbGVabjRpYUlkTEZCbkd3bGlsQTJsUU1zT3UzRDVoZVhRRDhTbERYT2dsckxOUGlCaXJ2enNna3NXeDZlYVRIYjY0LVBSOUNUSWJWa0V1T3F5eXNRUEYyVWUtaVhXUkY1WThkWXJNR29DS1lqdkUtN2NwQWZDb050Rm0yWHJZalJvdThwWl9CejI1OVFSUjBmM0Y1MXJGVG5WXy1xYm9fMzJhcVc5d1dBNDJxdw?oc=5",
+      "id": "b227a48d08bb3d57985cbeda00142afa",
+      "title": "Des hippopotames ont traversé 400 km dans l'océan pour rejoindre Madagascar : les scientifiques ne parviennent pas à expliquer comment - Science et vie",
+      "title_ar": "Des hippopotames ont traversé 400 km dans l'océan pour rejoindre Madagascar : les scientifiques ne parviennent pas à expliquer comment - Science et vie",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNU1JCRzByNk10SUVrM3JkSHdFTW95TEhTOERoM2kzbGs4NmFWUmotSVVKMUdURW5uZUh1bDFWRXBGejhkdmhYYVB4Y2hfTzVmWDQyellQX29sOVZ3eTgxRi1zM0Rfc1g5VG1tTE45ejVMVmt0a0dVa3U3Y3R3OWt1cFpvczlVRmVhQWsyektlLUlocXJ6RWhzYkxIX2d4Z3lNM3RSYTVYTUNSMDNiSzFQRElzSkFtemNKMEttbEVlbXI5cGNueEJzX3pSQ0stcjB1M013Z3ZEZVlUY01Yb3JiVXpjWEUtYS1pQkJWWVF2aFBRY3Z3Vk9pVHVrdXlXNFExVTVhVjNuRlJGcklVcTdjTWNkQUtBa0dlaTFEeXM5cktieVIx?oc=5",
       "source": "Science et vie",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484194+00:00"
+      "collected": "2026-12-30T22:54:17.792926+00:00"
     },
     {
-      "id": "5aab6576bf10b5e1127560eededbfae1",
-      "title": "En 2018, deux étudiants du MIT ont cassé des centaines de spaghettis devant une caméra : pour obtenir deux morceaux, il fallait les tordre avant de les plier - Science et vie",
-      "title_ar": "En 2018, deux étudiants du MIT ont cassé des centaines de spaghettis devant une caméra : pour obtenir deux morceaux, il fallait les tordre avant de les plier - Science et vie",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNZ1h4ekJRbXR1cWtCdFVWYk02YS1kVlpjUHR0T0lCLXBqLUl5ZEdwMHRWR0dsXzNpanZlZjJEVWYtbE95UV9hV0luWGhzZkVFcUtieDVOS2xIajhCWVUtcnpScGNUdWM3NU5zR1ZHQnpvSk5QeTFTN1VZcjBzazg4cDluNUlNQnZoZEEzcTZZbVE4MldDaVJtcF9WcGlaeGlhV09wWHUxRXU2LVFiMVJxWEtCOGNBRnk4UEdrM1p3U3lMVjA3NE1OcWxFbG5JV1hYbzE0RFJVNHBLRWpxU2hjVXZYV0paaGdaaVRFcDJ0NnpKMTh4RUtsNWlEbVVJU2hZZXczWkRRMTh2dkhhanZwZzRtTkNlNjlGT3A2cUU2cXV1TDhfWXpXRXZWUlBjT05uRXZXYk9vSEh5dDdCdG00OXJUQzNNci05ZEVGaw?oc=5",
-      "source": "Science et vie",
+      "id": "352660b7bac178d9fb821c47cbcb3727",
+      "title": "Les 5 découvertes qui ont bouleversé la science en 2026 - Geo.fr",
+      "title_ar": "Les 5 découvertes qui ont bouleversé la science en 2026 - Geo.fr",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk4yajl5bnNXSjYyOWpObGhJRWJhaUZBMkV5NkxGeFB0ZjhZaU1nd05nMVZDZ3Zrc0NpN3hBamlSQjNtaDVoVml6ODZzbmw2dEt5UjhMdndGU2FTZmpWRXNDQ0p6bWNHWDFpTjZzYnJDRF9fTThfclRqc3VKcHdNd1JZOXB1VGp2dklDX2RQZzNLdHlo?oc=5",
+      "source": "Geo.fr",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484177+00:00"
-    },
-    {
-      "id": "6b28efffef0352c1ea6252f6c9810429",
-      "title": "Les grandes avancées scientifiques de 2026 : des physiciens reviennent sur les découvertes et les surprises de l’année - Atlantico",
-      "title_ar": "Les grandes avancées scientifiques de 2026 : des physiciens reviennent sur les découvertes et les surprises de l’année - Atlantico",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOY2hnUjZ2ZWhUOGtGZjYxUmc0dWduaDBHREVOSUM3ZTd0ODRTTXN4LTBaYkxkSTRMV3ZPRTRkN3hwc0JDNWtrN2pJSHZiVW9WRDZyZjJ6TEo4QjRrLUt1SVF6VVR1cVlSamhXdnBkVmZpd3lZWmFJMlBYM2FOUVZHT0dTeXNsUDFfd3Q3aGdnQjY3dFk3M3lmb1JpX1RKSk9ubnNRc0VHdVhyd1JwYmJueDlEN2RWU0F0NVBXZUw3Y2FSNDJudkwxTnA0WXU2Wk4xZU1Sa1FEX01zMjRfcnA4SDd4bjBndWVTVndlVDlCaDFhUUlpS2EyN0RUMC02THBKbV9EOHRtbnpMUEowT0pqWDZadk1aX0FNdjBacWxrbWVyUDFjN1BvcGRJMXhMSTJPOUxz?oc=5",
-      "source": "Atlantico",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484160+00:00"
-    },
-    {
-      "id": "503917baae552beb14c38878a7d36f16",
-      "title": "Dune 3 : pourquoi le blockbuster de science-fiction suscite la colère des autorités chinoises ? - Purebreak",
-      "title_ar": "Dune 3 : pourquoi le blockbuster de science-fiction suscite la colère des autorités chinoises ? - Purebreak",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS21vSmxjQVNPejVFaXNXTThRb2VETENjZ055MnNQZFJVYU92WkJlV2tWV1hhZE1JZ2ZQczVQME5kUzh5S2cxUi10NDl6YWd5TWJrRnFJV1A0b0dZSjFKM2JZNFNYaUVYRlFuTWJ2eVQ5RXhPRVhmTzBSTG03MERwOXJzY1UtckVWZW5uX3FVdFY2Y3FkRVY0b0JtX0F5aTludm9UWmVFZUVnNmJ4MGp5R241UUV5MWZfaGNGNXdrOXItVGRRQWw1dw?oc=5",
-      "source": "Purebreak",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484136+00:00"
-    },
-    {
-      "id": "6b711ae374f7c0b0a0a9f673cf47b36c",
-      "title": "Mauvaise nouvelle pour les fans de cette excellente série de science-fiction, noté 4 étoiles sur 5 - AlloCiné",
-      "title_ar": "Mauvaise nouvelle pour les fans de cette excellente série de science-fiction, noté 4 étoiles sur 5 - AlloCiné",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzRmVNVVdtdnRRLWpaQTdGd2xTcy1ZQ1laRHZtRGhiekZzYV9WQUM5T0E0V2toTHg5bDNJRU1OSTJxVHFTTmVIcFlqX0hDUnNKaWFxQ0tFbEJnMkprUV9zYnRnbDFWUUFiVXJXODJpRkpySHVwNll5d1FZSk9uZw?oc=5",
-      "source": "AlloCiné",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484120+00:00"
+      "collected": "2026-12-30T22:54:17.792912+00:00"
     },
     {
       "id": "77da6cd6e78e6c50081ed26b6219e0bc",
@@ -1190,7 +1280,27 @@
       "source": "Le Figaro",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:08.484091+00:00"
+      "collected": "2026-12-30T22:54:17.792886+00:00"
+    },
+    {
+      "id": "4b013f0ee3405ba595705559a4910137",
+      "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS",
+      "title_ar": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUswUnhEZVZpMjE1VmEwRzdKajJlQXdZdE5XQWlNdW0tNzFNQVA5bU5iSTJ0VHg2YWNHVEMxRVQ3NGZjNjNzRmJDc1hwWmJyMEdjTUdhNTZCNkhjSk9sdm1xMm9hb2VhTGhEQ2dGZHJnaVlrWmdqZDBheTBlQVFEaUlCSGptbXNVWkw1NjZSeE1qZTdiTnRaeW5vbnV5STdnbHBYcUZiaVlCM3cyUG90N2RGYU5XcTR3djk0a1h2TWg?oc=5",
+      "source": "PBS",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.362403+00:00"
+    },
+    {
+      "id": "db2db91b755f80dcdf3914a442cd44e5",
+      "title": "The “impossible” LED breakthrough that could change everything - Science Daily",
+      "title_ar": "The “impossible” LED breakthrough that could change everything - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jb24tMnRfQnQ0aGViOEVVeVozTHNyVy1VT2RiOWxTVEhDeDJRMGVRUlZGVWdpMDFSZW1ocEpkUDFNWnV0d1JnVHBtLXlYWUZidUMxMkpXYW1CVzhXTHVwaF9IQmdXc0t1R3ZsQTF3SQ?oc=5",
+      "source": "Science Daily",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.362393+00:00"
     },
     {
       "id": "108530a807cdc356039ea2a81fbc6ac3",
@@ -1200,17 +1310,7 @@
       "source": "The Guardian",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957903+00:00"
-    },
-    {
-      "id": "492a42783119fd26b95d4928b6bf39a2",
-      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily",
-      "title_ar": "Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5",
-      "source": "Science Daily",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957891+00:00"
+      "collected": "2026-12-30T22:54:17.362382+00:00"
     },
     {
       "id": "d8278ba610f3af6b3e6895758b8c75ad",
@@ -1220,47 +1320,27 @@
       "source": "The New York Times",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957880+00:00"
+      "collected": "2026-12-30T22:54:17.362371+00:00"
     },
     {
-      "id": "76c075e546481c7e2e36c71e36f34831",
-      "title": "Judge blocks Trump closure of NSF division funding 'woke' social sciences - Reuters",
-      "title_ar": "Judge blocks Trump closure of NSF division funding 'woke' social sciences - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnBxUlp2aUF5dTBoUF95VWViVE1sYnNuSGJRdEZ5RW5BeWVlRTlUMUc2VVIzN1MwTEZfdFE3OTEyb2l2YjVMRlRKYnFHNTRKT0NjUllseUEzZGplX1BmSEhLZ0xVRFhDQjV4VlE4bGw2QThuLWhkcFdXdlFPbG1kYVA2MjZLTFFvSEZMSjFNMUE2QjNWRXBORTFtOXdTYnVLOThPQXhDRWtFOGNOblJlRk1MYm82Q2E1V1JjR05BbjZwUQ?oc=5",
-      "source": "Reuters",
+      "id": "0af31ddc3f8210a8e95eb968bf883170",
+      "title": "Science Meets Young Adult Fantasy in Jack D. Britton’s ‘The Awakening of Magic’ - The Detroit News",
+      "title_ar": "Science Meets Young Adult Fantasy in Jack D. Britton’s ‘The Awakening of Magic’ - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtFODEtMUpyd1pZcW8yNnRqLWZrQU5UbnBudVpLdUo4dEVaVUIwQ3gwZzhOd05rQ25uQ0JEVHBRcGdqVktCcFU3RjV1MXF3NW5FbTNVQWhZSWdDVGxydlBFT1IwMUlvd1lSVk1wYlc4N0gzMlVkVHJNRnliMjFXdG9ZMHM5a3lfVVhraVVwVTk3ZmEwbkFVWTlYMHRzOVJ3SXludVp2SHYzVVRoaFp0OFU4VWpWQ2Exb3h2ZkFIbzZGczA3WnFCNjByWQ?oc=5",
+      "source": "The Detroit News",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957858+00:00"
+      "collected": "2026-12-30T22:54:17.362357+00:00"
     },
     {
-      "id": "44d06b9e901747b70e6f7555a7f2c6f9",
-      "title": "JWST Finds Two Of The Mysterious \"Little Red Dots\" Close Together In A Single Distant Galaxy - IFLScience",
-      "title_ar": "JWST Finds Two Of The Mysterious \"Little Red Dots\" Close Together In A Single Distant Galaxy - IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3d3d3FvSktoUW95N0xlOF9FTDZfSEZ1SXFMdUVIaDMyckVRYjFvUkdJYmlYZmRtbjJLWjctaVB0dnFFU2x4VHlsOVBFRWk1N3kxaWl4bVdzclFrNHgyRm5nNUpQMC1JUzFpNVZpOVZ6MmNlU3FMT3NEaXJIdTlWMEt1dlM1bnJ0RTFGYndCZk12bThMOERFZ1hrNGI4SXRLQ2dhOEN1Q25CMTlWSXAxRHFCSzBDV2pfZl94YUk4Nk0?oc=5",
-      "source": "IFLScience",
+      "id": "e0054e40512b3d34a3ad6b39a628b476",
+      "title": "Narcolepsy in dogs, new ADHD insights, and psychedelics for PTSD: 12 big neuroscience stories from 2026 - Live Science",
+      "title_ar": "Narcolepsy in dogs, new ADHD insights, and psychedelics for PTSD: 12 big neuroscience stories from 2026 - Live Science",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0FsYnpXcTdaVmJEcFJIZ0xqRTBJSTNXX3dnTU4tM1k2LVlaTWktM1Y3LVRFdC1oTFZfMFpMRWxlOFNyTHFoNnhLQWpGQkg5c3NHX2ZvMEIwd2xOM2I2UlBsZW5vRjdfdnNWcmxablRiclZJMXpjc3R2dThZTUpkN01lTEN2elhWeTN4UnRMTV81aXg3bl9WVkNqNDJuS1kzS2FwbW12eUZoQQ?oc=5",
+      "source": "Live Science",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957847+00:00"
-    },
-    {
-      "id": "e326a48cf4981e9e8a194b19bca695ba",
-      "title": "Do viral science experiments actually work? The Kitchen Pantry Scientist tests a bunch - CBS News",
-      "title_ar": "Do viral science experiments actually work? The Kitchen Pantry Scientist tests a bunch - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSDNKeWpKazlCQlFHbXROcXo3TVJBNEpjR0FDYlVfQ0VmSzBKcTNvSk9SSEZHc3RRdHJ0b0IxZWlnWjJEZGxVSDltNXp6Tkx4UEJ1NEtXaFVVckMzbHlDWWc4a25mNzc0RFo0cmFHY2czMzJ0WXVWb1VuSDVkc0k0WW9veVRXSUtGVEtlV2owQ2ZldU9KQWp3cl9mSnMyc2NSQTlVRkxaVkQ0aEotcjdtWEF4TlA1ajRSbkxlb2xTTWw4SnA0?oc=5",
-      "source": "CBS News",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957836+00:00"
-    },
-    {
-      "id": "6706f3e9cabf2d78585e3bde1c458d51",
-      "title": "Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs - BBC Science Focus Magazine",
-      "title_ar": "Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs - BBC Science Focus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5",
-      "source": "BBC Science Focus Magazine",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957816+00:00"
+      "collected": "2026-12-30T22:54:17.362341+00:00"
     },
     {
       "id": "1f6dabc3cb9f09dcc940b288f4769687",
@@ -1270,7 +1350,17 @@
       "source": "Science News",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.957773+00:00"
+      "collected": "2026-12-30T22:54:17.362332+00:00"
+    },
+    {
+      "id": "9c532e4c80da90cb43434592ed53d4fb",
+      "title": "The Trump Administration doesn't have a science policy; it has four - Ars Technica",
+      "title_ar": "The Trump Administration doesn't have a science policy; it has four - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUNMaDhMclVaMHJLd0poMmJRWGxkalFoamdHbi11UVQtbmRoeUtHcDFheXVFT3RSN3RlTWpPMXU3UExGY2VFTFZ3Vm5BNk9DU3FRRWI5Z2xHYWhwQUc0SFdVMFdGR1VhYVUyclZpekVrdjUtMjRVQk53aVJtM1pUVmtOQnM5VHlybE5LU1dZMEFnZFJrZ1MtMHNvOV9vZXN5ajVDZlpWUmxFdw?oc=5",
+      "source": "Ars Technica",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:17.362308+00:00"
     },
     {
       "id": "ab5abdf7d47dabf780592bf4de0bbeab",
@@ -1280,17 +1370,27 @@
       "source": "البيان",
       "category": "تقنية",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411610+00:00"
+      "collected": "2026-12-30T22:54:16.677113+00:00"
     },
     {
-      "id": "71bfa81554c5422b91d30d98b6085b5e",
-      "title": "E-Learning at the University of Science and Technology: Employing Modern Systems and Applications | University of Science and Technology - جامعة العلوم والتكنولوجيا في اليمن",
-      "title_ar": "E-Learning at the University of Science and Technology: Employing Modern Systems and Applications | University of Science and Technology - جامعة العلوم والتكنولوجيا في اليمن",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzVsRlZMOVQ5TG5hRUF4djJHNUlZQi1LQ2pWZTlEbHhWQTNuM21kSXJuUUc3OUhOSGNEN0tyNm5PRUpMaHI5QndGSVBIS24zTV9hR0hDM2lEZWRJUFFnRktXaE9ONnVEOEQ0UmpFOC1KWC1WTmxvOS1XRmZScVJpZERYOTBabTJfOTFnM2lMQVo5OS1TY0Vna2FRcmlwTWVST21NZjlDOGNTODFuS1N1eVctc3ZnSEJpYmRuOXB2OA?oc=5",
-      "source": "جامعة العلوم والتكنولوجيا في اليمن",
+      "id": "88da2846a7d35b1383552da152db63fc",
+      "title": "Saudi Students Showcase Research Projects to Sponsors and Media at ISEF 2026 - وكالة الأنباء السعودية",
+      "title_ar": "Saudi Students Showcase Research Projects to Sponsors and Media at ISEF 2026 - وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2ZmJSSmJmQjc4Qnlxb3R6NmFaaGJmS3JLaWFPODlpeTJ0M2VRalFyX1U5NUhnSHhNTEluUFZteEFEdXN1dkpKZlJyMXNLTGozVFlBU3otU0FGWVRJUjU5OHFwc01SWTFsYUE?oc=5",
+      "source": "وكالة الأنباء السعودية",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:16.677103+00:00"
+    },
+    {
+      "id": "80762dc2c44f890576e32f190deaf880",
+      "title": "هل يتمتع مستخدمو اليد اليسرى بشخصية مختلفة؟ 7 نتائج علمية تكشف مفاجآت - العربية",
+      "title_ar": "هل يتمتع مستخدمو اليد اليسرى بشخصية مختلفة؟ 7 نتائج علمية تكشف مفاجآت - العربية",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNR1RNTUFfTXdRazdZLUs5Sml6VVU0TWtQUHRoUkhQUE5XckVXa3dHdWVrUWswRGpjNUVVT2w2Z0V4eTVoLVVFSFRWSGQ2Z2N0ZzBpMkt3OWhENk1lRF95VGhTcnVKdEFHUkpZTDlrUUFwR2s2eTVWTmFpUWNBdU9qd1E4YU5lNTBmdVhBaWtoYTJkeHd6eGRaQ21qWHRDMWc0Z2tYMzFEUXVjS205NHJXRWZid19vR1dxT0xDSzh5VUs2eWwydGVSSlVDaHpsTF85azNKcUE2RFZyY0RZejFjcVUxWUFtYmRTNHB3TjNrZ1RER2N2Z05jT0dGM3N0TXI4MGo1SThtNmFOd2M3Uk1tczBZRmZEMWZwV0swazFldlRvdjNqMEhqZU1MU1dVaVR4bFk0OTFzMnJiNnBaUXpmWXdnOUttTUo2M2JzUF9OM2g4WUZKTmZjM2JVMzdKS1pQTGRmZ2JFNl9hUHp6cm1LcXNOWdIB-AJBVV95cUxNUXBzM3NsZVBncHlVdGlzWmJXVUotX0ZSVXNEUFNOX1loQWMySkJHQ3FrMTdYbzNGdzlLOUQxNVcyVm92cm9ZeVR0emJSekpVSFlpR24xcnQ4bjlIeDQycmVYMGMxQ0ZjZXd3dW5WRGlEMDBPWkpWWHpWNEJadlR3Z2RJaTlsOWV2b2N2aC0ySHdxOWZ3cklsRHZMdVRRNzBnWFNEMzR4bVZvWDdTQnlfcmxuLVNKVEpJWTVGRkpRX2tMaURPdE9NSE1yUFpCOXBZajU4S1Q1MG1SMGRhZ1FCSExDNTFjUG1aMDZKak9TSm5YY0tKbWViU25yZFEwZEZvUXhtb19kcF9uSU5FSkI2S2Z0Q3hvY2JpbDNHcDhESlJMSHZvWWJPTVkyNXFycTcweTR1emdzRVdXMmJZUVRHX0p0RG1TSmxUVWxieURtb2tBdUdPc2FVazZTVHBRUVhnSlZmSUFNalQyd2Y1Z3dhVlpjQ2p3clF2?oc=5",
+      "source": "العربية",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411598+00:00"
+      "collected": "2026-12-30T22:54:16.677087+00:00"
     },
     {
       "id": "92bca9175ab53af99442a80d760c49a3",
@@ -1300,27 +1400,17 @@
       "source": "Investing.com",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411579+00:00"
+      "collected": "2026-12-30T22:54:16.677077+00:00"
     },
     {
-      "id": "3cbd3723567d6355eee5fad9fcd4bb80",
-      "title": "نظرة الكوبرا ومواجهة الأسد.. شباب عرب يصورون حياة برية لم ترها العيون - الجزيرة نت",
-      "title_ar": "نظرة الكوبرا ومواجهة الأسد.. شباب عرب يصورون حياة برية لم ترها العيون - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPRXNnTlYyUU9SUFA1Nkc1Z0I2dDRPR0hiUlZYU2Jlcm5fNjVYeVJxWDhzQnQ5bG1kal9LMFc2WmNQdnQ4SkRvRUwxRTFjMkRMbFFKNHQwcXV5QjNZaExUVE1ZMlcyaUVTSEVadjlSSFhCY2ctTVBrREpxNHZodDU2SmFzbDA4ZXhYWUJSbEFLRFI1ZTJTREg0RGFyMkg4TVpweFNwQmQxcGpJaW1kTWU5SjRObWNQclVxV0NXei1kS2RvalBHa1VxWVJaMHB6aEJkeGJVMnFuQ3pUTlV6SzVEVGNrV1h1SHRlU3RwVkZyR0thaDhkVW5xaXQ4QXQzUk5HdjFBaFRIRjNWRHYtYUVCbkVjWnFiXzZLaXVETmRlYVY4X2FvV1ZocWZGX3BlbUZsWlR5bU9mck5VamdzSHhWQXhwMjdJeUh4SUkwT2hUcw?oc=5",
+      "id": "d2c91733c6227492ad78c0f53bf62b11",
+      "title": "أزمة تتجاوز الندرة.. الاحترار يهدد جودة البنّ الفاخر وقهوتك الصباحية - الجزيرة نت",
+      "title_ar": "أزمة تتجاوز الندرة.. الاحترار يهدد جودة البنّ الفاخر وقهوتك الصباحية - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxONVA3RHNpQlRZZHJPaVBWZzA5X05wLVBRck14a2t1blhDbVFoSC05bm1ObGZnM095bEVrWGNmTFM1QjZQOVFmTG4zTDN3NnB5cFV1QWR4Y0Q5RERlU3VBTW5WUGl4SmpUbmhiOFVYS21rS0owTkxtaG5MNkE2X245eU5ja0Y4WmZvM3E5R082cDJObGNaalVqTllHempKOGZYby1mRzhfVEFjb01pYWM4amVWbk5WRmVNelIwOHNaalFQWTNlREJ2UTJtaFRpaUJqVWxKUjBFTVVtcXMxdGlEN29mT3ZDZWRnN2VGQjkyUU0yaW5xc2daQlFtaDhpb2VGbmhzUTlsdDBid3otSDBoYTV4Q2RXY3VyV3Z1eUJXaFlPNnlhUEYtOXNVdUM1YnFURWJpdnhlVDR5cHFyT0JLNGNsZDFXVmxudlBxYUIyY3BHSmFTN3B3emRBR1Z0Qjg?oc=5",
       "source": "الجزيرة نت",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411567+00:00"
-    },
-    {
-      "id": "68d05ef2fc0f6ff5a1fbfca9c93db878",
-      "title": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض - Arageek",
-      "title_ar": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض - Arageek",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQlA3OFRiQ2wwV01GZ2hCbUZRMGZfYzhGdWRaMGJudkZFa1BPUm9pOGFNV3ZZQ3FSMHRxY3AyYUVxRHdMX19mUUVEdnEyZ3VUcVMxWnlYeVdjeWo0RWtHbE9pWm51eW9lSWMyRm5TV3pYcUtDQW10Ymt1RWZRQ0VhQlFXZTE4QzVqTnJ1d3h2Vm4yMTVRYXRSa0dUX0xmSDMtMHBRTTBCMzl4TGRxWTJGX0JwVGNxUHgydFhDY1NQWkhQcnNlUnR1akg0dk91U3BwOTZQdGZ1cURxSENmYm5XTGVrRnVaSEtPV0ZXUFlSMzBScWhsM0lNbEtieW9TMVV6a3F1eW5vRUNpbTF5bThacElScnB5Z1lxci1oY1RsTHRGWUpTdDFoVmxjTVhzYlVDYzlmNGpDZGc1Sk9tanpyQ0ItY0Fqdw?oc=5",
-      "source": "Arageek",
-      "category": "علوم",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411551+00:00"
+      "collected": "2026-12-30T22:54:16.677066+00:00"
     },
     {
       "id": "460cc8addcde354f8c8a5e9643744f0a",
@@ -1330,7 +1420,17 @@
       "source": "Euronews.com",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411537+00:00"
+      "collected": "2026-12-30T22:54:16.677053+00:00"
+    },
+    {
+      "id": "68d05ef2fc0f6ff5a1fbfca9c93db878",
+      "title": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض - Arageek",
+      "title_ar": "دراسة في Science: روبوتات الدردشة تتخلى عن النصيحة الطبية الآمنة حين يعترض المريض - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQlA3OFRiQ2wwV01GZ2hCbUZRMGZfYzhGdWRaMGJudkZFa1BPUm9pOGFNV3ZZQ3FSMHRxY3AyYUVxRHdMX19mUUVEdnEyZ3VUcVMxWnlYeVdjeWo0RWtHbE9pWm51eW9lSWMyRm5TV3pYcUtDQW10Ymt1RWZRQ0VhQlFXZTE4QzVqTnJ1d3h2Vm4yMTVRYXRSa0dUX0xmSDMtMHBRTTBCMzl4TGRxWTJGX0JwVGNxUHgydFhDY1NQWkhQcnNlUnR1akg0dk91U3BwOTZQdGZ1cURxSENmYm5XTGVrRnVaSEtPV0ZXUFlSMzBScWhsM0lNbEtieW9TMVV6a3F1eW5vRUNpbTF5bThacElScnB5Z1lxci1oY1RsTHRGWUpTdDFoVmxjTVhzYlVDYzlmNGpDZGc1Sk9tanpyQ0ItY0Fqdw?oc=5",
+      "source": "Arageek",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:16.677041+00:00"
     },
     {
       "id": "8cbff83063814b0e2fd2156e8e235231",
@@ -1340,37 +1440,7 @@
       "source": "اليوم السابع",
       "category": "علوم",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411522+00:00"
-    },
-    {
-      "id": "80762dc2c44f890576e32f190deaf880",
-      "title": "7 رؤى علمية رئيسية حول استخدام اليد اليسرى - العربية",
-      "title_ar": "7 رؤى علمية رئيسية حول استخدام اليد اليسرى - العربية",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNR1RNTUFfTXdRazdZLUs5Sml6VVU0TWtQUHRoUkhQUE5XckVXa3dHdWVrUWswRGpjNUVVT2w2Z0V4eTVoLVVFSFRWSGQ2Z2N0ZzBpMkt3OWhENk1lRF95VGhTcnVKdEFHUkpZTDlrUUFwR2s2eTVWTmFpUWNBdU9qd1E4YU5lNTBmdVhBaWtoYTJkeHd6eGRaQ21qWHRDMWc0Z2tYMzFEUXVjS205NHJXRWZid19vR1dxT0xDSzh5VUs2eWwydGVSSlVDaHpsTF85azNKcUE2RFZyY0RZejFjcVUxWUFtYmRTNHB3TjNrZ1RER2N2Z05jT0dGM3N0TXI4MGo1SThtNmFOd2M3Uk1tczBZRmZEMWZwV0swazFldlRvdjNqMEhqZU1MU1dVaVR4bFk0OTFzMnJiNnBaUXpmWXdnOUttTUo2M2JzUF9OM2g4WUZKTmZjM2JVMzdKS1pQTGRmZ2JFNl9hUHp6cm1LcXNOWdIB-AJBVV95cUxNUXBzM3NsZVBncHlVdGlzWmJXVUotX0ZSVXNEUFNOX1loQWMySkJHQ3FrMTdYbzNGdzlLOUQxNVcyVm92cm9ZeVR0emJSekpVSFlpR24xcnQ4bjlIeDQycmVYMGMxQ0ZjZXd3dW5WRGlEMDBPWkpWWHpWNEJadlR3Z2RJaTlsOWV2b2N2aC0ySHdxOWZ3cklsRHZMdVRRNzBnWFNEMzR4bVZvWDdTQnlfcmxuLVNKVEpJWTVGRkpRX2tMaURPdE9NSE1yUFpCOXBZajU4S1Q1MG1SMGRhZ1FCSExDNTFjUG1aMDZKak9TSm5YY0tKbWViU25yZFEwZEZvUXhtb19kcF9uSU5FSkI2S2Z0Q3hvY2JpbDNHcDhESlJMSHZvWWJPTVkyNXFycTcweTR1emdzRVdXMmJZUVRHX0p0RG1TSmxUVWxieURtb2tBdUdPc2FVazZTVHBRUVhnSlZmSUFNalQyd2Y1Z3dhVlpjQ2p3clF2?oc=5",
-      "source": "العربية",
-      "category": "سياسة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:07.411495+00:00"
-    },
-    {
-      "id": "aa1f0215615b8a27449e33af49bc88c7",
-      "title": "Hunspach élu village préféré des Français en 2020 - Head Topics",
-      "title_ar": "Hunspach élu village préféré des Français en 2020 - Head Topics",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0swRXlXbE90RFRGcHlWZHA4dC1DWWhQX0gzcEcyaVBoemFyaWhwV2k3S0R1MGk4a0hCOWt4OGM2ajBsczloYTBoTGNTV3UwRlVsMlprb0Jma3RnN1hhMjlabGduaXRweEE2cEN6djE4SURwS055aXBQb3JwSENVdmJvRS1Ld080YWlCMXNaeVpGWjQ?oc=5",
-      "source": "Head Topics",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:06.808525+00:00"
-    },
-    {
-      "id": "63063022fc08ee40f7faa19ea336d4cd",
-      "title": "Mali: diaspora contributes an estimated $1.63 billion a year to the economy, government says - Africa News Agency",
-      "title_ar": "Mali: diaspora contributes an estimated $1.63 billion a year to the economy, government says - Africa News Agency",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFMxOW1vTVJjb2RneDJpdHVZcXVDWXBoLUpuN3ZEVXI2dFo5YmlDOVBxcDdMQkpkTE5JY3Z2aGJPSlpzMmpVdTVjWlhRaEpEc3VWbDFtQlEwVTBOemdJNzk3NFhaMlBqZm9fOXZTVkJJNVZ6cDFoeFUyYTJGYmYySnhWbEVBOXpJOFRfMDBSWE90WGk4eXltOGNFQjFUWWVkOXVPS2h1V3JWNnNOejJ3bnV4aExVRHREaEQyel9n?oc=5",
-      "source": "Africa News Agency",
-      "category": "سياسة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:06.808503+00:00"
+      "collected": "2026-12-30T22:54:16.677014+00:00"
     },
     {
       "id": "ececdfb849636fddfe23155872ecb1b0",
@@ -1380,157 +1450,157 @@
       "source": "jds.fr",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:06.808470+00:00"
+      "collected": "2026-12-30T22:54:16.143852+00:00"
+    },
+    {
+      "id": "3e29ae4f13df04bc3d76bd91d154e33f",
+      "title": "Lions Clubs rochelais : deux moniteurs multiparamétriques pour la Protection civile 17 - Head Topics",
+      "title_ar": "Lions Clubs rochelais : deux moniteurs multiparamétriques pour la Protection civile 17 - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWxLNlBBMG42emYxUDZ0RjY5RjhGeExmSnpSMjA2VWk1WFlnN0VlOHRRbjE1eWJUWm5NN3dsOHhySHMtaURERzdrbE5fekc5MXYzb3F1cHhwY3o3Y3ZjRExnSVRlSUNKbF9qSUFLU3lObXBESmViaWkwU1dlYnVjaV9VeTJzbjFOUmJHRl9XYm00TmV5ajdOMzRzVQ?oc=5",
+      "source": "Head Topics",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:16.143840+00:00"
+    },
+    {
+      "id": "63063022fc08ee40f7faa19ea336d4cd",
+      "title": "Mali: diaspora contributes an estimated $1.63 billion a year to the economy, government says - Africa News Agency",
+      "title_ar": "مالي: المغتربون يساهمون بما يقدر بـ 1.63 مليار دولار سنوياً في الاقتصاد – وكالة أنباء أفريقيا",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFMxOW1vTVJjb2RneDJpdHVZcXVDWXBoLUpuN3ZEVXI2dFo5YmlDOVBxcDdMQkpkTE5JY3Z2aGJPSlpzMmpVdTVjWlhRaEpEc3VWbDFtQlEwVTBOemdJNzk3NFhaMlBqZm9fOXZTVkJJNVZ6cDFoeFUyYTJGYmYySnhWbEVBOXpJOFRfMDBSWE90WGk4eXltOGNFQjFUWWVkOXVPS2h1V3JWNnNOejJ3bnV4aExVRHREaEQyel9n?oc=5",
+      "source": "Africa News Agency",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:16.143803+00:00"
     },
     {
       "id": "77025fd643bd5b948ed29b8858fb4e37",
       "title": "Greater confidence in the economy – but jobs remain scarce - deutschland.de",
-      "title_ar": "Greater confidence in the economy – but jobs remain scarce - deutschland.de",
+      "title_ar": "ثقة أكبر في الاقتصاد - لكن الوظائف لا تزال نادرة - deutschland.de",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblNjV3dhZk1pbzc3UTZ3NzRsYXFXR3Y3Z1g0WlJ4eUVMTXpFclREbHB6OV90WjFsMmMwWUtlMzBMSThqRlZhNThmTmt2Si04S1RJMzRIbXNFdEo0bzR5WVk4VnhLcjNIbVRlbnREQXJKM044MTJWeXdfRjNkb3dUYk8xeE0yZE85TWVpSnF1UXd4UlpRY1QtMQ?oc=5",
       "source": "deutschland.de",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:06.541506+00:00"
+      "collected": "2026-12-30T22:54:15.961823+00:00"
     },
     {
-      "id": "4228e13b057864d56e3ea7a6f1f61428",
-      "title": "WisdomTree New Economy Real Estate Fund declares quarterly distribution of $0.2183 - TradingView",
-      "title_ar": "WisdomTree New Economy Real Estate Fund declares quarterly distribution of $0.2183 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2VoMzRPNi1iR3drQkZTbFRKbVRTUGxiQndKQURLczE2ZXlaZk9TNXhKUC1EcWdvX2hnc3BuR0VOQm1EZTFqVEJNeUJEUzM3NGtfd0p3el9GSHZNbHJCYkUtZVh0WDctdjE1dk0xXzVZSGN1SHcxNkI3cUJ5Z3UtY196Nkc3dV9lNmNvcFJpTnVqWVBXRG1RNk1MY09NdEUxNVBhUFZSNkNBOU9NMWZPc2k1SmZJZ09CQXhhWjVKem9vdG56SzJscHNKUVp1bHJEXzdXYldpU184SUU?oc=5",
+      "id": "86e996fe67d496bdfce64252efdea177",
+      "title": "Jim Bianco Flags 2 Risks That Could ‘Murder The Economy’ In 2027 — Higher Interest Rates Aren’t One - TradingView",
+      "title_ar": "جيم بيانكو يشير إلى خطرين يمكن أن \"يقتلا الاقتصاد\" في عام 2027 - أسعار الفائدة المرتفعة ليست إحداهما - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTG1wQk1PSWVyVm9XUm1GTmpGZjZsVDRnNGFuMV9oVFAtY0lTY1FpUTcwam5sMG5CLWZXcFRDSkJNazFtVVpTUG1UaTctQ3IzX2tLeGhWaHZWVmQyX0YwelEyNE4tX0hUSzNXOV9rYzFLY3VnWXI5N1JaZ0c2RWNreXExcnRnY3NxNXZFOHpoYmpuWTBuamhRNUxVeUQyQ3l3a0xUblVuOG5XbUFBcHpOVUktbGQtQ2FDWWRyX0VpbG9JQk5XQWk3RW5acVN3Y0lvU211RkljSTQ3YXY4NFM2bmZUV2txZEtv?oc=5",
       "source": "TradingView",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:06.253176+00:00"
+      "collected": "2026-12-30T22:54:15.878501+00:00"
     },
     {
       "id": "c37637794969b1472ad46722b3399bcc",
       "title": "Economie circulaire : la Commission européenne présente sa proposition d'acte législatif sur l'économie circulaire (\"Circular Economy Act - Cabinet Gossement AVOCATS",
-      "title_ar": "Economie circulaire : la Commission européenne présente sa proposition d'acte législatif sur l'économie circulaire (\"Circular Economy Act - Cabinet Gossement AVOCATS",
+      "title_ar": "الاقتصاد الدائري: تقدم المفوضية الأوروبية اقتراحها لقانون تشريعي بشأن الاقتصاد الدائري (\"قانون الاقتصاد الدائري - مجلس الوزراء Gossé AVOCATS\"",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0Q1SVlFN1Q2NXhIUWY3aVN5eGVEbDgyOHBNajFRbTg5QXEzNldVS3JLTmMtTGZoWmVvay00V0FfRVg1a0VTNUxCdE1GZ0YweWQ1U29aaHJMaTZYRlBoTWVQQTktNmRXS3k2LWhJUlpyYlpRX1J5MFdvWVZpRy05VEtrRFRDSlp4V01LejFxY0l1MGthSDExM3pZSTFqSE9QSWhveXhGOTlwTzBTdi1yNkdUdF9FR09fVjF6SDAzUG9OQQ?oc=5",
       "source": "Cabinet Gossement AVOCATS",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:05.848409+00:00"
+      "collected": "2026-12-30T22:54:15.057359+00:00"
     },
     {
       "id": "4b0d3e83e26ad9ee8df9df490e19a066",
       "title": "7 Creator Economy Trends to Look Out for in 2027 - IMDb",
-      "title_ar": "7 Creator Economy Trends to Look Out for in 2027 - IMDb",
+      "title_ar": "7 اتجاهات في اقتصاد منشئي المحتوى يجب الانتباه إليها في عام 2027 - IMDb",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15QVkzN3M5QUVvNzhoV1VTLWVmemNoaEd5b0N2RkhFNno1bUVLSEllQkZLZ2xrNXptUjdRZTBzUTFudU8tVHh0NVRoaXN3ZElfbTJBXzlGMEt0cHJ2ZnpmMFVmM2s2SVI2Q1E?oc=5",
       "source": "IMDb",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:05.374985+00:00"
+      "collected": "2026-12-30T22:54:14.876861+00:00"
     },
     {
       "id": "854372ea5995ca13f5075d68ac2d8091",
       "title": "Austrian Airlines reporte le lancement de sa nouvelle classe « Premium Economy » : problèmes de certification sur les Boeing 787 - The Flight Club",
-      "title_ar": "Austrian Airlines reporte le lancement de sa nouvelle classe « Premium Economy » : problèmes de certification sur les Boeing 787 - The Flight Club",
+      "title_ar": "الخطوط الجوية النمساوية تؤجل إطلاق درجتها الجديدة \"الاقتصادية المتميزة\": مشاكل في اعتماد طائرات بوينج 787 - The Flight Club",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQk9MNDVXYlBSMUIxRm5VY2dncTlOMTBpTy0tUXVTQjlYbERaOTBPQXhxUWx5aUpjZVc4WU1CcEJzZ1RKU3NqdlBUaW5welEwSmg5c3dHNWJNOUtlcE14eHZ3Q3NGUEFyeENiZFh1Qi1maFlYdWtnSUlqaVpoSEcwRnBzQUp5amRJQnprZE1kcDFxQkxlMGcxZDRlczhHRktJcFlocDUtRVptV1hZMHk2dzRwV1dXNnlZT0hsUXFtamR1dGlKQU0xcURoaEJYNXBl?oc=5",
       "source": "The Flight Club",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:05.008692+00:00"
-    },
-    {
-      "id": "c3b68ae57213c49b72d381364a776d92",
-      "title": "Vermont craft alcohol businesses hit by nationwide economic uncertainty - VTDigger",
-      "title_ar": "Vermont craft alcohol businesses hit by nationwide economic uncertainty - VTDigger",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjcxS0VWRk1WTGJKb2JIS0hXYnExajVhTW84LVlxSXFZLXkxZW5fM3lKM0h6eFcyMEdacS1PeWpHUlJSWll3WjNXUmdweXR3UXM2ODRxZW9qT1VRN2FNcTFKZ2dDZnFaNnZOblV2X0tYU2d1X1BabEFKcHJfaFhTVVVZeEtkbUEweDZPc1lMZXZNYy13clZ5NVRtc0lpVEprbjl2OF9IUQ?oc=5",
-      "source": "VTDigger",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:04.171787+00:00"
-    },
-    {
-      "id": "af6eee4f8b8c74e9c89ec9b82989f316",
-      "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-      "title_ar": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:03.851502+00:00"
-    },
-    {
-      "id": "e76c08cf210ed2ce68bf0b10a6826ce8",
-      "title": "An 'especially prescient' analysis of the global economy - Yahoo Finance",
-      "title_ar": "An 'especially prescient' analysis of the global economy - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLS12bE5Zdmt3eHdSVVBFeFVBbUdfY2RvQlBwZGFtWk80OTBLeHpNbWc3MXNWWEtnY2pSOUFkRXRiTkJ6QzROMWYwbzBTUUdxSlFWU3B1eTFpUmJQTjhkanViZGpSaHhSRzFDRWRtU3NaQ3l5aDlxZGVSenFIWlFCTUFHWHNtemI1ZFZyUzJoMkE2elpSMVhneThaVEVMd190N2o3aA?oc=5",
-      "source": "Yahoo Finance",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:03.549281+00:00"
-    },
-    {
-      "id": "7e74d88aff0ac6d7fa7bb4692ea40c25",
-      "title": "A look back at the economy of 2026 - WBUR",
-      "title_ar": "A look back at the economy of 2026 - WBUR",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZVc1YlJKM2owUTQ1RTFZQkJUd04xRFdOZHY0eUswb0dxWkR0dlkyYUNfbnVHbnV3ck1wU3Y0RE1vejJuRmRHZDE3b3hEOUVVYlhRbm9ISjlWYno5b3V2a1J3SmhqRjNNZ09Ja0N3?oc=5",
-      "source": "WBUR",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:03.134073+00:00"
-    },
-    {
-      "id": "1466945a71ce465b67bc952f5a7edbcf",
-      "title": "U.S. Oil Blockade Has Crippled Cuba’s Economy - WSJ",
-      "title_ar": "U.S. Oil Blockade Has Crippled Cuba’s Economy - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlJlVzVXTnNkVlU0aGppc2xNRXdiZjFRbE1xRnlPcTk2US1wdGlSdEdWalJPYndLbnRjMXVsQzZXYVItVW5KNHYteEV5VXctZlJDMUpGNV92VXhSM0RwZ1FUdHI3bXc2MXpWWnMzZFFRc2xWcXNBZE16d2F2Z2VhMG85cEMyUlc2cVRjZGt5dnN4cThzbW9vbFJsRGptb3N5R3pQeDRTSlBzNEt2Sm5LQmFfXzBRekN1ZHNSWmNGd2VmWHdsRmt3bFFiMV8?oc=5",
-      "source": "WSJ",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:02.722864+00:00"
-    },
-    {
-      "id": "9fd777fe0528758c7ac73c1203717b58",
-      "title": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US - Financial Times",
-      "title_ar": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODFhazFQbC0zQmNHQ3EwYTlWTDN2MzNrWTlLN0o1TjEtaWJXT3M3ZjBjMjdCY3RsSVE5UzVESmtLY2VXN0p0MERySV9rS1BaVmtCbl9kSlZiM1l5UzRVSllTZjhwM0Y2ZUZwUWpnLUFvMmlydnpFOWFuenF2T1R4N1UyZWg?oc=5",
-      "source": "Financial Times",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:02.504686+00:00"
+      "collected": "2026-12-30T22:54:14.579424+00:00"
     },
     {
       "id": "691a566819f5468b2ca204a2617f4d7c",
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts - The New York Times",
-      "title_ar": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts - The New York Times",
+      "title_ar": "الهجوم الأمريكي على كوبا يأتي بعد عام من الأزمة الاقتصادية وانقطاع التيار الكهربائي - نيويورك تايمز",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09HNk5CczdrcmI5VFNNeldoa2xSazR6VWs1M2ZiaE1GRmtudzV5bmNRdjVyU0c4S1JIZkFIdXlyczN6bUhjbHNXZ3NacEtpRWs0X1RkSEhGbk1sVllwb2hUT1lOZ2wwaVUzSXJNOEtwR0k4WjhXTmdyU2hma1pWNVZHRnZMWmplWjNpVEt1bExSUXNX?oc=5",
+      "source": "The New York Times",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:12.594705+00:00"
+    },
+    {
+      "id": "351dcd5f3c522438bcaec40508dc428c",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+      "title_ar": "مسؤولو الاحتياطي الفيدرالي يقولون إن التقدم في ترويض التضخم \"توقف\" - نيويورك تايمز",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
       "source": "The New York Times",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:02.167219+00:00"
+      "collected": "2026-12-30T22:54:12.512612+00:00"
+    },
+    {
+      "id": "808cba6182a405dcaecb39b0792e4e9d",
+      "title": "What 5 key indicators reveal about the US economy heading into 2027 - The Hill",
+      "title_ar": "ما تكشفه المؤشرات الخمسة الرئيسية حول الاقتصاد الأمريكي مع اقتراب عام 2027 - التل",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZUIyS1M3ZEdWQ054RF84M09qbzh3V0RqY3Y4cHV4bnZ3R1F0c01TR3VWTDAwWlpSMExJT2haSDFMb0p3V2ZzTklZcENwNDA3eThiOFFZQVJXTnpsei03cE5fckQ1bV9rYTlwSjZxRjRCVjJTNEE?oc=5",
+      "source": "The Hill",
+      "category": "سياسة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:11.249552+00:00"
+    },
+    {
+      "id": "422e12e6f87090440a0d30cc98909a91",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Yahoo Finance",
+      "title_ar": "يُظهر محضر اجتماع بنك الاحتياطي الفيدرالي لشهر ديسمبر ميلًا قويًا لمزيد من رفع أسعار الفائدة وزيادة المخاوف من التضخم - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+      "source": "Yahoo Finance",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:10.090994+00:00"
+    },
+    {
+      "id": "995242d7364f49dfbd89c7fa81a6e046",
+      "title": "Experts on fixing the Massachusetts economy: A new population goal? - The Boston Globe",
+      "title_ar": "خبراء في إصلاح اقتصاد ماساتشوستس: هدف سكاني جديد؟ - بوسطن غلوب",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTVKdERrZi1xcW9vN2tKVWFjM19vZlJsVW1YazVlNjhERWpyc3J4R25uUUJvUTNQY3JVZ0dFN25qR3hGbFRTTjVYTmgwMEJHVnRiZ0MtckQ2Q3RPdlBhZFBaYklvcFR3eUdLeDA4bzF4NHg5RkNwUUtDRGtCTlJrN282ZHcyc3E2Wm1rWUVMMjJHZHJYdFc0UUFhN3NMTWUyVGoxX3Fab0dvMW5mNDRjbzR1TF9IVXBUUzJMdA?oc=5",
+      "source": "The Boston Globe",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:08.861919+00:00"
+    },
+    {
+      "id": "28661b4b75c7134f09958f3dbba85f82",
+      "title": "Fed officials worry cyberattacks could hurt the U.S. economy - The Washington Post",
+      "title_ar": "مسؤولو الاحتياطي الفيدرالي يشعرون بالقلق من أن الهجمات الإلكترونية قد تضر بالاقتصاد الأمريكي - واشنطن بوست",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEQ4bDJUOThuOW9lSHZaOFFlaDhuSnhWLUhQUHJRZDZYNXhYNmEyM1pDNTJQREhERlJFXzN0WFA1MXVOQWlpLTFkQzNlcGdXUlhaNk82Mk94d0lGd3dMNW9aN2t0N2trbkIzQW03cnNJQkxWYnY4NXc1TjJJRkY3dEtCZy1faTZkNV9YWGIxTDNJMnFPTkxHM3NUVVQ4RU41TjczUTVvNDlFdw?oc=5",
+      "source": "The Washington Post",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:07.513508+00:00"
+    },
+    {
+      "id": "45a38a54baa4764162cd1c60c1a22e92",
+      "title": "A New Kind of AI Could Change the Economy in 2027. Most Businesses Aren't Ready for What Comes Next - Inc.com",
+      "title_ar": "نوع جديد من الذكاء الاصطناعي قد يغير الاقتصاد في عام 2027. معظم الشركات ليست مستعدة لما سيأتي بعد ذلك - Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWE5Kd25nM2p5UDV1WlF0eHJiR1dBV0E5VTJPUUUzRWctR1BHcEZqak1GUmhiNlQ3SDcyQ25lOE1WTXM0NFpWTV8wSU1DWEpRRi1RbmtYMmhlVlRhRG41TGNjQ1VjbWhyQU5kWGp5RDFkc0x2QUp3NWxGOXZVM0xhMVBOTFlBTUFoMlZueV91cElnTlhISTJzdWZIMEhmMU8xTkkwZGllOXFvRUpzUGRRSW01WGdvN2pBSGlnUVhKcWJIeEE0NUhPYV9KaUl3MzdYaEpZNEF3?oc=5",
+      "source": "Inc.com",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:06.202447+00:00"
     },
     {
       "id": "4bf19c19cb1267fb321bf1943e6c918b",
       "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian",
-      "title_ar": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian",
+      "title_ar": "نمو الذكاء الاصطناعي وارتفاع أسعار الفائدة والمزيد: خمسة رسوم بيانية تدعم اقتصاد المملكة المتحدة في عام 2027",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblAwSXVWTGMtV1hadUNla3FVN1VFSlpSUGNyXzg5QzFUMzlpSEY0ZHBnbjlrMVlsTFNucjROUFRMOG5URUVTUTNtNGsyN3AtUUxsRU50eHB2Y3dMOW1OMTdYVkQwdHY2alZfRjhacTJmQWE3NlhJalpmZmxPRlhXTjZRY25wNUQ2ZjZaOUk5WDI0a283cEE?oc=5",
       "source": "The Guardian",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.946453+00:00"
-    },
-    {
-      "id": "afe1aba2151977cd571bc75c13e27202",
-      "title": "وزير الاقتصاد الإندونيسي: لا نعيد تصدير رقائق «إنفيديا» - صحيفة الخليج",
-      "title_ar": "وزير الاقتصاد الإندونيسي: لا نعيد تصدير رقائق «إنفيديا» - صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxPWHJMYUZaQ09hRDBoeFZGODU0bVNPZXA4YUYwcjVJMjJFWGVETmVjYi05bzA1dDRxRUIzWmtCQkZTTTNEQU5ieVdFVlgyeWZnLUZURmRyMlVMZHlHLTZabkZVaTg1dVlCa05pU21kOGt5TURzcFBKYnh4ZUpZdk5pb2V6YXZtem5URDMwOUNaMkFCeUpiSnNUcjFNRGRvc2lxLUtaV3lmaGt5eGRQVnNiN2ZSTDZHVFlhZzZ4cC05d0REdXdlUjUxY2tDVVB2Tzl3TlB4Q0s0LUFwb0Q5YlNjOVdyaXgxT0hxZU1nSEtVa3lFekphRFdzTjhKQllaT25IUktCRkduZEZ3XzBJWG1aNFZ2SDdFMDlIaURobVBRT2h0eGdBeUk2SlhZZXlRUldsM3BIOUJSVWVpOE4wNGNXdEE1MlZZVm93eEF6N1FQSXdWVGlrZUQxVjhlN3pJS0VfX3ZjSVRBU1J6SUxkLXJyRnJoWWRWWjN4ckdyZHUzRjBaY216VGxNNGhDSTJiZWQ0ZUg2ekFKWmp3bm91SlF1OWpSQjQyUFhQZ09XSW4xeHVjd0NXMWg1MHU3eUk3M1JGdDgyaEpTZEJ1b28yNTlzeGplWHhVOTF1ZldMLV95a0R3VF9SVDBfV0prRGJFR0hQLUFPU3JxZk51bjJRcWIzZXFmV0ViUERmRnNrYTZnRUtEQTltZWJfSTgyVWc1YUFZdzlKLUs1eTd4Yk5lUjhhTm9DSnZZSHkyMFQtQm9pUkp5R0RGd0czZ2plTjJyVXZIckJqUEg2T202TTZSNWxITGpBR2Z6REFQZ3dlUkRGV0ozR2RpT2NhQlp0SQ?oc=5",
-      "source": "صحيفة الخليج",
-      "category": "سياسة",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201330+00:00"
-    },
-    {
-      "id": "e8529f19da10c83d159edb126d6bf2bd",
-      "title": "انكماش اقتصاد لبنان يقترب من 10 بالمئة - أريبيان بزنس",
-      "title_ar": "انكماش اقتصاد لبنان يقترب من 10 بالمئة - أريبيان بزنس",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPd2czSzZPc1VoZVVsVFQzSURPMGQtcXQ4UEpzdnJSSi00cUJMMGE1c2UycGpicEY2V3duVDBGYmNHVUNCMVYxLUNPMlRqYjFOek4zcXNCVXMySUQtMGU4aWJEa3cyZjFYbFM4NFFNckJrZVFyNkVjMFhVOHV5NTE1cXprR2s0VUJDZGEzc0VJTzNYUUV6RWxEWU5PcGZfb2VRdHhfR2U1QXVtTXFkRC14b0E3c2Fud1hfMTI3dmxIUGN3TS1HaWhWckw2MUtYS2FFQ0RnRTNiWDBiRnBNUmNKUzg0cXdWTU9KSkFoZU5oTUdSdzRkXzByTDZKVVVHRENzZkF5Q3pNZjg3V0dma0RZejlPdk9DdXlIUkpYd0piRXdudjhiSjZVSmVHODVxUmdUdUNzUldaeHU2cVc4Y1dvdXFudGhKcWJmUmhJbWEtbEI?oc=5",
-      "source": "أريبيان بزنس",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201319+00:00"
+      "collected": "2026-12-30T22:54:05.581238+00:00"
     },
     {
       "id": "1504cf904ed91d7aa5c4b1448eb3ca91",
@@ -1540,17 +1610,7 @@
       "source": "annahar.com",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201310+00:00"
-    },
-    {
-      "id": "f3b75961d07787ae4782a39c39112a44",
-      "title": "عام 2026م ومتانة الاقتصاد السعودي - رسيني الرسيني - جريدة الجزيرة",
-      "title_ar": "عام 2026م ومتانة الاقتصاد السعودي - رسيني الرسيني - جريدة الجزيرة",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WWNhY0RLU21acS1ySmNTYkxSbUMwcUdUUV80X2JSU2FSRHpFRlgzcDJrQndsU3lROTlaSWVWVHl5Ymdra1RMSWpmUWVmSDFJbHJNVXBEWWMxbS0t?oc=5",
-      "source": "جريدة الجزيرة",
-      "category": "اقتصاد",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201300+00:00"
+      "collected": "2026-12-30T22:54:03.773325+00:00"
     },
     {
       "id": "a28d71d26be6590cb50598d4def3e4fa",
@@ -1560,17 +1620,27 @@
       "source": "Investing.com",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201290+00:00"
+      "collected": "2026-12-30T22:54:03.773316+00:00"
     },
     {
-      "id": "f52a8cabe5afbf2a3da06e199582964c",
-      "title": "‎الوقاية الصحية تفتح آفاقاً استثمارية جديدة وتسهم برسم ملامح الاقتصاد العالمي - الشرق الأوسط",
-      "title_ar": "‎الوقاية الصحية تفتح آفاقاً استثمارية جديدة وتسهم برسم ملامح الاقتصاد العالمي - الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxNdkJnbVhhWHRZdjN1Z2lxNmtONVRGcTVXeXh0Ry1MRUFSUG9Sd1FkMlhXUWtTMmZsZ2FYLU5xalBmOXloeDRtRDlVejRFN3c4eERZLXktWms3eGpfaktTVHg5VG94X1FmMHBLRGpZTE81WFdzUzltWFpMMlVPZTkwWmJOWnl3ZkYzOHJxclFsNHhoTVNRQzNmS01LU3RLdDFIaVRHZklnMHY5VnRtSzdnUGhjNW4tcTFxMGtOWVp6YUxoRW5kXzFnQlk0NHkyU0ZOSjByNnp5aFlZWDBJX1hYaTFDVDlYaDd1UUNlY0pWdk1KMTVDcGhYeGxzTmZBUDhaODJ6UmVJajVwcWxtWlRmNnRsRF9qSnVoZlg3Tmk0Vy16dk5aNlVqUE02X1o5RTduSmVuaXJjY01ZNWJ3elpwRlIwN2ZIdnI4S2NtTmdyLUEtUzFCVkVfVEdYRE1UMHdrX2tyTUI2eGRfckdYTkF1MFpJNDZ0ZjRLc2F2MXVKUDI1RmNuTzFUa0dhaDFWcWVCSk9pdjEzWWFYWEdGYzVLY2xKN2FyUFktcjFNdlNWU1J2ODdwV21GekplSTIzc3lPM250MFk4MmtMUE5mX0wwNlVWMXlMcEhYR1UteGxSQWpuZjh2TUlMTWZjNjV1eXEyZTNDaXNsbDFQR2VpWXpIdmxSdUszaHRrQ2xtbWszcXFsbW8yOGRYTlN1eXNxamJFM3VYZ1E2Yl9rQVg5dXlHdzJnMXZ3enNVbWhwYjNURWJfOGRValpqRmFtYXdBd2tCWFJ2YlM2el9lc2ZCNFhJcHF2aUktT3FKZlBnSWNLeEI5cUJELUJ0RHFxeUlQWVRJeUhZQ01wSHpYVHRuX01rdzJUQnFGTlhrS2NUSHY2RmpVTGdXYWtMSFh4OA?oc=5",
+      "id": "f3b75961d07787ae4782a39c39112a44",
+      "title": "عام 2026م ومتانة الاقتصاد السعودي - رسيني الرسيني - جريدة الجزيرة",
+      "title_ar": "عام 2026م ومتانة الاقتصاد السعودي - رسيني الرسيني - جريدة الجزيرة",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WWNhY0RLU21acS1ySmNTYkxSbUMwcUdUUV80X2JSU2FSRHpFRlgzcDJrQndsU3lROTlaSWVWVHl5Ymdra1RMSWpmUWVmSDFJbHJNVXBEWWMxbS0t?oc=5",
+      "source": "جريدة الجزيرة",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:03.773307+00:00"
+    },
+    {
+      "id": "15a8dead33498cfc45097338eb41f80b",
+      "title": "بزشكيان: «نبض الاقتصاد العالمي» يمر عبر مضيق هرمز - الشرق الأوسط",
+      "title_ar": "بزشكيان: «نبض الاقتصاد العالمي» يمر عبر مضيق هرمز - الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQcFBvRTE0ZHJ1aEVkVmNrSzU4VGNLRnM4U1ZDeDBFRzF0UFNwZ1lLcW1pWGtnbGZjX1dQTndUdU5XSlZIeW5jMFN1SG5GREEzOVZtd2U2R3dCTEZ4ZEp4czdlVmhrX0dOZHQtQkVjY3hhbWd4UGtGdFR0ZEg1aVBTSmt3VGp2VWw4YXhFMU5Rc1VIYnA5VFhtWmNzOVFFWVAtS2l5YnVHMUowX1YtQy1lQUx1V1pGUmV3Z25fSTZ3RHZjblJfQlprc0dDRTl5QkI2ckZzTmQ1dkJ0bHdQU2dIRVl5NXRNVHE1V1E0dm5DT09DRzdFQVNqYzNSQmVId1FFdVY1LUFGak5KOE16ZE8zeXFFVms5Qkx5bEVDUUdyaGNOQi1CQXlMOGtYMlRqY25lZ2s2dGFGbnIybU1sRlBrVzYzRER2X3IyR2VBR01LYXp0STJWY1BOaWxIZE13WlRpNVhfUEJYcEJFRTRITEdIMWJYU2ttUzNlY25VUWx4SU90RDVJR0Ftek8tSWo3YUxTMTB1bFBLVkM5eERVRTdwc2ZpdmZtZGhmYUVPbFRZNjFTSEJFX0w2b3JjMGNlM0psU0R0OUxxRDhCS2JQYlFPdWxFQm93OGE0RlNpdg?oc=5",
       "source": "الشرق الأوسط",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201278+00:00"
+      "collected": "2026-12-30T22:54:03.773300+00:00"
     },
     {
       "id": "a9806f232927743b9b1168397719f873",
@@ -1580,7 +1650,27 @@
       "source": "Argaam",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201263+00:00"
+      "collected": "2026-12-30T22:54:03.773292+00:00"
+    },
+    {
+      "id": "b1104c7c5bbdf18d3baae98e29127d4d",
+      "title": "7 سنوات من الأزمات.. إلى أين يتجه الاقتصاد العالمي في العام 2027؟ - عكاظ",
+      "title_ar": "7 سنوات من الأزمات.. إلى أين يتجه الاقتصاد العالمي في العام 2027؟ - عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByZmU1bWJiQldIZzVvMXpkS1A4a3o1VU01ZEt4TXJwalZuTVJmaW9BNzFLR2lWeEk2LW13aEdhN3BrNFRVRWVSbnpYWnFyLUhVZUtuT19iZWdLNVp00gFUQVVfeXFMTVY1QTc3N1Y0MHh5UUJWZ1dFS3UycFo3UDlSQUxVYWpYMjVYekFzS0t2TF9nTXg4WHFUMXhaR0hmekwtNmc0SDZ6M2NiRlV5bmdSWmFE?oc=5",
+      "source": "عكاظ",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:03.773284+00:00"
+    },
+    {
+      "id": "a78b044fb7583971f7d16ce6a45e954d",
+      "title": "«موان» يكرّم 42 جهة دعمت الاقتصاد الدائري ضمن «يُديم» - صحيفة سبق الإلكترونية",
+      "title_ar": "«موان» يكرّم 42 جهة دعمت الاقتصاد الدائري ضمن «يُديم» - صحيفة سبق الإلكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yaVNZNGRCYVR3NUlmQ3NPQVAyMkNJRFM2aVphRWZBcmRwdlFZcDlOQzlfaDhuQmVfQ1FlZ3RkSUw2RERNV2VB?oc=5",
+      "source": "صحيفة سبق الإلكترونية",
+      "category": "اقتصاد",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:03.773274+00:00"
     },
     {
       "id": "67ce7e3e31b5418a2d39876000127b8e",
@@ -1590,167 +1680,167 @@
       "source": "العربية",
       "category": "اقتصاد",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:01.201239+00:00"
-    },
-    {
-      "id": "0c44943de5f31bc6edc2bcf2de78cdf8",
-      "title": "Frappes américaines sur La Havane : réactions internationales et voix dissidentes cubaines - Head Topics",
-      "title_ar": "Frappes américaines sur La Havane : réactions internationales et voix dissidentes cubaines - Head Topics",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmxBQzBXbGxYVWY0aTBSak9HMkk4QWFRR0hTZ2g3YUNvWlk1OWJTODdfVVE1a2Nwb2s1V2FnMnZMUUVUY2RlTzRTUS1WN2lXa1pJeXRxT2NNanZJNmJQWWtSUkVJN0ZEUHNnU0ZkOUx6Tmx0clR5aWdoMGVTNld1cmxZc2JWOHRTWVBr?oc=5",
-      "source": "Head Topics",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:00.717585+00:00"
-    },
-    {
-      "id": "2cc0f07f43f150faca2b0135107b9cc8",
-      "title": "Le Conseil constitutionnel tranche mercredi sur les budgets de 2027 - Head Topics",
-      "title_ar": "Le Conseil constitutionnel tranche mercredi sur les budgets de 2027 - Head Topics",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlJrel9YU3FhNFdtRU9QNUtRbzE4LXBmbmNhOTFRRXBobkRIaEk0WGpzNGJuX3Z5VmpscW9TWk9nNEJtUXNRVHJfcW1DZlh4OFp5cGRxSDZIQ1JObHlkRk5QQTZSV1pxUmROcjFBYUpfejZBaW93UUZ3MzF1Z3hGWXlpME9tZ0ZQQlhtdi1wMUF4d0JsYzA3Y1pqZkNTa0Jy?oc=5",
-      "source": "Head Topics",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:28:00.434704+00:00"
+      "collected": "2026-12-30T22:54:03.773249+00:00"
     },
     {
       "id": "b36c22d9cb9a744a2d8541206a94630b",
       "title": "Prisonniers et trêve en Ukraine : les échanges s'accélèrent sous pression - Head Topics",
-      "title_ar": "Prisonniers et trêve en Ukraine : les échanges s'accélèrent sous pression - Head Topics",
+      "title_ar": "السجناء والهدنة في أوكرانيا: تسارع عمليات التبادل تحت الضغط - موضوعات رئيسية",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1hqLTJrQmZrMGczaEZuNmM5OXNvZG1qbHdWc21Handwenp6MUtSQklNei1DUVRpSnE2OFFiYW5qZko1c0M3bl9xZjFLVHhrOGJfaktZand2U3Fqb1RTa1M5dmtLVDBMWDRzcm04bWhZdElacXdlRHk1VzYwSGFaUVJQU3h6STdhSWZUUk1TM2pHVzNPblJWWS13Vk1Cdw?oc=5",
       "source": "Head Topics",
-      "category": "عام",
+      "category": "سياسة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:28:00.014944+00:00"
+      "collected": "2026-12-30T22:54:03.258314+00:00"
     },
     {
       "id": "84f0a62354ffe02a3908393d5078f7eb",
       "title": "Gaël Perdriau remis en liberté sous contrôle judiciaire à Saint-Étienne - Head Topics",
-      "title_ar": "Gaël Perdriau remis en liberté sous contrôle judiciaire à Saint-Étienne - Head Topics",
+      "title_ar": "إطلاق سراح جايل بيردرياو تحت إشراف قضائي في سانت إتيان - موضوعات رئيسية",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlEySkRzMDJ5SUoxVkpRUk44R0VEVjA1TU1Kc1A0Wk9TN2xGU01PZExpRHNPdW50OUZqOXlVSUU3bnBrbVppbjFVbWFDdG9MT0NKUWdCYndSTXRsNHl6WXI3YlFVRTZfYWxCR2o1dWp0Qmp1d283dWV4QmVEanNGY2pLMm1OT2h5ZFVGTkVBLTNmRXN1eUpRbVpyZVJXUQ?oc=5",
       "source": "Head Topics",
-      "category": "عام",
+      "category": "سياسة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:59.692462+00:00"
-    },
-    {
-      "id": "4a27d930d98eb7cce163522b5d5ccd03",
-      "title": "Prestations gelées, coups de rabot... Les aberrations du budget de la Sécu 2027, ou comment on va trinquer - NVO",
-      "title_ar": "Prestations gelées, coups de rabot... Les aberrations du budget de la Sécu 2027, ou comment on va trinquer - NVO",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkFTNDRVZGhReTVYa3R3dE1aUXhUdDVwYTk5dkhUSHFhRlZrUUM1ajFvM3pyX2tZYWt3OHR6bkJlVGZhOGw4ZlloRjBaRGw5czhDeWp5NHhQZ1RLeG1kWHU1VE1uMmwzbF9GcDBiclpSRnlCbm5xSVJqUGI1TEgxUmNZaktJR1NaVjNYNUxOWGd3MFRudzhST0RSSmNCdFg5UVpMS3pMX1owWGF6cDBxZjlQYnNNVk5U?oc=5",
-      "source": "NVO",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:59.314670+00:00"
+      "collected": "2026-12-30T22:54:01.747009+00:00"
     },
     {
       "id": "9482e4ec7778453150ba110615fad5d8",
       "title": "Pedro Sánchez renvoie à Montauban rendre un hommage à Manuel Azaña - Head Topics",
-      "title_ar": "Pedro Sánchez renvoie à Montauban rendre un hommage à Manuel Azaña - Head Topics",
+      "title_ar": "يعود بيدرو سانشيز إلى مونتوبان لتكريم مانويل أثانيا - موضوعات رئيسية",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnJMMWp6RWNDdFZNSnNyTXZnVEhQMzMySUNIUDkxanFDTmVxSEpkNS1MdXJYdzU3TDk4M1kwOUR4dVJkTVQ4ZDlucEtxWkJxamlxT19HQ0ZWa0RzdjJmc3FWM0Y1NkxUQjI5NjgzV1ZGdlFoamtjZW1iZk9ubldlbFlBLWF5LW5MM0pkaXBsbDlFYTU3MkE1OA?oc=5",
       "source": "Head Topics",
+      "category": "سياسة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:54:00.206579+00:00"
+    },
+    {
+      "id": "4a27d930d98eb7cce163522b5d5ccd03",
+      "title": "Prestations gelées, coups de rabot... Les aberrations du budget de la Sécu 2027, ou comment on va trinquer - NVO",
+      "title_ar": "الفوائد المجمدة والتخطيط.. انحرافات موازنة الضمان الاجتماعي 2027 أو كيف سنشرب نخبها - NVO",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkFTNDRVZGhReTVYa3R3dE1aUXhUdDVwYTk5dkhUSHFhRlZrUUM1ajFvM3pyX2tZYWt3OHR6bkJlVGZhOGw4ZlloRjBaRGw5czhDeWp5NHhQZ1RLeG1kWHU1VE1uMmwzbF9GcDBiclpSRnlCbm5xSVJqUGI1TEgxUmNZaktJR1NaVjNYNUxOWGd3MFRudzhST0RSSmNCdFg5UVpMS3pMX1owWGF6cDBxZjlQYnNNVk5U?oc=5",
+      "source": "NVO",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:59.002571+00:00"
+      "collected": "2026-12-30T22:53:59.494982+00:00"
+    },
+    {
+      "id": "c27e4201ec3f1606f034d1b778e7d49a",
+      "title": "Le Conseil constitutionnel valide l'essentiel des budgets 2027 - Head Topics",
+      "title_ar": "المجلس الدستوري يصادق على معظم موازنات 2027 - المواضيع الرئيسية",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGJjRVhFbWJVNjBpV181bHdNWDZXT0ZhczN6YXRFR1dWdkRNV3ZoeWdnbUhwRWZVaFJ3NVlGekZCX21oVzlPZmdnbkZud2VOOGVEWVdyVnhNaTNRMmg4Tkkzcy1KdDdkWldjcjhWNE9FMGRMWTNPMXhkZkJtbGxralB5ZVctaXRPbUtoamdlVTdIZFc1RU1BanEtVW82dw?oc=5",
+      "source": "Head Topics",
+      "category": "سياسة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:59.313802+00:00"
+    },
+    {
+      "id": "f86708d468bb7b95c3354a8988b0a055",
+      "title": "Sabrina Roubache démissionne du gouvernement, effective au Journal officiel - Head Topics",
+      "title_ar": "صابرينا روباش تستقيل من الحكومة اعتبارا من الجريدة الرسمية – موضوعات رئيسية",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXptZWFHZEFQS0kydVJkbG02azhkNGtaYmR5bGlXRGtMOVc1dy1RRnhGUS1jR3AzY1dvbHBOZzNKaGhxTUlBR2I4NGFYWFBuZEhSeXY4ZEljNmtmenBTclh2THRtajdFbWYyZXVISERtQWd3YUNRdTZ6eDJmTmJjbFZ0T1dxbXQ0WlpZTTNXQ1Z1ZTEwbFVnZDRGVzdVQQ?oc=5",
+      "source": "Head Topics",
+      "category": "سياسة",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:57.772766+00:00"
     },
     {
       "id": "7524630abeb010f9031997f985567dec",
       "title": "Frappes sur La Havane, embargo, quotidien à Cuba : Thomas Posado, spécialiste de l'Amérique du sud, fait le point - NVO",
-      "title_ar": "Frappes sur La Havane, embargo, quotidien à Cuba : Thomas Posado, spécialiste de l'Amérique du sud, fait le point - NVO",
+      "title_ar": "الضربات على هافانا والحصار والحياة اليومية في كوبا: توماس بوسادو، المتخصص في شؤون أمريكا الجنوبية، يقيم الوضع - NVO",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzRpeWREUHMtNEVIZDVMWVoxbHBZa3BMeFVFWU1GVUVZUmpuaE9fekQ5SkhGZk5lblNLZll6WlJERk5DYjZKWUlDRWFEY3VRal9tWnFLeTJzb0liZEVXME95N3VsVG1IWEQxa3dMVFB2cDI1RzltSkpDT2hfVlZNRXdXWjA0RHA4QTA0cFJVQWJCY3B1Z19vS2VfRHBBR0ZzNEJFdmpzTEZSVW8tNVNjTjNEdjEyRmpVcnVBRGtScw?oc=5",
       "source": "NVO",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:58.719635+00:00"
+      "collected": "2026-12-30T22:53:57.195349+00:00"
     },
     {
       "id": "c2c0f7f7ea9e3e7e9c3e5cc611d57775",
-      "title": "Shit Matters: The Politics and Poetics of Faecality in Anglophone Postcolonial and Decolonial Literatures and Arts - Université de Bretagne Occidentale (UBO)",
-      "title_ar": "Shit Matters: The Politics and Poetics of Faecality in Anglophone Postcolonial and Decolonial Literatures and Arts - Université de Bretagne Occidentale (UBO)",
+      "title": "Shit Matters: The Politics and Poetics of Faecality in Anglophone Postcolonial and Decolonial Literatures and Arts - Université de Bretagne Occidentale (UBO, Brest)",
+      "title_ar": "مسائل سخيفة: سياسة وشعرية البراز في الآداب والفنون الناطقة باللغة الإنجليزية في فترة ما بعد الاستعمار وإنهاء الاستعمار - جامعة بريتان الغربية (UBO، بريست)",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2lLWTVtTHcwbGp6RXFNVWZWOE9UZDk3Sk9sekhuSVVTMG1ZcWdYemZoeDBqcXJnRUh4aklMcUQ5cUNwWG01OGtURGhIUDhVZXdNb1Jrc3ljak5wSmg5eFRaaU9YV2ZUaDJ0QjZsSkQ0Ukl2S3g2ejNIdXM3bExBRFdnZzFuUllEdEU0TUZQOWdhQVNmbzVxeTBrT1ZDeEJyMkIyMTU2YVNfbmQwd3ZBN1NuTjNmeUM0blQ2VDdCVXhUbUVZVC16Zm5Ra2hJdw?oc=5",
-      "source": "Université de Bretagne Occidentale (UBO)",
+      "source": "Université de Bretagne Occidentale (UBO, Brest)",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:58.447978+00:00"
+      "collected": "2026-12-30T22:53:57.114112+00:00"
     },
     {
-      "id": "b097765c205b5f1f551ed7ef3e586da0",
-      "title": "Change is coming to Washington – and it’s not just the politics - CNN",
-      "title_ar": "Change is coming to Washington – and it’s not just the politics - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWV0tiUmdvZ2dCbHUyTTZkdlJ4WU5VM3dGazJZVU1MUDhZWmV5M2VUdjdLMy1TODVRT1VQakhyS2NJRlpVbUIzMVBEdmM5eTVHV0NSNjQxN01va2pOdm9VSFZGbWZORkVmZlRkeWZXOW5PNG1IYU9QS0Zn?oc=5",
+      "id": "0978ff3d7a15b1f83242b9d2ba9b9e74",
+      "title": "Opinion | Teachers Unions Put Politics Before Students - WSJ",
+      "title_ar": "الرأي | نقابات المعلمين تضع السياسة أمام الطلاب - وول ستريت جورنال",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnRaX0Q2OGExUGhnZWNWQloxWnp3d1VKR1d2RDVITm9BTzl2djBMTEF1ZGZ5TzFKWWFGVVhLNUtBbzRHNmZfbG5jZG45cWpQODduVXRXMmNUaGVrWGtHZjI2MHJTczN2UUhHR1FfbXd1VUg0UmZZRl8zeGZNZWlnemFvRlUwSDli?oc=5",
+      "source": "WSJ",
+      "category": "علوم",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:55.783365+00:00"
+    },
+    {
+      "id": "3512106a8d2ed4d5389b8c8ae7333f65",
+      "title": "Kelly Morrison’s rise to the U.S. Senate has been fast, her politics deliberate - Star Tribune",
+      "title_ar": "كان صعود كيلي موريسون إلى مجلس الشيوخ الأميركي سريعاً، وكانت سياساتها مدروسة",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEdYTUZ3UUszdW4wM09TQnpJcXhxcHp5bDJkZ1lGVTNDc085ODJTRUc0REZwYjctanEtd1FXZVBTM1dWbVd0SFBJZ0pkeHVyQXJ4OWptVUdLS2t0X2xLWlFWN0xrb0t3SWdiT2szUndEMlhYdXZiNTdPTXRLODlEa0R4MU4?oc=5",
+      "source": "Star Tribune",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:54.554513+00:00"
+    },
+    {
+      "id": "2364e7dda24f0d6127a17ef77ca07421",
+      "title": "Mamdani's 'pothole politics' is a hit. NYC is better for it | Opinion - USA Today",
+      "title_ar": "حققت \"سياسة الحفر\" التي اتبعها ممداني نجاحًا كبيرًا. مدينة نيويورك أفضل لها | الرأي – الولايات المتحدة الأمريكية اليوم",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGxSZ0o4VjJTM3RwZXZmdHRYaGx0WnNOdEw4TTEtTjF2bjlMaFF0dDNWVlV5RTRSY3NUTUJhQkNnaDVsR1FkSFE5dnRmNW9uOVhBZjZ0VWN6cDNmWWptdGNBTzRHel82M2lEdTNPamZoZ0xPVzhzWk9faTBBN3NodndkV2ZEbEZBMkMxcHZpdi1rNktLQ2Fpa2l6MC1KQnQxY3FrcWllZDN0enVJbTQtVWk5dHJlQWlnS21Vck01RC02UHRO?oc=5",
+      "source": "USA Today",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:52.530126+00:00"
+    },
+    {
+      "id": "8adcc683b44c1c326e164ea331e2ddca",
+      "title": "Four Jersey residents in New Year Honours list - Yahoo",
+      "title_ar": "أربعة من سكان جيرسي في قائمة الشرف للعام الجديد – Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTm4zcFlnTEJvMUpNU0lLMVoyb3J1WVoxZ2lXUm96ZUptaVktcWg5SUpCeURFRGhDbkF4alh6SlVDS21Pa0h0dERaalZvWGQ2enEtanNIVkJndHc1cjVybnVUT2xmN3RMYTE4RWxqUlVCRzVLVXA0SVpKNDVPLTc0UHQ0LWJSUThvZVA0RHVNYm9PQzlnb3c?oc=5",
+      "source": "Yahoo",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:51.869996+00:00"
+    },
+    {
+      "id": "85d779a43d1d8c3be8f510dbdc72c288",
+      "title": "What we’re watching for in 2027: From the Politics Desk - NBC News",
+      "title_ar": "ما نترقبه في عام 2027: من مكتب السياسة – إن بي سي نيوز",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGVaVnJ3T1FTUTM0cHpyS3JEZ1FmNGdyUEUwVXJJcmpNNmlDODNIOHNzVDN4ZG52eHBBX0lLSC1DRUkzQXduRlZEQzdUb3QzeUpLeTJhYWhtMUUxdXhUOFFTU0dVZTJNc1c5czNpem8yNm9UMWhnalI2NkR0SEgwcW9YWFE3UkpoNGZpb3h4bVo2N25WckVhdll3?oc=5",
+      "source": "NBC News",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:51.386542+00:00"
+    },
+    {
+      "id": "aca0466f84ed716c6234d09eac8ef291",
+      "title": "Live updates: Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’ - CNN",
+      "title_ar": "تحديثات حية: كوبا \"أقل استعدادًا\" لعقد صفقة بعد الضربات، حيث يقول ترامب إن الولايات المتحدة قد أوفت \"بشروطنا\" - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eklaWjMyNnUtMnkxMXBrLTJvQl9SZ0lmZXdpaWN0Yi1BQlNVTElyRThXOTh4elU2SVJVOHFqeU5VVWFCSDJiai1sWkNUWUYwWHo4SW9NQzFtMVdaYllhd0tDZmp4VGdmWTk0ZmU4TUdWYlBfUXUxZl9JM00tQQ?oc=5",
       "source": "CNN",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:57.715505+00:00"
-    },
-    {
-      "id": "d0a9fa0d158cd848749fc252e2bc0adf",
-      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies - NPR",
-      "title_ar": "Trump promises a 'free Cuba' at meeting of Latin American allies - NPR",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTV4enNsSEpqRGl2ZGVoMHlJSFZGWXVWb0I5WmJtQUxjMy1sRzBwOURlYU5SWG85NmllQnlwODd1OEthWmJwZXZzb1g0UzFPMWF1VUltalk1SlFhbGpOTDlvbUZVbE5kNWMteXkwWVN0Z2djSFg2alhPQTMzNUpBdXJXNG1mYmhPMHVEalFR?oc=5",
-      "source": "NPR",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:57.480234+00:00"
+      "collected": "2026-12-30T22:53:50.741718+00:00"
     },
     {
       "id": "608eda86af0e97d3aa6a0bc9b7c730f7",
       "title": "In Striking Cuba, Trump Defies Post-Midterm Politics - The New York Times",
-      "title_ar": "In Striking Cuba, Trump Defies Post-Midterm Politics - The New York Times",
+      "title_ar": "بضرب كوبا، ترامب يتحدى سياسات ما بعد التجديد النصفي - نيويورك تايمز",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSGNSbXJMaXlkb1Qzay1wQ1I0aXVOZUhyVldfdk15dGJkQklQb3F2bzZ1OFo3dmR4STg0aUV2ZVI3R3dqbnNDdk5EOXVBNEpQN0FFWm9hcGFXem1sbGdtenpMaDJzYlZxWFVSSnFsaDhZNHRzaHE3RTU5S3k?oc=5",
       "source": "The New York Times",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:56.993485+00:00"
-    },
-    {
-      "id": "67568f312b64424df57b3ae5f1f9bba2",
-      "title": "Questions Congress should ask about the Cuba strike - CNN",
-      "title_ar": "Questions Congress should ask about the Cuba strike - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWt4ZFgwUzFMRmh3cGpTNW42RnRpNThzRjlBbUdVWURXNzBfNXNfR2FaTjFOY2FhaHk4UFJ6RkhRRzh0RE5kd1RoeWszcndONEYxVzlmd2dXNlJhTlIwRFVhaG1KdWRTbEJyUThodnZnajlRZVNtTl9xVkRNRUxDT085cw?oc=5",
-      "source": "CNN",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:56.691162+00:00"
-    },
-    {
-      "id": "0c0f73d9a6de975fce9ea44f78c98074",
-      "title": "From Vance to Carlson: Drafting the GOP's potential 2028 nominees - Scripps News",
-      "title_ar": "From Vance to Carlson: Drafting the GOP's potential 2028 nominees - Scripps News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObTA2U3FIVjFVdzducXVPZUVmcTlCLW41UjJUMFdFYmIzR3FVTDNGV2xKNlBENC1ON3d3Q0lBcFp1aDl2a1lESjdLZVNGS1AtQkhZTHluQUo2RTdmRVJSVlA1bzA4LXdIYkxwbktySk1ULUhkdUkzdWE3TmIzU2JweThhaEoxcU9uZGdJUEhETmI3RHV1cWdSSnpFN0U3RTh3T0E?oc=5",
-      "source": "Scripps News",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:56.401976+00:00"
-    },
-    {
-      "id": "2fb0895d9cf884037c4dc132baeaa6d3",
-      "title": "Movement launches in Pittsburgh aimed at raising taxes on the city’s wealthiest residents - Pittsburgh Post-Gazette",
-      "title_ar": "Movement launches in Pittsburgh aimed at raising taxes on the city’s wealthiest residents - Pittsburgh Post-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEVxMlBPaE53eE1ZdU5Rd1NKMDE0dE4zTWVDLXRUMlVXT1J5Q2hkRFpVSnFXXzhVRGZReklXVlNvbFAyUHdpQzh1VlhqWjg3VG4wSlFRRGRRUG5OXzVrOU1VSTJYNm83MTJYNFIyVGJBcEtVS2phUWhZeDIwdFVZU0swWkkxc2VvSnpNNFVKaW1MalRVdnNoOXFJM1hrYkFIcjZ3WS12Nmo4SVo2QU1GTw?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:56.057728+00:00"
-    },
-    {
-      "id": "125cc51df44efea7cb7000c674221936",
-      "title": "Mamdani is changing Jewish politics in New York, after one year in office, even as his own positions remain unchanged - The Forward",
-      "title_ar": "Mamdani is changing Jewish politics in New York, after one year in office, even as his own positions remain unchanged - The Forward",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXNTl4aVB2cFNxaHlnU1JabVJMcVcwdDluNWdnb1BrT1VaQmxSY2ZZdVdRTDNMY21qNTZrSE1JNnNLYXpCamZSX1Y5dHhjT0oxRWNFbE12am4xVTdnQzFweWtaQ2FKTG84cVV2UFlpZmVoWkRHdGsya245LUptc1E?oc=5",
-      "source": "The Forward",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:55.741303+00:00"
+      "collected": "2026-12-30T22:53:49.986067+00:00"
     },
     {
       "id": "6d0879556c533de5202625fb7df09583",
       "title": "Politics overrules personal experience: partisanship and antidepressants - Ars Technica",
-      "title_ar": "Politics overrules personal experience: partisanship and antidepressants - Ars Technica",
+      "title_ar": "السياسة تلغي التجربة الشخصية: الحزبية ومضادات الاكتئاب - آرس تكنيكا",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHh6U3pMSDNDWUhYSldIV0prS1gxOVFmNnJ3eXVMV2JKTzNJSVNHTUR5YWtUc0FNd1RCVS1kRVE3LVZtNzV3N3dpVktLSnRxWms1cXU5V1N2WTdhemxLYmt2TFVuWFRxMWcyZ1UyeDNYbG9DTVNvSENGaGZOa3RlSTFQdmwzSWkxZmdBV0tEMkozdUxZaGRRWktpLUtWaWRsNklwMXhzVkhOX3pTRGc?oc=5",
       "source": "Ars Technica",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:55.429792+00:00"
+      "collected": "2026-12-30T22:53:49.901586+00:00"
     },
     {
       "id": "ac3656cd091060a3ad0da0b7de9664e3",
@@ -1760,17 +1850,27 @@
       "source": "الجزيرة نت",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.508059+00:00"
+      "collected": "2026-12-30T22:53:49.041849+00:00"
     },
     {
-      "id": "9ba6e77c17a93879bb8189015b30da15",
-      "title": "من السنغافوري الذي أفلت من قبضة واشنطن ومدّ شريان النفط الإيراني؟ - الجزيرة نت",
-      "title_ar": "من السنغافوري الذي أفلت من قبضة واشنطن ومدّ شريان النفط الإيراني؟ - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmtEb1p4QjB4NDVLSFdnNG5HV1hPNW1xdHZGb2pLOGZ0dDNHc0UxY01mQ3I0cmZlSmFxWm5mTE9nUjNMazF2ZGdYWk13YzBfZ0Y0U0tVV3FpWmRZWlFPSXU0cUJHQkI2dUItb2pheWxhRE4zTl9ONlNtbTNoUzhwaElxVWZnRWVhRmIxV1V6ZkhnaTR4UlNxTGNUQTJJSDJlTG9vN1JqT0RwTXFCZGdwRzNsRUktTmFRdHdTOV92XzJ0SmduSWxTc0NCNHlNa0g0LXVtU1JBMmVaeEJ2YXBNTjBSREdEY1cxRmNHSk5wcGxqOUlIMTJVYzBPb19GdWtMSndya1ZaLXhhTnRYczRXX0pXWkdKRnIwdTdrdnZRZFJqSDYxeHkwSXlFYjh6SWkwcEtXV0dibXBsbTZ6SGYzNlB5VnhTeW10NHU1cWpnSWw0WVVzRFRV?oc=5",
+      "id": "334a9750e8c39de9569872e925a19485",
+      "title": "ولاية رابعة وكونغرس معارض.. معادلة الحكم الصعبة أمام الرئيس البرازيلي - الجزيرة نت",
+      "title_ar": "ولاية رابعة وكونغرس معارض.. معادلة الحكم الصعبة أمام الرئيس البرازيلي - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNbnBuVHpKRkNaVmxQc3cxUm1qNlp5X18ybUdTWlhHYUMtRVlENDZNeFhQOUZXZ1ROTnlMZUk3RHUzTU9yNXdrVWdYYXZHQ29xOG4zb1gxV1poZm5WbGVMZGFHX19zS1ZheEh5enVPUGdFbnNlSUJPVHBlWWxOby1seG50SEkxTVJwdzVUam1vV19wSUFKa0h3UzBRTWJoVzVlc09CU3lSLXZwaWtwSjdFbjZTMnA2dVNEdV8tcU52d1F5S0pBXzdNQk9BRzN1ZkUwaW1YckR5TWhzN1VSUG15b1FaNGM0V2x1MGtQcDdqUmN0SnMwYTM5Yk96cmxnUk1yWG9TYkU3VHZrWGpSaC1sTHdfRWM4MmxNWmktR3FhTXB4OEpZbHFiNlFFcUJ3b2R0SDJBX2kwRnpFelJUSExR?oc=5",
       "source": "الجزيرة نت",
-      "category": "اقتصاد",
+      "category": "سياسة",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.508041+00:00"
+      "collected": "2026-12-30T22:53:49.041833+00:00"
+    },
+    {
+      "id": "6b34db718f1ec5d12362274d53274d07",
+      "title": "الجبل الأسود.. حكاية دولة غادرت بلغراد وتسعى إلى بلوغ بروكسل - الجزيرة نت",
+      "title_ar": "الجبل الأسود.. حكاية دولة غادرت بلغراد وتسعى إلى بلوغ بروكسل - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQMlo2ODZwYUhYVXBvZTU5a1ZIeU01X1pNMVJkWmMtdkxEQXY2ZnhqY2VCUWR6R1pPc0loWXc1bHpZX1cyN1ZILWQ0V3BjdWEwWWpEcGpYQzVmZUF3OUdsekdtNWV0RW10UWU0N2taTVI3TDU1Q0xhNDZZS1B0dUhTSnlIOVp5SGxGczdVY0F1d0FyQVdxbTlJRURMd3Fya1Uwa1lWWE9oMVlKQ01mWjBIZXNzSHRidUQzZnIzb2drYnZCR2RpNGZtbElacjlYQTQ2TkMxQzZhYUZDN3lfTGl0U196eU82X3JyaVJYR0VfakJaeE9Oc3NfYThsSDBwcVU2QlBTdlMyQk9OaDVWVXlUV3hpSlVhVi1iSWNjTGF3UmY1TV96RUg0M3Z6enZ6NzNtZjRsaDZ5UXQ4azBscHI3b2NPUXNjVG5yMTRoRjdOa2JucDNTLVVIOA?oc=5",
+      "source": "الجزيرة نت",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:49.041824+00:00"
     },
     {
       "id": "4109264524be239e5b0d51dcabc7d940",
@@ -1780,17 +1880,7 @@
       "source": "الجزيرة نت",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.508028+00:00"
-    },
-    {
-      "id": "eb18dc853138d46918f6df393d8d3cb0",
-      "title": "سجل من “الأكاذيب الفاضحة” والتدخلات… هل تعود واشنطن إلى سياسة إسقاط الأنظمة؟ - القدس العربي",
-      "title_ar": "سجل من “الأكاذيب الفاضحة” والتدخلات… هل تعود واشنطن إلى سياسة إسقاط الأنظمة؟ - القدس العربي",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUG5hZzRBQ3F1SENRWTRvblNzd2xOSURhY1pmakFJZjFJMTVFSmNTTnIzX1I1ekdxSlRIcjR2R0E3VjZvYmVWV3VyNE9aaFFkMGprQ0ZZNWxkSmt6NnJNZWV3VGZqRHRFOHVGZ05rNTBqZTNlNjM3RFB5SXAzLUQ5SWRsMUd2X2JJZDBDcU9Eel8ydERKVUJxd0FtMkxHZUVkbWNpdlk1Y2lqWlJIYmFjcjdMWmdHSTRmM1BvMHh5bU5Icnh0OUVzeXM4Z01TcjFDYllPZ0E3Y3VRODBKU1NQRDVkQzM4cHQxRGhKYXpma0N1NnF1Nm5VVFBTVi05WF94OWFlcW1xVklFSmNobGxDNEhMLWtkODlvRUhTOXpUVkFacno1YkpqWlVpYnVqTHVRT09ITUVUZEhzVGx6N3c?oc=5",
-      "source": "القدس العربي",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.508012+00:00"
+      "collected": "2026-12-30T22:53:49.041812+00:00"
     },
     {
       "id": "4eef21d64a7630dbd450004349de89ac",
@@ -1800,7 +1890,17 @@
       "source": "مونت كارلو الدولية",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.507996+00:00"
+      "collected": "2026-12-30T22:53:49.041797+00:00"
+    },
+    {
+      "id": "eb18dc853138d46918f6df393d8d3cb0",
+      "title": "سجل من “الأكاذيب الفاضحة” والتدخلات… هل تعود واشنطن إلى سياسة إسقاط الأنظمة؟ - القدس العربي",
+      "title_ar": "سجل من “الأكاذيب الفاضحة” والتدخلات… هل تعود واشنطن إلى سياسة إسقاط الأنظمة؟ - القدس العربي",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUG5hZzRBQ3F1SENRWTRvblNzd2xOSURhY1pmakFJZjFJMTVFSmNTTnIzX1I1ekdxSlRIcjR2R0E3VjZvYmVWV3VyNE9aaFFkMGprQ0ZZNWxkSmt6NnJNZWV3VGZqRHRFOHVGZ05rNTBqZTNlNjM3RFB5SXAzLUQ5SWRsMUd2X2JJZDBDcU9Eel8ydERKVUJxd0FtMkxHZUVkbWNpdlk1Y2lqWlJIYmFjcjdMWmdHSTRmM1BvMHh5bU5Icnh0OUVzeXM4Z01TcjFDYllPZ0E3Y3VRODBKU1NQRDVkQzM4cHQxRGhKYXpma0N1NnF1Nm5VVFBTVi05WF94OWFlcW1xVklFSmNobGxDNEhMLWtkODlvRUhTOXpUVkFacno1YkpqWlVpYnVqTHVRT09ITUVUZEhzVGx6N3c?oc=5",
+      "source": "القدس العربي",
+      "category": "عام",
+      "is_urgent": false,
+      "collected": "2026-12-30T22:53:49.041783+00:00"
     },
     {
       "id": "f62a80d934fadd6e2b95f1e557318c33",
@@ -1810,17 +1910,7 @@
       "source": "اندبندنت عربية",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.507978+00:00"
-    },
-    {
-      "id": "d016d718969ae0d964f812c5bdca7ab2",
-      "title": "ترامب يشير إلى تايوان باعتبارها جزءا من الصين.. هل تتغير سياسة واشنطن؟ - العربية",
-      "title_ar": "ترامب يشير إلى تايوان باعتبارها جزءا من الصين.. هل تتغير سياسة واشنطن؟ - العربية",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQNWdBZ3FRb3d2cXZTM0NHZnZORzBKLUlCY3JEaThfNUhYa0VlMEkzTHNUTmNLZFJjUzA1RlFDdG53dURVVFUtSTlpckx2Z3ltcW1OcW5yQTIwZU9sMkhkeV9UWFNObHAtcXF6YjlweHhLN3kzVzBlNmJxZks4aXBEcE1CLWFnMDRxY2pDRzYtV1NEZG9lQzM0Q09jZGVjUmVUWDQ2ZW5RT0dpNEU0VFBhT3UzMVVjR1c0ano5S1FnWng3dWR3R1dwTW1ERWFDU2RfczVFbXhZOHFxZGxoOUlXN3gyUTBiT0EtNFlhWncwMk9yaVBLdFhaVGtncWlmYm1hQ1MtdGZlVEVmN0IwR1JzOFp0aTNMNmpfekUwZW10YWZqWXNJeXEyc2JJamlxazBCMFVmWGx1QmNzRmxGeU5qU2Jnc080YlY5ZnlPTnJhX3pxWUFpWXZFNk5LTkdQOVdpQTJRaF9OSFJkS0lZd1RFdUZONk1MQmpacWZ1blVMcWRoRm5kYlRNcE9ocFF1Q2txdTBnVUJYVVYxR2VrRFZFa0NyVlR3dUZ2Y01ORFdldXZPSXlacTJ4NE82bktyOE5KZkhRQXBHcFFnMDU2Tk05U0dkblZ2VUdfRk5FX1g4WTNqVnlVeDJwNDIzOFlfa1lHbndiQmZnNC1PNmpXT3hFeVFZY2tyMHZlSUlzY1VfTWdxSkg1aU1vZWV4LWQzOGVneE9ycTB4MUJtLUnSAbAEQVVfeXFMT0V2d2xOdmxfZ2czVmFYVWdyMjRNc3Zvd0hMUzhQNGs5U3VkRmE0T0VCVGZwQTNCWnhjbXhXUHM5ZTk1OVRfYkxkd0IxZmNjcjE2a3JSN1RYOFFlekNxQjk5ZnYxb0N5VUQ1ME1UWVV4VzZUSHZYeEg1QlpleDFJMUZNNW9EY2hnTVllek9kOERJMmFQOXRHdWZabHp0WjQ5RmJad3dUeDJRcmdncDZTb3hmYWFUUzB5R3FkMUI3c0VRRUlVckp3aGloX09aLW1fRkNFZTlxbTIwQndod1RjQmJaSTZCdVludV9ITzV1YnpKTERKVW54aXBKWG1LWjI5cTRtLTFMUEVWNTNKNDJQekEwUmhBaXVtLTN4dlRRQnZDaXZDeEw2aEplMmJWdWh6NjhfNVd6cVJYZHRnQlFVQnd4WEpKQjZKREYtWUt2NzlCSmlvVjdyanUwdk1iRXFCdHM1VHVHRHpNUUQwS2dvOHJWaEd5Y016cmhzb2VGa1NMZkNjNXgyb0xsMC0zeU9pd3d5QndLeXV5Y0lBTkZaV256NFIxNFpMVWU5N1dTeWlURjMwckVubjUxN1dCbVptdC10ZHJ3bl9JU1JOZWZRYmtoTWhYekFaTjRzNGRPZklNY2YyYl9NZ3llWll4LW5WX25IeThFTEpXYVljcjR3alowU1h5cXNmUGNUYXJydUFiZkpOZ0ZReGg4cHZoYlNrUWNtMHg3TjVoeFJpVk05VmY?oc=5",
-      "source": "العربية",
-      "category": "عام",
-      "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.507961+00:00"
+      "collected": "2026-12-30T22:53:49.041767+00:00"
     },
     {
       "id": "b4ccc7981d5628bb36a7a7b496f9ba71",
@@ -1830,7 +1920,7 @@
       "source": "الجزيرة نت",
       "category": "عام",
       "is_urgent": false,
-      "collected": "2026-12-30T17:27:54.507922+00:00"
+      "collected": "2026-12-30T22:53:49.041734+00:00"
     }
   ]
 }
